@@ -1,0 +1,5 @@
+chromadb
+rank_bm25
+anthropic
+certifi
+streamlit

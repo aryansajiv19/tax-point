@@ -1,0 +1,52 @@
+# mini-Tallia
+
+A small retrieval-augmented generation (RAG) system that answers UK employment-tax questions **only** from the text of the Income Tax (Earnings and Pensions) Act 2003 (ITEPA), citing each source, for example `[1] ITEPA s.62(2)`. If the retrieved sources don't cover a question, it replies `insufficient evidence` instead of guessing.
+
+```
+legislation.gov.uk XML ──ingest.py──▶ chunks.json (151 subsections: citation, text, url, date)
+                                          │
+                       embed.py ──────────┼─────────▶ Chroma (all-MiniLM-L6-v2, cosine)
+                                          │                    │
+                       search.py:  BM25 (rank_bm25) ── RRF ── vector
+                                          │
+                       ask.py:  top 5 ──▶ Claude ("answer ONLY from sources, cite [n]") ──▶ CLI / app.py (Streamlit)
+```
+
+| File | What it does |
+|---|---|
+| `ingest.py` | Fetches 36 ITEPA sections (charge, earnings, benefits code, cars, expenses, travel, termination payments) and splits them at **subsection** boundaries, so each chunk carries a real legal citation. |
+| `embed.py` | Embeds each chunk (title + text) into a persistent Chroma collection, using cosine distance. |
+| `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`). |
+| `ask.py` | `ask(question)`: hybrid top 5 → Claude with a grounding prompt → answer with `[n]` citations or `insufficient evidence`. Also an interactive CLI. |
+| `app.py` | Streamlit UI showing the answer and expandable sources with links. |
+| `eval.py` | Retrieval evaluation on 11 question → expected-citation pairs (hit@5), comparing vector-only with hybrid. |
+
+## Run
+
+```bash
+uv venv -p 3.13 .venv && uv pip install -p .venv -r requirements.txt
+.venv/bin/python ingest.py      # fetch + chunk  -> chunks.json
+.venv/bin/python embed.py       # embed          -> ./chroma
+.venv/bin/python search.py      # hybrid vs vector demo
+.venv/bin/python eval.py        # retrieval hit@5
+.venv/bin/python ask.py "is a company car taxable"
+.venv/bin/streamlit run app.py
+```
+
+Auth for Claude: either `export ANTHROPIC_API_KEY=...` or `ant auth login` (the SDK picks up the CLI profile).
+
+## Results
+
+`eval.py`: hit@5, vector 9/11 and hybrid 9/11. They tie, but miss different questions:
+
+- **Hybrid wins on exact legal phrases.** For "wholly, exclusively and necessarily", s.336(1) isn't in the vector top 20 at all, but BM25 ranks it #1.
+- **Hybrid loses on generic words.** For "what counts as earnings from employment", "employment" appears in almost every chunk, so BM25 adds noise and pushes s.62(2) out.
+- **RRF candidate depth matters.** With 20 candidates per retriever, chunks ranked mid-list by *both* retrievers outscore a #1 from only one, and s.336(1) fell to 8th. With 10, it's 3rd.
+
+## Known limitations (and what would fix them)
+
+- **Vocabulary gap:** "travel from home to my permanent workplace" misses s.338(2), because that subsection says "ordinary commuting" and the definition linking the two lives in another subsection. Fix: rewrite the query with the LLM, or add parent/definition context to each chunk.
+- **Subsections out of context:** "Subsection (1) does not apply to…" means little on its own. Fix: contextual chunking (prepend the section heading or a summary of the parent section).
+- **Only 36 sections of one Act.** No HMRC manuals and no case law yet, so there's no way to cite how a tribunal has read a provision.
+- **Point in time:** each chunk stores the version date the API returned for it, but there's no history. A real tax tool needs the law *as at* the tax year in question.
+- **No answer-level evaluation.** `eval.py` scores retrieval only. A next step is checking that every `[n]` in an answer is actually supported by source n.
