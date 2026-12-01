@@ -16,7 +16,7 @@ legislation.gov.uk XML ──ingest.py──▶ chunks.json (151 subsections: ci
 |---|---|
 | `ingest.py` | Fetches 36 ITEPA sections (charge, earnings, benefits code, cars, expenses, travel, termination payments) and splits them at **subsection** boundaries, so each chunk carries a real legal citation. |
 | `embed.py` | Embeds each chunk (title + text) into a persistent Chroma collection, using cosine distance. |
-| `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`). |
+| `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`), always keeping each retriever's #1 result. |
 | `ask.py` | `ask(question)`: hybrid top 5 → Claude with a grounding prompt → answer with `[n]` citations or `insufficient evidence`. Also an interactive CLI. |
 | `app.py` | Streamlit UI showing the answer and expandable sources with links. |
 | `eval.py` | Retrieval evaluation on 11 question → expected-citation pairs (hit@5), comparing vector-only with hybrid. |
@@ -37,11 +37,11 @@ Auth for Claude: either `export ANTHROPIC_API_KEY=...` or `ant auth login` (the 
 
 ## Results
 
-`eval.py`: hit@5, vector 9/11 and hybrid 9/11. They tie, but miss different questions:
+`eval.py` hit@5: **vector 9/11, hybrid 10/11**.
 
-- **Hybrid wins on exact legal phrases.** For "wholly, exclusively and necessarily", s.336(1) isn't in the vector top 20 at all, but BM25 ranks it #1.
-- **Hybrid loses on generic words.** For "what counts as earnings from employment", "employment" appears in almost every chunk, so BM25 adds noise and pushes s.62(2) out.
-- **RRF candidate depth matters.** With 20 candidates per retriever, chunks ranked mid-list by *both* retrievers outscore a #1 from only one, and s.336(1) fell to 8th. With 10, it's 3rd.
+- **Hybrid wins on exact legal phrases.** For "wholly, exclusively and necessarily", s.336(1) isn't in the vector top 20, but BM25 ranks it #1.
+- **RRF rewards agreement, and that can hurt.** For "what counts as earnings", vector ranks s.62(2) **#1** but BM25 doesn't find it, so plain RRF pushed it to 6th (out of the top 5), and Claude said "insufficient evidence". Fix: always keep each retriever's #1 result, then fill the remaining places by RRF.
+- **Candidate depth matters too.** With 20 candidates per retriever, s.336(1) fell to 8th; with 10 it ranks 3rd.
 
 ## Known limitations (and what would fix them)
 
