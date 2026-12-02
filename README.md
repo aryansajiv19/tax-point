@@ -18,7 +18,7 @@ legislation.gov.uk XML ──ingest.py──▶ chunks.json (143 subsections: ci
 | `embed.py` | Embeds each chunk (title + text) into a persistent Chroma collection, using cosine distance. |
 | `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`), always keeping each retriever's #1 result. |
 | `ask.py` | `ask(question)`: hybrid top 5 → Claude with a grounding prompt → answer with `[n]` citations or `insufficient evidence`. Also an interactive CLI. |
-| `app.py` | Streamlit UI showing the answer and expandable sources with links. |
+| `app.py` | Streamlit UI with cited sources and a switch for the research agent. |
 | `mcp_server.py` | MCP server exposing `search_itepa(question)` and `get_section(citation)`, so any MCP client can search the index. Returns sources only; the client writes the answer. |
 | `test_mcp.py` | Starts the server and calls both tools over MCP. |
 | `agent.py` | Research agent: searches in the Act's own words, follows references, answers, then a second Claude call reviews the citations. |

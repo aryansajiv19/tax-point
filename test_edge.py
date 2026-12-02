@@ -47,15 +47,16 @@ except RuntimeError:
 C = [dict(citation="ITEPA s.1(1)", title="T", text="x", url="https://e", date="d")]
 
 
-def app(q, fake):
+def app(q, fake, agent=False):
     calls = []
 
     def f(*a):
         calls.append(1)
         return fake()
 
-    with patch("ask.ask", f):
+    with patch("agent.research" if agent else "ask.ask", f):
         at = AppTest.from_file("app.py", default_timeout=30).run()
+        at.toggle[0].set_value(agent).run()
         at.text_input[0].set_value(q).run()
         at.run()
     assert not at.exception
@@ -72,4 +73,10 @@ assert "401" in app("two", boom)[2]
 assert "<img" not in app("three", lambda: ("<img src=x> [1]", C))[1]
 out = app("four", lambda: ("Insufficient evidence.", C))[1]
 assert "No answer found" in out and "Sections checked" in out
+D = {1: C[0], 7: {**C[0], "citation": "ITEPA s.7(7)"}}
+n, out, _ = app("five", lambda: ("a [7]", D, ["search_itepa(x)"]), agent=True)
+assert n == 1 and "s.7(7)" in out and 'id="src-7"' in out and "s.1(1)" not in out  # only cited sources, same numbers
+assert "Sections checked" in app("six", lambda: (ask.NO_ANSWER, D, []), agent=True)[1]
+assert "401" in app("seven", boom, agent=True)[2]
+assert app("five", lambda: ("plain [1]", C))[0] == 1  # switching mode does not reuse the other mode's answer
 print("all edge checks passed")

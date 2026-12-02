@@ -4,12 +4,19 @@ import re
 
 import streamlit as st
 
-from ask import NO_ANSWER, ask
+from agent import research
+from ask import NO_ANSWER, ask, cited_numbers
 
 
 @st.cache_data(ttl=3600, show_spinner=False)  # refreshing the page must not pay for the same answer again
-def cached_ask(question):
-    return ask(question)
+def get_answer(question, use_agent):
+    """Return (answer, {number: chunk} to show, steps taken)."""
+    if not use_agent:
+        answer, chunks = ask(question)
+        return answer, dict(enumerate(chunks, 1)), []
+    answer, sources, steps = research(question)
+    cited = cited_numbers(answer)  # the agent reads a lot; show what it cited, or everything if it found no answer
+    return answer, {n: c for n, c in sources.items() if n in cited or not cited}, steps
 
 
 st.set_page_config(page_title="Tax Point", page_icon="§", layout="centered")
@@ -71,6 +78,9 @@ for col, ex in zip(cols, EXAMPLES):
     # on_click runs before the rerun, so it can set the input's value (direct assignment after the widget errors)
     col.button(ex, use_container_width=True, on_click=lambda ex=ex: st.session_state.update(q=ex))
 
+use_agent = st.toggle("Research agent", help="Searches several times in the Act's own words, looks up related "
+                      "sections and checks its citations. Slower.")
+
 
 def render_answer(text):
     # Escape model output before allowing HTML, then turn [n] into citation markers.
@@ -80,9 +90,9 @@ def render_answer(text):
 
 q = q.strip()
 if q:
-    with st.spinner("Searching the Act"):
+    with st.spinner("Researching, this can take a minute" if use_agent else "Searching the Act"):
         try:
-            answer, chunks = cached_ask(q)
+            answer, sources, steps = get_answer(q, use_agent)
         except Exception as e:  # sign-in expired, no network, database not built: say so, don't show a traceback
             st.error(f"Could not get an answer. {type(e).__name__}: {e}")
             st.stop()
@@ -95,6 +105,11 @@ if q:
     else:
         st.markdown(f'<div class="tp-answer">\n\n{render_answer(answer)}\n\n</div>', unsafe_allow_html=True)
 
+    if steps:
+        with st.expander(f"How the agent got here ({len(steps)} steps)"):
+            for n, step in enumerate(steps, 1):
+                st.text(f"{n}. {step}")
+
     rows = "".join(
         f'<div class="tp-src" id="src-{i}">'
         f'<div class="tp-margin">[{i}] {html.escape(c["citation"].removeprefix("ITEPA "))}'
@@ -102,5 +117,5 @@ if q:
         f'<div><div class="tp-src-title">{html.escape(c["title"])}</div>'
         f'<div class="tp-src-text">{html.escape(c["text"])}</div>'
         f'<a href="{html.escape(c["url"])}" target="_blank">Read on legislation.gov.uk</a></div></div>'
-        for i, c in enumerate(chunks, 1))
+        for i, c in sources.items())
     st.markdown(f'<div class="tp-sources"><h3>{"Sources" if answered else "Sections checked"}</h3>{rows}</div>', unsafe_allow_html=True)
