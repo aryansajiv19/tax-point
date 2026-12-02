@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F9"
+textColor = "#1A1A1A"
+
+[client]
+toolbarMode = "minimal"   # hides the Deploy button
+
+[server]
+headless = true           # skips Streamlit's first-run email prompt
+
+[browser]
+gatherUsageStats = false
