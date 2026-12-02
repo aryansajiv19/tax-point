@@ -1,38 +1,95 @@
 """Streamlit UI over ask(). Run: .venv/bin/streamlit run app.py"""
+import html
+import re
+
 import streamlit as st
 
 from ask import ask
 
 st.set_page_config(page_title="Tax Point", page_icon="§", layout="centered")
 
+st.markdown("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+:root { --ink:#16213A; --green:#00703C; --rule:#DDE2E8; --muted:#5C6675; --paper:#FBFCFD; }
+.stApp { background: var(--paper); }
+.stApp, .stApp p, .stApp input, .stApp button { font-family: 'Libre Franklin', sans-serif; color: var(--ink); }
+.block-container { max-width: 760px; padding-top: 4rem; }
+
+.stApp h1.tp-title { font-family: 'Source Serif 4', serif !important; font-weight: 600; font-size: 2.6rem;
+            letter-spacing: -0.01em; margin: 0; padding: 0; line-height: 1.1; color: var(--ink) !important; }
+.stApp .tp-mark { color: var(--green); margin-right: .35rem; }
+.stApp p.tp-sub { color: var(--muted); font-size: 1rem; margin: .5rem 0 1.75rem; }
+
+.stTextInput input { font-size: 1.05rem; padding: .8rem 1rem; border-radius: 6px; background: #fff; }
+.stTextInput input:focus { border-color: var(--green) !important; box-shadow: 0 0 0 2px rgba(0,112,60,.18); }
+.stButton button { border-radius: 999px; border: 1px solid var(--rule); background: #fff; font-size: .85rem;
+                   padding: .25rem .9rem; color: var(--ink); }
+.stButton button:hover { border-color: var(--green); color: var(--green); }
+.stButton button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+.tp-answer { font-family: 'Source Serif 4', serif; font-size: 1.12rem; line-height: 1.7; margin-top: 2rem; }
+.tp-answer p, .tp-answer li { font-family: inherit; }
+.stApp a.tp-cite { color:#fff !important; } .tp-cite { display:inline-block; min-width:1.25em; padding:0 .3em; margin-left:.12em; border-radius:3px;
+           background: var(--green); color:#fff; font: 600 .68rem/1.5 'Libre Franklin', sans-serif;
+           text-align:center; vertical-align: .35em; text-decoration:none; }
+.stApp .tp-none { margin-top: 2rem; border-left: 3px solid var(--muted); padding: .2rem 0 .2rem 1rem; color: var(--muted); }
+.tp-none b { color: var(--ink); }
+
+.tp-sources { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.tp-sources h3 { font-family:'Libre Franklin',sans-serif; font-size: .95rem; font-weight: 600; margin: 0 0 1rem; }
+.tp-src { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.25rem; padding: .9rem 0;
+          border-bottom: 1px solid var(--rule); }
+.tp-margin { font-family:'Source Serif 4',serif; font-weight:600; color: var(--green); font-size: 1rem; }
+.tp-margin small { display:block; color: var(--muted); font: 400 .75rem 'Libre Franklin',sans-serif; margin-top:.2rem; }
+.tp-src-title { font-weight: 600; font-size: .9rem; margin-bottom: .25rem; }
+.tp-src-text { font-family:'Source Serif 4',serif; font-size: .95rem; line-height: 1.6; }
+.tp-src a { font-size: .8rem; color: var(--green); }
+@media (max-width: 600px) { .tp-src { grid-template-columns: 1fr; gap: .4rem; } .stApp h1.tp-title { font-size: 2rem; } }
+#MainMenu, footer, header [data-testid="stToolbar"] { visibility: hidden; }
+</style>
+""", unsafe_allow_html=True)
+
 EXAMPLES = ["Is a company car taxable?", "Is commuting deductible?", "What counts as earnings?"]
 
-st.title("§ Tax Point")
-st.caption("Cited answers from the Income Tax (Earnings and Pensions) Act 2003")
+st.markdown('<h1 class="tp-title"><span class="tp-mark">§</span>Tax Point</h1>'
+            '<p class="tp-sub">Answers drawn only from the Income Tax (Earnings and Pensions) Act 2003, '
+            'cited to the subsection.</p>', unsafe_allow_html=True)
 
 if "q" not in st.session_state:
     st.session_state.q = ""
-cols = st.columns(len(EXAMPLES))
-for col, ex in zip(cols, EXAMPLES):
-    if col.button(ex, use_container_width=True):
-        st.session_state.q = ex
-
-q = st.text_input("Ask a question", key="q", placeholder="e.g. Are termination payments taxable?",
+q = st.text_input("Question", key="q", placeholder="Ask about employment income, benefits or expenses",
                   label_visibility="collapsed")
+cols = st.columns([1, 1, 1, 0.4])
+for col, ex in zip(cols, EXAMPLES):
+    # on_click runs before the rerun, so it can set the input's value (direct assignment after the widget errors)
+    col.button(ex, use_container_width=True, on_click=lambda ex=ex: st.session_state.update(q=ex))
+
+
+def render_answer(text):
+    # Escape model output before allowing HTML, then turn [n] into citation markers.
+    safe = html.escape(text, quote=False)
+    return re.sub(r"\[(\d+)\]", r'<a class="tp-cite" href="#src-\1">\1</a>', safe)
+
 
 if q:
-    with st.spinner("Searching the legislation..."):
+    with st.spinner("Searching the Act"):
         answer, chunks = ask(q)
-    with st.container(border=True):
-        if answer.strip().lower().startswith("insufficient evidence"):
-            st.warning("**Insufficient evidence.** The retrieved sources don't answer this question.")
-            rest = answer.strip()[len("insufficient evidence"):].strip()
-            if rest:
-                st.markdown(rest)
-        else:
-            st.markdown(answer)
-    st.markdown("#### Sources")
-    for i, c in enumerate(chunks, 1):
-        with st.expander(f"**[{i}]  {c['citation']}**  ·  {c['title']}"):
-            st.write(c["text"])
-            st.caption(f"[View on legislation.gov.uk]({c['url']})  ·  in force {c['date']}")
+    answered = not answer.strip().lower().startswith("insufficient evidence")
+    if not answered:
+        rest = html.escape(answer.strip()[len("insufficient evidence"):].strip(), quote=False)
+        st.markdown(f'<div class="tp-none"><b>Not answered by the Act.</b> None of the retrieved sections '
+                    f'cover this question. Try naming the provision or using the Act\'s wording.'
+                    f'{"<br><br>" + rest if rest else ""}</div>', unsafe_allow_html=True)
+    else:
+        st.markdown(f'<div class="tp-answer">\n\n{render_answer(answer)}\n\n</div>', unsafe_allow_html=True)
+
+    rows = "".join(
+        f'<div class="tp-src" id="src-{i}">'
+        f'<div class="tp-margin">[{i}] {html.escape(c["citation"].removeprefix("ITEPA "))}'
+        f'<small>in force {html.escape(c["date"])}</small></div>'
+        f'<div><div class="tp-src-title">{html.escape(c["title"])}</div>'
+        f'<div class="tp-src-text">{html.escape(c["text"])}</div>'
+        f'<a href="{html.escape(c["url"])}" target="_blank">Read on legislation.gov.uk</a></div></div>'
+        for i, c in enumerate(chunks, 1))
+    st.markdown(f'<div class="tp-sources"><h3>{"Sources" if answered else "Sections checked"}</h3>{rows}</div>', unsafe_allow_html=True)
