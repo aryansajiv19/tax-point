@@ -3,3 +3,4 @@ rank_bm25
 anthropic
 certifi
 streamlit
+mcp>=2

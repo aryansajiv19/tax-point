@@ -1,10 +1,12 @@
 """Step 2: embed chunks.json into a persistent Chroma collection (cosine distance)."""
 import json
 import sys
+from pathlib import Path
 
 import chromadb
 
-client = chromadb.PersistentClient(path="chroma")
+HERE = Path(__file__).parent  # so it works from any folder (e.g. launched by an MCP client)
+client = chromadb.PersistentClient(path=str(HERE / "chroma"))
 
 
 def collection():
@@ -19,7 +21,7 @@ def vector_search(query, k=5):
 
 
 if __name__ == "__main__":
-    chunks = json.load(open("chunks.json"))
+    chunks = json.load(open(HERE / "chunks.json"))
     if "itepa" in [c.name for c in client.list_collections()]:
         client.delete_collection("itepa")  # rebuild from scratch so it always matches chunks.json
     col = collection()

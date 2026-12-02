@@ -19,6 +19,8 @@ legislation.gov.uk XML ──ingest.py──▶ chunks.json (151 subsections: ci
 | `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`), always keeping each retriever's #1 result. |
 | `ask.py` | `ask(question)`: hybrid top 5 → Claude with a grounding prompt → answer with `[n]` citations or `insufficient evidence`. Also an interactive CLI. |
 | `app.py` | Streamlit UI showing the answer and expandable sources with links. |
+| `mcp_server.py` | MCP server exposing `search_itepa(question)` and `get_section(citation)`, so any MCP client can search the index. Returns sources only; the client writes the answer. |
+| `test_mcp.py` | Starts the server and calls both tools over MCP. |
 | `eval.py` | Retrieval evaluation on 11 question → expected-citation pairs (hit@5), comparing vector-only with hybrid. |
 
 ## Run
@@ -32,6 +34,9 @@ uv venv -p 3.13 .venv && uv pip install -p .venv -r requirements.txt
 .venv/bin/python ask.py "is a company car taxable"
 .venv/bin/streamlit run app.py
 ```
+
+MCP (needs `embed.py` to have run; no API key): `.venv/bin/python test_mcp.py` to check, then from the repo folder
+`claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"` to use it in Claude Code.
 
 Auth for Claude: either `export ANTHROPIC_API_KEY=...` or `ant auth login` (the SDK picks up the CLI profile).
 

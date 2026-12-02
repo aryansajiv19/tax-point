@@ -5,9 +5,9 @@ import sys
 
 from rank_bm25 import BM25Okapi
 
-from embed import vector_search
+from embed import HERE, vector_search
 
-CHUNKS = {c["citation"]: c for c in json.load(open("chunks.json"))}
+CHUNKS = {c["citation"]: c for c in json.load(open(HERE / "chunks.json"))}
 IDS = list(CHUNKS)
 
 
