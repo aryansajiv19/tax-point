@@ -1,4 +1,4 @@
-# mini-Tallia
+# Tax Point
 
 A small retrieval-augmented generation (RAG) system that answers UK employment-tax questions **only** from the text of the Income Tax (Earnings and Pensions) Act 2003 (ITEPA), citing each source, for example `[1] ITEPA s.62(2)`. If the retrieved sources don't cover a question, it replies `insufficient evidence` instead of guessing.
 

@@ -3,7 +3,7 @@ import streamlit as st
 
 from ask import ask
 
-st.title("mini-Tallia")
+st.title("Tax Point")
 st.caption("Cited answers from ITEPA 2003 (employment income)")
 q = st.text_input("Question", placeholder="Is a company car taxable?")
 if q:
