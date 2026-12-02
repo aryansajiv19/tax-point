@@ -4,7 +4,13 @@ import re
 
 import streamlit as st
 
-from ask import ask
+from ask import NO_ANSWER, ask
+
+
+@st.cache_data(ttl=3600, show_spinner=False)  # refreshing the page must not pay for the same answer again
+def cached_ask(question):
+    return ask(question)
+
 
 st.set_page_config(page_title="Tax Point", page_icon="§", layout="centered")
 
@@ -72,13 +78,18 @@ def render_answer(text):
     return re.sub(r"\[(\d+)\]", r'<a class="tp-cite" href="#src-\1">\1</a>', safe)
 
 
+q = q.strip()
 if q:
     with st.spinner("Searching the Act"):
-        answer, chunks = ask(q)
-    answered = not answer.strip().lower().startswith("insufficient evidence")
+        try:
+            answer, chunks = cached_ask(q)
+        except Exception as e:  # sign-in expired, no network, database not built: say so, don't show a traceback
+            st.error(f"Could not get an answer. {type(e).__name__}: {e}")
+            st.stop()
+    answered = not answer.strip().lower().startswith(NO_ANSWER)
     if not answered:
-        rest = html.escape(answer.strip()[len("insufficient evidence"):].strip(), quote=False)
-        st.markdown(f'<div class="tp-none"><b>Not answered by the Act.</b> None of the retrieved sections '
+        rest = html.escape(answer.strip()[len(NO_ANSWER):].strip(" .\n"), quote=False)
+        st.markdown(f'<div class="tp-none"><b>No answer found.</b> None of the sections checked '
                     f'cover this question. Try naming the provision or using the Act\'s wording.'
                     f'{"<br><br>" + rest if rest else ""}</div>', unsafe_allow_html=True)
     else:

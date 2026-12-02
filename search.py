@@ -20,7 +20,8 @@ BM25 = BM25Okapi([tokenize(f'{c["title"]} {c["text"]}') for c in CHUNKS.values()
 
 def bm25_search(query, k=20):
     scores = BM25.get_scores(tokenize(query))
-    return sorted(zip(IDS, scores), key=lambda x: -x[1])[:k]
+    ranked = sorted(zip(IDS, scores), key=lambda x: -x[1])[:k]
+    return [(cid, s) for cid, s in ranked if s > 0]  # 0 = no words in common, so not a match
 
 
 def rrf(*rankings, k=60):
@@ -33,12 +34,16 @@ def rrf(*rankings, k=60):
 
 
 def hybrid_search(query, n=5, candidates=10):
+    if not query.strip():
+        return []
     # 10 candidates each: with 20, chunks ranked mid-list in BOTH outscore a BM25 #1 (tested).
     vec = [cid for cid, _ in vector_search(query, k=candidates)]
     kw = [cid for cid, _ in bm25_search(query, k=candidates)]
+    if not vec or not set(vec) <= set(CHUNKS):
+        raise RuntimeError("Search database is missing or out of date. Run: python embed.py")
     # Always keep each retriever's #1: RRF rewards agreement, so a confident hit from only one
     # retriever (e.g. vector #1, absent from BM25) can otherwise fall out of the top n.
-    ids = list(dict.fromkeys([vec[0], kw[0], *rrf(vec, kw)]))[:n]
+    ids = list(dict.fromkeys([vec[0], *kw[:1], *rrf(vec, kw)]))[:n]
     return [CHUNKS[cid] for cid in ids]
 
 

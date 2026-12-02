@@ -7,16 +7,9 @@
   "date": "2026-07-15"
  },
  {
-  "citation": "ITEPA s.1(2)",
-  "title": "Overview of contents of this Act",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/1/2",
-  "date": "2026-07-15"
- },
- {
   "citation": "ITEPA s.1(3)",
   "title": "Overview of contents of this Act",
-  "text": "This Act also— (a) confers certain reliefs in respect of liabilities of former employees (see Part 8), () makes provision for the high income child benefit charge (see Chapter 8 of Part 10), () makes provision for the winter fuel payment charge (see Chapter 9 of Part 10), (b) provides for the assessment, collection and recovery of income tax in respect of employment, pension or social security income that is PAYE income (see Part 11), ... () allows deductions to be made from such income in respect of certain debts payable to the Commissioners for Her Majesty’s Revenue and Customs (see Part 11), and (c) allows deductions to be made from such income in respect of payroll giving (see Part 12).",
+  "text": "This Act also— (a) confers certain reliefs in respect of liabilities of former employees (see Part 8), (aa) makes provision for the high income child benefit charge (see Chapter 8 of Part 10), (ab) makes provision for the winter fuel payment charge (see Chapter 9 of Part 10), (b) provides for the assessment, collection and recovery of income tax in respect of employment, pension or social security income that is PAYE income (see Part 11), ... (ba) allows deductions to be made from such income in respect of certain debts payable to the Commissioners for Her Majesty’s Revenue and Customs (see Part 11), and (c) allows deductions to be made from such income in respect of payroll giving (see Part 12).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/1/3",
   "date": "2026-07-15"
  },
@@ -44,7 +37,7 @@
  {
   "citation": "ITEPA s.3(1)",
   "title": "Structure of employment income Parts",
-  "text": "The structure of the employment income Parts is as follows—",
+  "text": "The structure of the employment income Parts is as follows— this Part imposes the charge to tax on employment income, and sets out— (a) how the amount charged to tax for a tax year is to be calculated, and (b) who is liable for the tax charged; Part 3 sets out what are earnings and provides for amounts to be treated as earnings; Part 4 deals with exemptions from the charge to tax under this Part (and, in some cases, from other charges to tax); Part 5 deals with deductions from taxable earnings; Part 6 deals with employment income other than earnings or share-related income; and Part 7 deals with income and exemptions relating to securities and securities options acquired in connection with an employment. Part 7A deals with employment income provided through third parties.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/3/1",
   "date": "2026-07-15"
  },
@@ -93,7 +86,7 @@
  {
   "citation": "ITEPA s.6(1)",
   "title": "Nature of charge to tax on employment income",
-  "text": "The charge to tax on employment income under this Part is a charge to tax on— (a) general earnings, and (b) specific employment income.The meaning of “employment income”, “general earnings” and “specific employment income” is given in section 7.",
+  "text": "The charge to tax on employment income under this Part is a charge to tax on— (a) general earnings, and (b) specific employment income. The meaning of “employment income”, “general earnings” and “specific employment income” is given in section 7.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/6/1",
   "date": "2026-07-15"
  },
@@ -107,7 +100,7 @@
  {
   "citation": "ITEPA s.6(3)",
   "title": "Nature of charge to tax on employment income",
-  "text": "The rules in Chapters 4 and 5 of this Part, which are concerned with— (a) the residence ... of an employee in a tax year, ... () whether section 809B, 809D or 809E of ITA 2007 (remittance basis) applied to an employee for a tax year, and (b) the tax year in which amounts are received or remitted to the United Kingdom,apply for the purposes of the charge to tax on general earnings but not that on specific employment income.",
+  "text": "The rules in Chapters 4 and 5 of this Part, which are concerned with— (a) the residence ... of an employee in a tax year, ... (aa) whether section 809B, 809D or 809E of ITA 2007 (remittance basis) applied to an employee for a tax year, and (b) the tax year in which amounts are received or remitted to the United Kingdom, apply for the purposes of the charge to tax on general earnings but not that on specific employment income.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/6/3",
   "date": "2026-07-15"
  },
@@ -128,7 +121,7 @@
  {
   "citation": "ITEPA s.6(5)",
   "title": "Nature of charge to tax on employment income",
-  "text": "Employment income is not charged to tax under this Part if it is within the charge to tax under () Part 2 of ITTOIA 2005 (trading income) by virtue of section 15 (divers and diving supervisors), 16A (voluntary office-holders: compensation for lost profits), 16B (payments to company directors) or 16C (professionals in practice: incidental income from an office or employment) of that Act, or () Part 3 of CTA 2009 (trading income) by virtue of section 40A (payments to company directors) or 40B (professionals in practice: incidental income from an office or employment) of that Act.",
+  "text": "Employment income is not charged to tax under this Part if it is within the charge to tax under (a) Part 2 of ITTOIA 2005 (trading income) by virtue of section 15 (divers and diving supervisors), 16A (voluntary office-holders: compensation for lost profits), 16B (payments to company directors) or 16C (professionals in practice: incidental income from an office or employment) of that Act, or (b) Part 3 of CTA 2009 (trading income) by virtue of section 40A (payments to company directors) or 40B (professionals in practice: incidental income from an office or employment) of that Act.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/6/5",
   "date": "2026-07-15"
  },
@@ -149,7 +142,7 @@
  {
   "citation": "ITEPA s.7(3)",
   "title": "Meaning of “employment income”, “general earnings” and “specific employment income”",
-  "text": "“General earnings” means— (a) earnings within Chapter 1 of Part 3, or (b) any amount treated as earnings (see subsection (5)),excluding in each case any exempt income.",
+  "text": "“General earnings” means— (a) earnings within Chapter 1 of Part 3, or (b) any amount treated as earnings (see subsection (5)), excluding in each case any exempt income.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/7/3",
   "date": "2026-07-15"
  },
@@ -163,14 +156,14 @@
  {
   "citation": "ITEPA s.7(5)",
   "title": "Meaning of “employment income”, “general earnings” and “specific employment income”",
-  "text": "Subsection (2)(b) or (3)(b) refers to any amount treated as earnings under— () Chapters 7 to 11 of this Part (agency workers, workers under arrangements made by intermediaries, ... workers providing services through managed service companies and purported umbrella companies), (b) Chapters 2 to 10 of Part 3 (the benefits code), (c) Chapter 12 of Part 3 (payments treated as earnings), () section 402B (termination payments, and other benefits, that cannot benefit from section 403 threshold), or (d) section 262 of CAA 2001 (balancing charges to be given effect by treating them as earnings).",
+  "text": "Subsection (2)(b) or (3)(b) refers to any amount treated as earnings under— (a) Chapters 7 to 11 of this Part (agency workers, workers under arrangements made by intermediaries, ... workers providing services through managed service companies and purported umbrella companies), (b) Chapters 2 to 10 of Part 3 (the benefits code), (c) Chapter 12 of Part 3 (payments treated as earnings), (ca) section 402B (termination payments, and other benefits, that cannot benefit from section 403 threshold), or (d) section 262 of CAA 2001 (balancing charges to be given effect by treating them as earnings).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/7/5",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.7(6)",
   "title": "Meaning of “employment income”, “general earnings” and “specific employment income”",
-  "text": "Subsection (2)(c) or (4) refers to any amount which counts as employment income by virtue of— (a) Part 6 (income which is not earnings or share-related), (b) Part 7 (income and exemptions relating to securities and securities options) () Part 7A (employment income provided through third parties), or (c) any other enactment.",
+  "text": "Subsection (2)(c) or (4) refers to any amount which counts as employment income by virtue of— (a) Part 6 (income which is not earnings or share-related), (b) Part 7 (income and exemptions relating to securities and securities options) (ba) Part 7A (employment income provided through third parties), or (c) any other enactment.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/7/6",
   "date": "2026-07-15"
  },
@@ -205,29 +198,8 @@
  {
   "citation": "ITEPA s.63(1)",
   "title": "The benefits code",
-  "text": "In the employment income Parts “the benefits code” means—",
+  "text": "In the employment income Parts “the benefits code” means— this Chapter, Chapter 3 (expenses payments), Chapter 4 (vouchers and credit-tokens), Chapter 5 (living accommodation), Chapter 6 (cars, vans and related benefits), Chapter 7 (loans), and ... ... Chapter 10 (residual liability to charge) ...",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/63/1",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.63(2)",
-  "title": "The benefits code",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/63/2",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.63(3)",
-  "title": "The benefits code",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/63/3",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.63(4)",
-  "title": "The benefits code",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/63/4",
   "date": "2026-07-15"
  },
  {
@@ -263,27 +235,6 @@
   "title": "Relationship between earnings and benefits code",
   "text": "In that case section 109 applies to determine the relationship between that Chapter and Chapter 1 of this Part.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/64/4",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.64(5)",
-  "title": "Relationship between earnings and benefits code",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/64/5",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.64(6)",
-  "title": "Relationship between earnings and benefits code",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/64/6",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.65",
-  "title": "Dispensations relating to benefits within provisions not applicable to lower-paid employment",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/65",
   "date": "2026-07-15"
  },
  {
@@ -324,7 +275,7 @@
  {
   "citation": "ITEPA s.67(1)",
   "title": "Meaning of “director” and “full-time working director”",
-  "text": "In the benefits code “director” means— (a) in relation to a company whose affairs are managed by a board of directors or similar body, a member of that body, (b) in relation to a company whose affairs are managed by a single director or similar person, that director or person, and (c) in relation to a company whose affairs are managed by the members themselves, a member of the company,and includes any person in accordance with whose directions or instructions the directors of the company (as defined above) are accustomed to act.",
+  "text": "In the benefits code “director” means— (a) in relation to a company whose affairs are managed by a board of directors or similar body, a member of that body, (b) in relation to a company whose affairs are managed by a single director or similar person, that director or person, and (c) in relation to a company whose affairs are managed by the members themselves, a member of the company, and includes any person in accordance with whose directions or instructions the directors of the company (as defined above) are accustomed to act.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/67/1",
   "date": "2026-07-15"
  },
@@ -352,21 +303,21 @@
  {
   "citation": "ITEPA s.68(2)",
   "title": "Meaning of “material interest” in a company",
-  "text": "Condition A is that the person (with or without one or more associates) or any associate of that person (with or without one or more other such associates) is— (a) the beneficial owner of, or (b) able to control, directly or through the medium of other companies or by any other indirect means,more than 5% of the ordinary share capital of the company.",
+  "text": "Condition A is that the person (with or without one or more associates) or any associate of that person (with or without one or more other such associates) is— (a) the beneficial owner of, or (b) able to control, directly or through the medium of other companies or by any other indirect means, more than 5% of the ordinary share capital of the company.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/68/2",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.68(3)",
   "title": "Meaning of “material interest” in a company",
-  "text": "Condition B is that, in the case of a close company, the person (with or without one or more associates) or any associate of that person (with or without one or more other such associates), possesses or is entitled to acquire, such rights as would— (a) in the event of the winding-up of the company, or (b) in any other circumstances,give an entitlement to receive more than 5% of the assets which would then be available for distribution among the participators.",
+  "text": "Condition B is that, in the case of a close company, the person (with or without one or more associates) or any associate of that person (with or without one or more other such associates), possesses or is entitled to acquire, such rights as would— (a) in the event of the winding-up of the company, or (b) in any other circumstances, give an entitlement to receive more than 5% of the assets which would then be available for distribution among the participators.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/68/3",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.68(4)",
   "title": "Meaning of “material interest” in a company",
-  "text": "In this section—",
+  "text": "In this section— “associate” has the meaning given by section 448 of CTA 2010 except that, for this purpose, “relative” in section 448(1) has the meaning given by subsection (5) below, and “participator” has the meaning given by section 454 of CTA 2010.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/68/4",
   "date": "2026-07-15"
  },
@@ -457,7 +408,7 @@
  {
   "citation": "ITEPA s.72(3)",
   "title": "Sums in respect of expenses treated as earnings",
-  "text": "The provisions are—",
+  "text": "The provisions are— section 336 (deductions for expenses: the general rule); section 337 (travel in performance of duties); section 338 (travel for necessary attendance); section 340 (travel between group employments); section 340A (travel between linked employments); section 341 (travel at start or finish of overseas employment); section 342 (travel between employments where duties performed abroad); section 343 (deduction for professional membership fees); section 344 (deduction for annual subscriptions); section 346 (deduction for employee liabilities); section 351 (expenses of ministers of religion); section 353 (deductions from earnings charged on remittance).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/72/3",
   "date": "2026-07-15"
  },
@@ -478,15 +429,8 @@
  {
   "citation": "ITEPA s.114(2)",
   "title": "Cars, vans and related benefits",
-  "text": "Where this Chapter applies to a car or van— (a) sections 120 to 148 provide for an amount in respect of the benefit of the car to be treated as earnings, (b) sections 149 to 153 provide for an amount in respect of the benefit of any fuel provided for the car to be treated as earnings, ... (c) sections 154 to 159 provide for an amount in respect of the benefit of the van to be treated as earnings; and",
+  "text": "Where this Chapter applies to a car or van— (a) sections 120 to 148 provide for an amount in respect of the benefit of the car to be treated as earnings, (b) sections 149 to 153 provide for an amount in respect of the benefit of any fuel provided for the car to be treated as earnings, ... (c) sections 154 to 159 provide for an amount in respect of the benefit of the van to be treated as earnings; and (d) sections 160 to 164 provide for an amount in respect of the benefit of any fuel provided for the van to be treated as earnings in certain circumstances.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/2",
-  "date": "2026-07-15"
- },
- {
-  "citation": "ITEPA s.114(3)",
-  "title": "Cars, vans and related benefits",
-  "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-  "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/3",
   "date": "2026-07-15"
  },
  {
@@ -499,21 +443,21 @@
  {
   "citation": "ITEPA s.114(4)",
   "title": "Cars, vans and related benefits",
-  "text": "The following provisions of this Chapter provide for further exceptions—",
+  "text": "The following provisions of this Chapter provide for further exceptions— section 167 (pooled cars); section 168 (pooled vans); section 169 (car available to more than one member of family or household employed by same employer). section 169A (van available to more than one member of family or household employed by same employer).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/114/4",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.115(1)",
   "title": "Meaning of “car” and “van”",
-  "text": "In this Chapter—",
+  "text": "In this Chapter— “car” means a mechanically propelled road vehicle which is not— a goods vehicle, a motor cycle, an invalid carriage, or a vehicle of a type not commonly used as a private vehicle and unsuitable to be so used; “van” means a mechanically propelled road vehicle which— is a goods vehicle, and has a design weight not exceeding 3,500 kilograms, and which is not a motor cycle.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/115/1",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.115(2)",
   "title": "Meaning of “car” and “van”",
-  "text": "For the purposes of subsection (1)—",
+  "text": "For the purposes of subsection (1)— “design weight” means the weight which a vehicle is designed or adapted not to exceed when in normal use and travelling on a road laden; “goods vehicle” means a vehicle of a construction primarily suited for the conveyance of goods or burden of any description; “invalid carriage” has the meaning given by section 185(1) of the Road Traffic Act 1988 (c. 52); “motor cycle” has the meaning given by section 185(1) of the Road Traffic Act 1988.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/115/2",
   "date": "2026-07-15"
  },
@@ -548,21 +492,21 @@
  {
   "citation": "ITEPA s.117(2)",
   "title": "Meaning of car or van made available by reason of employment",
-  "text": "Subsection (1) does not apply where— () the employer is an individual, and () the car or van in question is made available in the normal course of the employer's domestic, family or personal relationships.",
+  "text": "Subsection (1) does not apply where— (a) the employer is an individual, and (b) the car or van in question is made available in the normal course of the employer's domestic, family or personal relationships.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/117/2",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.117(3)",
   "title": "Meaning of car or van made available by reason of employment",
-  "text": "Subsection (1) does not apply where— () the employer carries on a vehicle hire business under which cars or vans of the same kind are made available to members of the public for hire, () the car or van in question is hired to the employee or member in the normal course of that business, and () in hiring that car or van the employee or member is acting as an ordinary member of the public.",
+  "text": "Subsection (1) does not apply where— (a) the employer carries on a vehicle hire business under which cars or vans of the same kind are made available to members of the public for hire, (b) the car or van in question is hired to the employee or member in the normal course of that business, and (c) in hiring that car or van the employee or member is acting as an ordinary member of the public.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/117/3",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.117(4)",
   "title": "Meaning of car or van made available by reason of employment",
-  "text": "Subsection (1) does not apply where— () the employer carries on a business under which cars or vans of the same kind are made available to members of the public for sale or lease, () the car or van in question is sold or leased to the employee or member in the normal course of that business, and () the terms on which the car or van is sold or leased to the employee or member might reasonably be expected to be agreed between the employer and a member of the public with whom the employer deals at arm’s length.",
+  "text": "Subsection (1) does not apply where— (a) the employer carries on a business under which cars or vans of the same kind are made available to members of the public for sale or lease, (b) the car or van in question is sold or leased to the employee or member in the normal course of that business, and (c) the terms on which the car or van is sold or leased to the employee or member might reasonably be expected to be agreed between the employer and a member of the public with whom the employer deals at arm’s length.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/117/4",
   "date": "2026-07-15"
  },
@@ -583,7 +527,7 @@
  {
   "citation": "ITEPA s.119(1)",
   "title": "Where alternative to benefit of low emission car or van offered",
-  "text": "This section applies where in a tax year— () a car is made available as mentioned in section 114(1), () the car's CO2 emissions figure (see sections 133 to 138) does not exceed 75 grams per kilometre, and () an alternative to the benefit of the car is offered.",
+  "text": "This section applies where in a tax year— (a) a car is made available as mentioned in section 114(1), (b) the car's CO2 emissions figure (see sections 133 to 138) does not exceed 75 grams per kilometre, and (c) an alternative to the benefit of the car is offered.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/119/1",
   "date": "2026-07-15"
  },
@@ -709,14 +653,14 @@
  {
   "citation": "ITEPA s.339(2)",
   "title": "Meaning of “workplace” and “permanent workplace”",
-  "text": "In this Part “permanent workplace”, in relation to an employment, means a place which— (a) the employee regularly attends in the performance of the duties of the employment, and (b) is not a temporary workplace.This is subject to subsections (4) and (8).",
+  "text": "In this Part “permanent workplace”, in relation to an employment, means a place which— (a) the employee regularly attends in the performance of the duties of the employment, and (b) is not a temporary workplace. This is subject to subsections (4) and (8).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/339/2",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.339(3)",
   "title": "Meaning of “workplace” and “permanent workplace”",
-  "text": "In subsection (2) “temporary workplace”, in relation to an employment, means a place which the employee attends in the performance of the duties of the employment— (a) for the purpose of performing a task of limited duration, or (b) for some other temporary purpose.This is subject to subsections (4) and (5).",
+  "text": "In subsection (2) “temporary workplace”, in relation to an employment, means a place which the employee attends in the performance of the duties of the employment— (a) for the purpose of performing a task of limited duration, or (b) for some other temporary purpose. This is subject to subsections (4) and (5).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/339/3",
   "date": "2026-07-15"
  },
@@ -863,7 +807,7 @@
  {
   "citation": "ITEPA s.341(8)",
   "title": "Travel at start or finish of overseas employment",
-  "text": "In this section—",
+  "text": "In this section— “starting travel expenses” means expenses incurred by the employee in travelling from a place in the United Kingdom to take up the employment, “finishing travel expenses” means expenses incurred by the employee in travelling to a place in the United Kingdom on the termination of the employment, and “employee” includes a person who is to be, or has ceased to be, an employee.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/341/8",
   "date": "2026-07-15"
  },
@@ -877,7 +821,7 @@
  {
   "citation": "ITEPA s.401(1)",
   "title": "Application of this Chapter",
-  "text": "This Chapter applies to payments and other benefits which are received directly or indirectly in consideration or in consequence of, or otherwise in connection with— (a) the termination of a person’s employment, (b) a change in the duties of a person’s employment, or (c) a change in the earnings from a person’s employment,by the person, or the person’s spouse or civil partner, blood relative, dependant or personal representatives.",
+  "text": "This Chapter applies to payments and other benefits which are received directly or indirectly in consideration or in consequence of, or otherwise in connection with— (a) the termination of a person’s employment, (b) a change in the duties of a person’s employment, or (c) a change in the earnings from a person’s employment, by the person, or the person’s spouse or civil partner, blood relative, dependant or personal representatives.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/401/1",
   "date": "2026-07-15"
  },
@@ -905,7 +849,7 @@
  {
   "citation": "ITEPA s.402(1)",
   "title": "Meaning of “benefit”",
-  "text": "In this Chapter “benefit” includes anything in respect of which, were it received for performance of the duties of the employment, an amount— (a) would be taxable earnings from the employment, or (b) would be such earnings apart from an earnings-only exemption.This is subject to subsections (2) to (4).",
+  "text": "In this Chapter “benefit” includes anything in respect of which, were it received for performance of the duties of the employment, an amount— (a) would be taxable earnings from the employment, or (b) would be such earnings apart from an earnings-only exemption. This is subject to subsections (2) to (4).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/402/1",
   "date": "2026-07-15"
  },
@@ -954,7 +898,7 @@
  {
   "citation": "ITEPA s.403(4)",
   "title": "Charge on payment or other benefit where threshold applies",
-  "text": "For the purposes of this Chapter the amount of a payment or benefit in respect of an employee or former employee exceeds the £30,000 threshold if and to the extent that, when aggregated with— () other payments or benefits in respect of the employee or former employee that are payments or benefits to which this section applies, and () other payments or benefits in respect of the employee or former employee that are payments or benefits— () received in the tax year 2017-18 or an earlier tax year, and () to which this Chapter applied in the tax year of receipt,it exceeds £30,000 according to the rules in section 404 (how the £30,000 threshold applies).",
+  "text": "For the purposes of this Chapter the amount of a payment or benefit in respect of an employee or former employee exceeds the £30,000 threshold if and to the extent that, when aggregated with— (a) other payments or benefits in respect of the employee or former employee that are payments or benefits to which this section applies, and (b) other payments or benefits in respect of the employee or former employee that are payments or benefits— (i) received in the tax year 2017-18 or an earlier tax year, and (ii) to which this Chapter applied in the tax year of receipt, it exceeds £30,000 according to the rules in section 404 (how the £30,000 threshold applies).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/403/4",
   "date": "2026-07-15"
  },
@@ -975,7 +919,7 @@
  {
   "citation": "ITEPA s.406(1)",
   "title": "Exception for death or disability payments and benefits",
-  "text": "This Chapter does not apply to a payment or other benefit provided— () in connection with the termination of employment by the death of an employee, or () on account of injury to, or disability of, an employee.",
+  "text": "This Chapter does not apply to a payment or other benefit provided— (a) in connection with the termination of employment by the death of an employee, or (b) on account of injury to, or disability of, an employee.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/406/1",
   "date": "2026-07-15"
  },
@@ -989,7 +933,7 @@
  {
   "citation": "ITEPA s.413(A1)",
   "title": "Exception in certain cases of foreign service",
-  "text": "This section applies to a payment or other benefit if— () the payment or other benefit is within section 401(1)(a), and the employee or former employee is non-UK resident for the tax year in which the employment terminates, or () the payment or other benefit is within section 401(1)(b) or (c).",
+  "text": "This section applies to a payment or other benefit if— (a) the payment or other benefit is within section 401(1)(a), and the employee or former employee is non-UK resident for the tax year in which the employment terminates, or (b) the payment or other benefit is within section 401(1)(b) or (c).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/A1",
   "date": "2026-07-15"
  },
@@ -1010,28 +954,28 @@
  {
   "citation": "ITEPA s.413(2A)",
   "title": "Exception in certain cases of foreign service",
-  "text": "This subsection applies to service in or after the tax year 2013-14— () to the extent that it consists of duties performed outside the United Kingdom in respect of which earnings would not be relevant earnings, or () if a deduction equal to the whole amount of the earnings from the employment was or would have been allowable under Chapter 6 of Part 5 (deductions from seafarers' earnings).",
+  "text": "This subsection applies to service in or after the tax year 2013-14— (a) to the extent that it consists of duties performed outside the United Kingdom in respect of which earnings would not be relevant earnings, or (b) if a deduction equal to the whole amount of the earnings from the employment was or would have been allowable under Chapter 6 of Part 5 (deductions from seafarers' earnings).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/2A",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.413(3)",
   "title": "Exception in certain cases of foreign service",
-  "text": "This subsection applies to service in or after the tax year 2003-04 but before the tax year 2013-14 such that— () any earnings from the employment would not be relevant earnings, or (b) a deduction equal to the whole amount of the earnings from the employment was or would have been allowable under Chapter 6 of Part 5 (deductions from seafarers' earnings).",
+  "text": "This subsection applies to service in or after the tax year 2003-04 but before the tax year 2013-14 such that— (a) any earnings from the employment would not be relevant earnings, or (b) a deduction equal to the whole amount of the earnings from the employment was or would have been allowable under Chapter 6 of Part 5 (deductions from seafarers' earnings).",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/3",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.413(3ZA)",
   "title": "Exception in certain cases of foreign service",
-  "text": "In subsection (2A)(a) “relevant earnings” means— () for service in or after the tax year 2025-26, earnings— () to which section 15 applies, and () if the employee is a qualifying new resident for the purposes of Chapter 5C of Part 2 for that tax year, which are not qualifying foreign general earnings within the meaning of section 41T (qualifying foreign general earnings), and () for service before tax year 2025-26, earnings to which section 15 applies and to which that section would apply even if the employee made a claim under section 809B of ITA 2007 (claim for remittance basis) for that year.",
+  "text": "In subsection (2A)(a) “relevant earnings” means— (a) for service in or after the tax year 2025-26, earnings— (i) to which section 15 applies, and (ii) if the employee is a qualifying new resident for the purposes of Chapter 5C of Part 2 for that tax year, which are not qualifying foreign general earnings within the meaning of section 41T (qualifying foreign general earnings), and (b) for service before tax year 2025-26, earnings to which section 15 applies and to which that section would apply even if the employee made a claim under section 809B of ITA 2007 (claim for remittance basis) for that year.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/3ZA",
   "date": "2026-07-15"
  },
  {
   "citation": "ITEPA s.413(3A)",
   "title": "Exception in certain cases of foreign service",
-  "text": "In subsection (3)(a) “relevant earnings” means— () for service in or after the tax year 2008-09, earnings— () which are for a tax year in which the employee is ordinarily UK resident, () to which section 15 applies, and () to which that section would apply, even if the employee made a claim under section 809B of ITA 2007 (claim for remittance basis) for that year, and () for service before the tax year 2008-09, general earnings to which section 15 or 21 as originally enacted applies.",
+  "text": "In subsection (3)(a) “relevant earnings” means— (a) for service in or after the tax year 2008-09, earnings— (i) which are for a tax year in which the employee is ordinarily UK resident, (ii) to which section 15 applies, and (iii) to which that section would apply, even if the employee made a claim under section 809B of ITA 2007 (claim for remittance basis) for that year, and (b) for service before the tax year 2008-09, general earnings to which section 15 or 21 as originally enacted applies.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/3A",
   "date": "2026-07-15"
  },
@@ -1052,7 +996,7 @@
  {
   "citation": "ITEPA s.413(6)",
   "title": "Exception in certain cases of foreign service",
-  "text": "This subsection applies to service before the tax year 1974-75 such that tax was not chargeable in respect of the emoluments of the employment— (a) in the tax year 1956-57 or later, under Case I of Schedule E, or (b) in earlier tax years, under Schedule E,or it would not have been so chargeable had there been any such emoluments.",
+  "text": "This subsection applies to service before the tax year 1974-75 such that tax was not chargeable in respect of the emoluments of the employment— (a) in the tax year 1956-57 or later, under Case I of Schedule E, or (b) in earlier tax years, under Schedule E, or it would not have been so chargeable had there been any such emoluments.",
   "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/413/6",
   "date": "2026-07-15"
  }
