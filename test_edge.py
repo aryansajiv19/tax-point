@@ -6,7 +6,7 @@ from streamlit.testing.v1 import AppTest
 
 import ask
 import search
-from mcp_server import get_section
+from search import get_section
 
 # search: odd input
 assert search.hybrid_search("") == search.hybrid_search("   ") == []

@@ -1,6 +1,4 @@
-chromadb
-rank_bm25
 anthropic
-certifi
-streamlit
-mcp>=2
+rank_bm25
+numpy
+fastembed

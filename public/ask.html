@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask · Tax Point</title>
+  <meta name="description" content="Ask a UK employment-tax question and get an answer cited to ITEPA 2003.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text x='7' y='26' font-size='26' font-family='Georgia' fill='%2300703c'>§</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><span class="mark">§</span>Tax Point</a>
+    <nav class="nav" aria-label="Main"><a href="/ask" aria-current="page">Ask</a><a href="/browse">Browse the Act</a><a href="/#how">How it works</a></nav>
+    <a class="gh" href="https://github.com/aryansajiv19/tax-point">GitHub ↗</a>
+  </div></header>
+
+  <main class="wrap desk">
+    <aside class="side">
+      <form id="form">
+        <textarea class="field" id="q" name="q" aria-label="Your question" maxlength="400" required
+          placeholder="Ask about employment income, benefits, expenses or termination payments"></textarea>
+        <div class="mode" role="radiogroup" aria-label="Answer mode">
+          <label><input type="radio" name="mode" value="quick" checked><span>Quick answer</span></label>
+          <label><input type="radio" name="mode" value="agent"><span>Research agent</span></label>
+        </div>
+        <p class="hint" id="mode-hint">Searches once and answers from the top five subsections. A few seconds.</p>
+        <button class="btn" id="go" type="submit">Ask the Act</button>
+      </form>
+      <section class="recent" id="recent" hidden>
+        <h2>Recent questions</h2>
+        <ul></ul>
+      </section>
+    </aside>
+
+    <article class="paper" id="out" aria-live="polite">
+      <div class="empty">
+        <h2>What do you want to know?</h2>
+        <p>Answers come only from ITEPA 2003, with every claim cited to the subsection. Try one of these:</p>
+        <div class="chips" id="examples"></div>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const EXAMPLES = ['Is a company car taxable?', 'Is commuting deductible?', 'What counts as earnings?',
+      'Are termination payments under £30,000 taxed?', 'What is a full-time working director?'];
+    const HINTS = { quick: 'Searches once and answers from the top five subsections. A few seconds.',
+      agent: 'Searches several times in the Act’s own words, follows cross-references and checks its citations. Up to a minute or two.' };
+    const $ = (s) => document.querySelector(s);
+    const form = $('#form'), q = $('#q'), out = $('#out'), go = $('#go');
+    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+    // Plain text from Claude -> paragraphs, bullet lists, **bold**, and [n] as citation markers. Escaped first.
+    function render(text) {
+      const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(\d+)\]([.,;:)]?)/g, '<span class="nw"><a class="cite" href="#src-$1">$1</a>$2</span>');
+      return text.trim().split(/\n\s*\n/).map((block) => {
+        const lines = block.split('\n');
+        if (lines.every((l) => /^\s*[-*•]\s/.test(l))) return '<ul>' + lines.map((l) => `<li>${inline(l.replace(/^\s*[-*•]\s/, ''))}</li>`).join('') + '</ul>';
+        return `<p>${lines.map(inline).join('<br>')}</p>`;
+      }).join('');
+    }
+
+    function store(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+    function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }
+
+    function showRecent() {
+      const items = store('tp:recent', []);
+      $('#recent').hidden = !items.length;
+      $('#recent ul').innerHTML = items.map((r) => `<li><a href="/ask?q=${encodeURIComponent(r.q)}${r.agent ? '&agent=1' : ''}">${esc(r.q)}</a></li>`).join('');
+    }
+    function remember(question, agent) {
+      const items = store('tp:recent', []).filter((r) => r.q !== question);
+      save('tp:recent', [{ q: question, agent }, ...items].slice(0, 8));
+      showRecent();
+    }
+
+    function mode() { return form.mode.value; }
+    form.addEventListener('change', () => { $('#mode-hint').textContent = HINTS[mode()]; });
+
+    let timer;
+    async function run(question, agent) {
+      clearInterval(timer);
+      go.disabled = true;
+      const started = Date.now();
+      out.innerHTML = `<h1 class="question">${esc(question)}</h1><div class="loading">
+        <p class="status" id="status">${agent ? 'Research agent at work' : 'Searching the Act'} <span id="secs"></span></p>
+        <div class="bar" style="width:92%"></div><div class="bar" style="width:84%"></div><div class="bar" style="width:66%"></div></div>`;
+      timer = setInterval(() => { const s = $('#secs'); if (s) s.textContent = `· ${Math.round((Date.now() - started) / 1000)}s`; }, 1000);
+      try {
+        const res = await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question, agent }) });
+        const data = await res.json().catch(() => ({ error: 'The server sent an unexpected reply. Try again.' }));
+        if (!res.ok || data.error) throw new Error(data.error || `Request failed (${res.status}).`);
+        show(question, data, (Date.now() - started) / 1000);
+        remember(question, agent);
+      } catch (e) {
+        out.innerHTML = `<h1 class="question">${esc(question)}</h1><p class="err"><b>Could not get an answer.</b> ${esc(e.message)}</p>`;
+      } finally {
+        clearInterval(timer);
+        go.disabled = false;
+      }
+    }
+
+    function show(question, data, secs) {
+      const NO = 'insufficient evidence';
+      const rest = data.answer.trim().slice(NO.length).replace(/^[\s.]+|[\s.]+$/g, '');
+      const body = data.answered
+        ? `<div class="answer">${render(data.answer)}</div>`
+        : `<p class="none"><b>No answer found.</b> None of the sections checked cover this question. Try naming the provision or using the Act’s wording.${rest ? '<br><br>' + esc(rest) : ''}</p>`;
+      const steps = data.steps.length
+        ? `<details class="steps-log"><summary>How the agent got here (${data.steps.length} steps)</summary><ol>${data.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></details>` : '';
+      const sources = data.sources.map((c) => `<div class="src" id="src-${c.n}">
+          <div class="margin">[${c.n}] ${esc(c.citation.replace(/^ITEPA /, ''))}<small>in force ${esc(c.date)}</small></div>
+          <div><div class="src-title">${esc(c.title)}</div><div class="src-text">${esc(c.text)}</div>
+          <a class="ext" href="${esc(c.url)}" target="_blank" rel="noopener">Read on legislation.gov.uk ↗</a></div></div>`).join('');
+      out.innerHTML = `<h1 class="question">${esc(question)}</h1>${body}
+        <div class="meta"><span>${data.answered ? 'Answered' : 'Checked'} ${secs < 0.3 ? '(cached)' : `in ${secs.toFixed(1)}s`} from ${data.sources.length} subsection${data.sources.length === 1 ? '' : 's'}</span>
+        <button type="button" id="copy">Copy link</button></div>${steps}
+        <section class="sources"><h3>${data.answered ? 'Sources' : 'Sections checked'}</h3>${sources}</section>`;
+      $('#copy').onclick = (e) => navigator.clipboard?.writeText(location.href).then(() => { e.target.textContent = 'Link copied'; });
+    }
+
+    // Clicking a citation marker highlights its source.
+    out.addEventListener('click', (e) => {
+      const a = e.target.closest('a.cite');
+      if (!a) return;
+      const el = document.querySelector(a.getAttribute('href'));
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      el.classList.add('flash');
+      setTimeout(() => el.classList.remove('flash'), 1400);
+    });
+
+    function start(question, agent, push) {
+      question = question.replace(/\s+/g, ' ').trim();
+      if (!question) return;
+      q.value = question;
+      form.mode.value = agent ? 'agent' : 'quick';
+      $('#mode-hint').textContent = HINTS[mode()];
+      if (push) history.pushState(null, '', `/ask?q=${encodeURIComponent(question)}${agent ? '&agent=1' : ''}`);
+      document.title = `${question} · Tax Point`;
+      run(question, agent);
+    }
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); start(q.value, mode() === 'agent', true); });
+    q.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+    $('#examples').innerHTML = EXAMPLES.map((x) => `<button type="button" class="chip">${esc(x)}</button>`).join('');
+    $('#examples').addEventListener('click', (e) => { if (e.target.matches('.chip')) start(e.target.textContent, mode() === 'agent', true); });
+
+    function fromUrl() {
+      const p = new URLSearchParams(location.search);
+      if (p.get('q')) start(p.get('q'), p.get('agent') === '1', false);
+    }
+    window.addEventListener('popstate', fromUrl);
+    showRecent();
+    fromUrl();
+    if (!q.value) q.focus();
+  </script>
+</body>
+</html>

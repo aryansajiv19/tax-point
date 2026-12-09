@@ -1,0 +1,14 @@
+.venv
+chroma
+__pycache__
+.serena
+.streamlit
+.impeccable
+brag-output*
+app.py
+ingest.py
+eval.py
+eval_agent.py
+test_*.py
+mcp_server.py
+README.md

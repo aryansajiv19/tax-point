@@ -1,49 +1,65 @@
 # Tax Point
 
-A small retrieval-augmented generation (RAG) system that answers UK employment-tax questions **only** from the text of the Income Tax (Earnings and Pensions) Act 2003 (ITEPA), citing each source, for example `[1] ITEPA s.62(2)`. If the retrieved sources don't cover a question, it replies `insufficient evidence` instead of guessing.
+**UK employment tax, answered from the statute.** Ask a question in plain English and Tax Point answers **only** from the text of the Income Tax (Earnings and Pensions) Act 2003 (ITEPA), citing every claim to the subsection, for example `[1] ITEPA s.62(2)`. If the Act doesn't cover the question, it says so instead of guessing.
+
+**Live:** [tax-point.vercel.app](https://tax-point.vercel.app) · Python · Claude · hybrid search (BM25 + vectors) · MCP server · Vercel
+
+![Tax Point answering "Is commuting deductible?" with numbered citations to ITEPA s.338(2) and s.337(1)](docs/ask.png)
+
+## What's in it
+
+- **Ask:** a quick answer (one hybrid search → Claude, about 3 s) or the **research agent** (searches in the Act's own words, follows cross-references, then a second Claude pass checks each sentence against its sources). Click a citation to jump to the exact subsection text.
+- **Browse the Act:** all 35 indexed sections and 143 subsections, filterable, each linked to legislation.gov.uk.
+- **Refuses rather than invents:** an answer with no citation, or one citing a source that doesn't exist, is replaced with "no answer found".
+- **MCP server:** the same index as `search_itepa` and `get_section` tools for Claude Code or any MCP client.
 
 ```
 legislation.gov.uk XML ──ingest.py──▶ chunks.json (143 subsections: citation, text, url, date)
                                           │
-                       embed.py ──────────┼─────────▶ Chroma (all-MiniLM-L6-v2, cosine)
+                       embed.py ──────────┼─────────▶ vectors.npy (all-MiniLM-L6-v2 via ONNX, cosine)
                                           │                    │
                        search.py:  BM25 (rank_bm25) ── RRF ── vector
                                           │
-                       ask.py:  top 5 ──▶ Claude ("answer ONLY from sources, cite [n]") ──▶ CLI / app.py (Streamlit)
+                       ask.py / agent.py: top 5 ──▶ Claude ("answer ONLY from sources, cite [n]")
+                                          │
+                     api/ask.py (Vercel function) ──▶ public/ (Home · Ask · Browse)
 ```
 
 | File | What it does |
 |---|---|
-| `ingest.py` | Fetches 36 ITEPA sections (charge, earnings, benefits code, cars, expenses, travel, termination payments) and splits them at **subsection** boundaries, so each chunk carries a real legal citation. |
-| `embed.py` | Embeds each chunk (title + text) into a persistent Chroma collection, using cosine distance. |
-| `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`), always keeping each retriever's #1 result. |
+| `ingest.py` | Fetches 36 ITEPA sections (charge, earnings, benefits code, cars, expenses, travel, termination payments; s.65 is repealed, so 35 have text) and splits them at **subsection** boundaries, so each chunk carries a real legal citation. |
+| `embed.py` | Embeds each chunk (title + text) with all-MiniLM-L6-v2 (fastembed, ONNX) into `vectors.npy`, small enough to ship with the serverless function. |
+| `search.py` | BM25 keyword search and vector search, 10 candidates each, merged with reciprocal rank fusion (`score = Σ 1/(60 + rank)`), always keeping each retriever's #1 result. Also `get_section(citation)` for exact lookup. |
 | `ask.py` | `ask(question)`: hybrid top 5 → Claude with a grounding prompt → answer with `[n]` citations or `insufficient evidence`. Also an interactive CLI. |
-| `app.py` | Streamlit UI with cited sources and a switch for the research agent. |
-| `mcp_server.py` | MCP server exposing `search_itepa(question)` and `get_section(citation)`, so any MCP client can search the index. Returns sources only; the client writes the answer. |
-| `test_mcp.py` | Starts the server and calls both tools over MCP. |
 | `agent.py` | Research agent: searches in the Act's own words, follows references, answers, then a second Claude call reviews the citations. |
-| `eval_agent.py` | Plain search vs agent on 10 new questions, the known miss and 2 refusals (calls Claude). |
-| `test_edge.py` | Offline edge-case checks. |
+| `api/ask.py`, `api/sections.py` | Vercel Python functions: answers (with input limits, a per-IP rate limit and an answer cache) and the Browse index. |
+| `public/` | The web app: home, Ask workspace and Browse pages. Plain HTML, CSS and JavaScript. |
+| `mcp_server.py` | MCP server exposing `search_itepa(question)` and `get_section(citation)`. Returns sources only; the client writes the answer. |
+| `app.py` | The original Streamlit UI, kept for local use. |
 | `eval.py` | Retrieval evaluation on 11 question → expected-citation pairs (hit@5), comparing vector-only with hybrid. |
+| `eval_agent.py` | Plain search vs agent on 10 new questions, the known miss and 2 refusals (calls Claude). |
+| `test_edge.py`, `test_mcp.py` | Offline edge-case checks; MCP round trip. |
 
-## Run
+## Run locally
 
 ```bash
-uv venv -p 3.13 .venv && uv pip install -p .venv -r requirements.txt
+uv venv -p 3.13 .venv && uv pip install -p .venv -r requirements-dev.txt
 .venv/bin/python ingest.py      # fetch + chunk  -> chunks.json
-.venv/bin/python embed.py       # embed          -> ./chroma
-.venv/bin/python search.py      # hybrid vs vector demo
+.venv/bin/python embed.py       # embed          -> vectors.npy
 .venv/bin/python eval.py        # retrieval hit@5
 .venv/bin/python ask.py "is a company car taxable"
 .venv/bin/python agent.py "can I deduct travel from home to my permanent workplace"
-.venv/bin/python test_edge.py
-.venv/bin/streamlit run app.py
+.venv/bin/python test_edge.py && .venv/bin/python test_mcp.py
+vercel dev                      # web app at http://localhost:3000 (or: .venv/bin/streamlit run app.py)
 ```
 
-MCP (needs `embed.py` to have run; no API key): `.venv/bin/python test_mcp.py` to check, then from the repo folder
-`claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"` to use it in Claude Code.
+MCP (no API key): from the repo folder, `claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"`.
 
 Auth for Claude: either `export ANTHROPIC_API_KEY=...` or `ant auth login` (the SDK picks up the CLI profile).
+
+## Deploy
+
+`vercel deploy --prod`. `requirements.txt` holds only what the functions need; set `ANTHROPIC_API_KEY` in the project's environment variables. The embedding model downloads to `/tmp` on a cold start.
 
 ## Results
 
@@ -59,6 +75,6 @@ Auth for Claude: either `export ANTHROPIC_API_KEY=...` or `ant auth login` (the 
 
 - **Vocabulary gap:** "travel from home to my permanent workplace" misses s.338(2) in plain search (the agent finds it), because that subsection says "ordinary commuting" and the definition linking the two lives in another subsection. The agent rewrites the query; plain search still needs this, or definition context in each chunk.
 - **Subsections out of context:** "Subsection (1) does not apply to…" means little on its own. Fix: contextual chunking (prepend the section heading or a summary of the parent section).
-- **Only 36 sections of one Act.** No HMRC manuals and no case law yet, so there's no way to cite how a tribunal has read a provision.
+- **Only 35 sections of one Act.** No HMRC manuals and no case law yet, so there's no way to cite how a tribunal has read a provision.
 - **Point in time:** each chunk stores the version date the API returned for it, but there's no history. A real tax tool needs the law *as at* the tax year in question.
 - **Limited answer-level evaluation.** Plain answers are only checked for missing or non-existent citation numbers. The agent also has Claude review whether sources support the claims, but that review has not itself been measured.
