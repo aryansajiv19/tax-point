@@ -7,7 +7,11 @@ from functools import cache
 from pathlib import Path
 
 import numpy as np
-from fastembed import TextEmbedding
+
+# Serverless home dirs are read-only; Hugging Face's downloader caches and logs under HF_HOME, so keep it in /tmp.
+os.environ.setdefault("HF_HOME", str(Path(tempfile.gettempdir()) / "hf"))
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # xet keeps its own cache/logs under $HOME; plain HTTP is enough for one model
+from fastembed import TextEmbedding  # noqa: E402
 
 HERE = Path(__file__).parent  # so it works from any folder (e.g. launched by an MCP client)
 VECTORS = HERE / "vectors.npy"
