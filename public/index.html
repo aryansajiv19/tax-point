@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tax Point: UK employment tax, answered from the statute</title>
+  <meta name="description" content="Ask a UK employment-tax question. Tax Point answers only from the text of ITEPA 2003, citing every claim to the subsection, and says so when the Act doesn't cover it.">
+  <meta property="og:title" content="Tax Point">
+  <meta property="og:description" content="UK employment tax, answered from the statute and cited to the subsection.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text x='7' y='26' font-size='26' font-family='Georgia' fill='%2300703c'>§</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><span class="mark">§</span>Tax Point</a>
+    <nav class="nav" aria-label="Main"><a href="/ask">Ask</a><a href="/browse">Browse the Act</a><a href="/#how">How it works</a></nav>
+    <a class="gh" href="https://github.com/aryansajiv19/tax-point">GitHub ↗</a>
+  </div></header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="kicker">ITEPA 2003 · Employment income</p>
+        <h1>UK employment tax, answered from the statute.</h1>
+        <p class="lede">Ask in plain English. Tax Point searches the Income Tax (Earnings and Pensions) Act 2003 and answers only from its text, citing every claim to the subsection. If the Act doesn't cover your question, it tells you.</p>
+        <form class="askbar" action="/ask" method="get" role="search">
+          <input class="field" id="q" name="q" aria-label="Your question" maxlength="400" required placeholder="e.g. Is my company car taxable?" autocomplete="off">
+          <button class="btn" type="submit">Ask the Act</button>
+        </form>
+        <div class="chips">
+          <a class="chip" href="/ask?q=Is%20a%20company%20car%20taxable%3F">Is a company car taxable?</a>
+          <a class="chip" href="/ask?q=Is%20commuting%20deductible%3F">Is commuting deductible?</a>
+          <a class="chip" href="/ask?q=What%20counts%20as%20earnings%3F">What counts as earnings?</a>
+        </div>
+      </div>
+      <aside class="specimen" aria-label="Example answer">
+        <p class="kicker">Specimen answer</p>
+        <p class="q">Is a company car taxable?</p>
+        <p class="a">Generally yes, where the car chapter applies for that tax year: the cash equivalent of the benefit of the car is treated as earnings from the employment<span class="nw"><a class="cite" href="/browse#s120">1</a>.</span> The cash equivalent can be nil<span class="nw"><a class="cite" href="/browse#s120">2</a>.</span></p>
+        <div class="src"><b>[1] s.120(1)</b><span class="muted">Benefit of car treated as earnings</span></div>
+        <div class="src"><b>[2] s.120(2)</b><span class="muted">Benefit of car treated as earnings</span></div>
+      </aside>
+    </section>
+
+    <section class="band" id="how">
+      <p class="kicker">How it works</p>
+      <h2>Search the Act, answer from it, check the citations.</h2>
+      <ol class="steps" style="padding:0;margin:0">
+        <li><h3>Search</h3><p>Keyword (BM25) and meaning-based (vector) search run together and are merged, so exact legal phrases and plain-English questions both land.</p></li>
+        <li><h3>Answer</h3><p>Claude reads the top five subsections and answers from those only. Every claim carries a citation you can click through to the text.</p></li>
+        <li><h3>Check</h3><p>Answers without valid citations are refused. The research agent goes further: it follows cross-references, then a second pass checks each sentence against its sources.</p></li>
+      </ol>
+    </section>
+
+    <section class="band">
+      <p class="kicker">Measured, not guessed</p>
+      <div class="stats">
+        <div class="stat"><b>35</b><span>sections of ITEPA indexed, split into 143 subsections</span></div>
+        <div class="stat"><b>10/11</b><span>test questions with the right subsection in the top 5 (vector search alone: 9/11)</span></div>
+        <div class="stat"><b>10/10</b><span>new questions where the research agent cited the expected subsection</span></div>
+        <div class="stat"><b>0</b><span>answers shown without a citation; it says “no answer found” instead</span></div>
+      </div>
+    </section>
+
+    <section class="band">
+      <p class="limits"><b style="color:var(--ink)">Limits.</b> Tax Point covers 35 sections of one Act: the charge to tax, earnings, company cars, expenses and travel, and termination payments. It is a research tool, not tax advice. Check the cited text, and ask a professional before you rely on it.</p>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <span>Built by Aryan Sajiv · Text from legislation.gov.uk, Open Government Licence v3.0</span>
+    <span><a href="https://github.com/aryansajiv19/tax-point">Source on GitHub</a></span>
+  </div></footer>
+</body>
+</html>

@@ -5,7 +5,7 @@ import sys
 import anthropic
 
 from ask import MODEL, NO_ANSWER, check, cited_numbers, format_sources, text_of
-from mcp_server import get_section, search_itepa
+from search import get_section, hybrid_search as search_itepa
 
 MAX_ROUNDS = 5  # caps cost and time
 

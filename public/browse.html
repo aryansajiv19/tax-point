@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse the Act · Tax Point</title>
+  <meta name="description" content="Every section of ITEPA 2003 that Tax Point answers from, subsection by subsection.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text x='7' y='26' font-size='26' font-family='Georgia' fill='%2300703c'>§</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="/"><span class="mark">§</span>Tax Point</a>
+    <nav class="nav" aria-label="Main"><a href="/ask">Ask</a><a href="/browse" aria-current="page">Browse the Act</a><a href="/#how">How it works</a></nav>
+    <a class="gh" href="https://github.com/aryansajiv19/tax-point">GitHub ↗</a>
+  </div></header>
+
+  <main class="wrap browse">
+    <nav class="toc" id="toc" aria-label="Parts"></nav>
+    <div>
+      <p class="kicker">Income Tax (Earnings and Pensions) Act 2003</p>
+      <h1>Browse the Act</h1>
+      <p class="muted" id="count">Loading the index…</p>
+      <input class="field" id="filter" type="search" aria-label="Filter subsections" placeholder="Filter by word or section, e.g. “commuting” or “s.336”">
+      <div id="list"></div>
+    </div>
+  </main>
+
+  <script>
+    const GROUPS = [
+      ['charge', 'The charge to tax', 1, 7], ['earnings', 'Earnings and the benefits code', 62, 72],
+      ['cars', 'Company cars and vans', 114, 120], ['expenses', 'Expenses and travel', 336, 341],
+      ['termination', 'Termination payments', 401, 413]];
+    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const $ = (s) => document.querySelector(s);
+    let sections = []; // [{num, title, subs: [chunk]}]
+
+    function mark(text, term) {
+      const safe = esc(text);
+      if (!term) return safe;
+      const re = new RegExp(esc(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+      return safe.replace(re, (m) => `<mark>${m}</mark>`);
+    }
+
+    function draw() {
+      const term = $('#filter').value.trim();
+      const t = term.toLowerCase();
+      let shown = 0;
+      $('#list').innerHTML = GROUPS.map(([id, name, lo, hi]) => {
+        const secs = sections.filter((s) => s.num >= lo && s.num <= hi).map((s) => {
+          const subs = !t ? s.subs : s.subs.filter((c) => `${c.citation} ${c.title} ${c.text}`.toLowerCase().includes(t)
+            || `s.${s.num}`.startsWith(t.replace(/^s\.?\s*/, 's.')) && t.length > 1);
+          if (!subs.length) return '';
+          shown += subs.length;
+          return `<details class="section" id="s${s.num}" ${t ? 'open' : ''}>
+            <summary><b>s.${s.num}</b><span>${mark(s.title, term)}</span><small>${s.subs.length} subsection${s.subs.length === 1 ? '' : 's'}</small></summary>
+            ${subs.map((c) => `<div class="sub"><div class="n">${esc(c.citation.replace(/^ITEPA s\.\d+[A-Z]*/, '') || '—')}</div><div>
+              <div class="src-text">${mark(c.text, term)}</div>
+              <div class="links"><a href="/ask?q=${encodeURIComponent('What does ' + c.citation.replace('ITEPA ', '') + ' of ITEPA say?')}">Ask about this</a>
+              <a href="${esc(c.url)}" target="_blank" rel="noopener">legislation.gov.uk ↗</a><span class="muted">in force ${esc(c.date)}</span></div></div></div>`).join('')}
+          </details>`;
+        }).join('');
+        return secs ? `<section class="group" id="${id}"><h2>${name}</h2>${secs}</section>` : '';
+      }).join('') || '<p class="muted" style="margin-top:2rem">Nothing in the index matches that. Try the Act’s own wording.</p>';
+      $('#count').textContent = t ? `${shown} subsection${shown === 1 ? '' : 's'} match “${term}”.`
+        : `${sections.length} sections, ${sections.reduce((n, s) => n + s.subs.length, 0)} subsections. These are the only texts Tax Point answers from.`;
+    }
+
+    fetch('/api/sections').then((r) => { if (!r.ok) throw new Error(); return r.json(); }).then((chunks) => {
+      const bySec = new Map();
+      for (const c of chunks) {
+        const num = parseInt(c.citation.match(/s\.(\d+)/)[1], 10);
+        if (!bySec.has(num)) bySec.set(num, { num, title: c.title, subs: [] });
+        bySec.get(num).subs.push(c);
+      }
+      sections = [...bySec.values()].sort((a, b) => a.num - b.num);
+      $('#toc').innerHTML = GROUPS.map(([id, name]) => `<a href="#${id}">${name}</a>`).join('');
+      draw();
+      const target = location.hash && document.querySelector(location.hash);
+      if (target) { if (target.tagName === 'DETAILS') target.open = true; target.scrollIntoView(); }
+    }).catch(() => { $('#count').textContent = 'Could not load the index. Refresh to try again.'; });
+
+    let wait;
+    $('#filter').addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(draw, 120); });
+  </script>
+</body>
+</html>
