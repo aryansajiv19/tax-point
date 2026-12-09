@@ -8,9 +8,12 @@ from pathlib import Path
 
 import numpy as np
 
-# Serverless home dirs are read-only; Hugging Face's downloader caches and logs under HF_HOME, so keep it in /tmp.
-os.environ.setdefault("HF_HOME", str(Path(tempfile.gettempdir()) / "hf"))
-os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # xet keeps its own cache/logs under $HOME; plain HTTP is enough for one model
+# On Vercel the home dir is read-only and /tmp is private to the instance, so caches go there. Elsewhere /tmp can be
+# shared with other users (who could plant a model file), so keep the normal per-user caches.
+TMP_CACHE = Path(tempfile.gettempdir()) if os.environ.get("VERCEL") else None
+if TMP_CACHE:
+    os.environ.setdefault("HF_HOME", str(TMP_CACHE / "hf"))
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # xet keeps its own cache/logs under $HOME
 from fastembed import TextEmbedding  # noqa: E402
 
 HERE = Path(__file__).parent  # so it works from any folder (e.g. launched by an MCP client)
@@ -20,9 +23,9 @@ IDS_FILE = HERE / "vectors.json"  # citation of each row, so a stale file is cau
 
 @cache
 def model():
-    # 384-dim, runs locally via ONNX, no API key. /tmp because serverless file systems are read-only elsewhere.
+    # 384-dim, runs locally via ONNX, no API key.
     return TextEmbedding("sentence-transformers/all-MiniLM-L6-v2",
-                         cache_dir=os.environ.get("FASTEMBED_CACHE", str(Path(tempfile.gettempdir()) / "fastembed")))
+                         cache_dir=str((TMP_CACHE or Path.home() / ".cache") / "fastembed"))
 
 
 def embed(texts):
