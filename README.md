@@ -211,7 +211,7 @@ vercel dev                        # web app at http://localhost:3000
 .venv/bin/python test_edge.py     # offline edge cases: odd input, stale index, citation parsing, lookups
 .venv/bin/python test_mcp.py      # starts the MCP server and calls both tools over stdio
 .venv/bin/python eval.py          # retrieval hit@5 on 64 questions, no API calls (fails below the floor)
-.venv/bin/python eval_answers.py  # both modes on 73 questions + Claude grader (calls Claude, ~$5)
+.venv/bin/python eval_answers.py  # both modes on 73 questions + Claude grader (calls Claude, costs money)
 ```
 
 **Use it from Claude Code (MCP, no API key needed):**
