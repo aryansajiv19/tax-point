@@ -17,6 +17,7 @@
   <img alt="Retrieval hit@5" src="https://img.shields.io/badge/retrieval%20hit%405-10%2F11-00703c?style=flat-square">
   <img alt="MCP server" src="https://img.shields.io/badge/MCP-server-16213a?style=flat-square">
   <img alt="Deployed on Vercel" src="https://img.shields.io/badge/deploy-Vercel-16213a?style=flat-square">
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-16213a?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -241,6 +242,6 @@ Tax Point is a research tool, not tax advice.
 ---
 
 <p align="center">
-  Built by <a href="https://aryansajiv.vercel.app">Aryan Sajiv</a> ·
+  Built by <a href="https://aryansajiv.vercel.app">Aryan Sajiv</a> · Code under the <a href="LICENSE">MIT licence</a> ·
   Legislation text © Crown copyright, from <a href="https://www.legislation.gov.uk">legislation.gov.uk</a> under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>
 </p>

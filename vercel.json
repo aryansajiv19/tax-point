@@ -6,8 +6,7 @@
   "trailingSlash": false,
   "functions": {
     "api/ask.py": {
-      "maxDuration": 120,
-      "memory": 2048
+      "maxDuration": 120
     }
   },
   "headers": [
