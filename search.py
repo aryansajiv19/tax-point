@@ -1,4 +1,5 @@
 """Step 3: BM25 keyword search + vector search, merged with reciprocal rank fusion (RRF)."""
+
 import json
 import re
 import sys
@@ -7,7 +8,7 @@ from rank_bm25 import BM25Okapi
 
 from embed import HERE, vector_search
 
-CHUNKS = {c["citation"]: c for c in json.load(open(HERE / "chunks.json"))}
+CHUNKS = {c["citation"]: c for c in json.loads((HERE / "chunks.json").read_text())}
 IDS = list(CHUNKS)
 
 
@@ -15,12 +16,12 @@ def tokenize(s):
     return re.findall(r"[a-z0-9]+", s.lower())
 
 
-BM25 = BM25Okapi([tokenize(f'{c["title"]} {c["text"]}') for c in CHUNKS.values()])
+BM25 = BM25Okapi([tokenize(f"{c['title']} {c['text']}") for c in CHUNKS.values()])
 
 
 def bm25_search(query, k=20):
     scores = BM25.get_scores(tokenize(query))
-    ranked = sorted(zip(IDS, scores), key=lambda x: -x[1])[:k]
+    ranked = sorted(zip(IDS, scores, strict=True), key=lambda x: -x[1])[:k]
     return [(cid, s) for cid, s in ranked if s > 0]  # 0 = no words in common, so not a match
 
 
@@ -47,13 +48,16 @@ def hybrid_search(query, n=5, candidates=10):
     return [CHUNKS[cid] for cid in ids]
 
 
-
 def get_section(citation: str) -> list[dict]:
     """Get exact text by citation, e.g. "s.62" (whole section) or "s.62(2)" (one subsection).
     Returns an empty list if the index does not contain it."""
     # accepts "62", "Section 62(2)", "ITEPA 2003 s.62(2)(a)" (returns s.62(2), which contains (a))
-    m = re.fullmatch(r"(?:ITEPA\s+)?(?:2003\s+)?(?:s\.?|sections?)?\s*(\d+[A-Z]*)\s*(\(\w+\))?(?:\s*\(\w+\))*"
-                     r"(?:\s+(?:of\s+)?ITEPA(?:\s+2003)?)?", citation.strip(), re.I)
+    m = re.fullmatch(
+        r"(?:ITEPA\s+)?(?:2003\s+)?(?:s\.?|sections?)?\s*(\d+[A-Z]*)\s*(\(\w+\))?(?:\s*\(\w+\))*"
+        r"(?:\s+(?:of\s+)?ITEPA(?:\s+2003)?)?",
+        citation.strip(),
+        re.I,
+    )
     if not m:
         return []
     want = f"ITEPA s.{m[1].upper()}"

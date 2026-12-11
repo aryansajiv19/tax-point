@@ -1,15 +1,16 @@
 """Step 1: fetch ITEPA 2003 sections from legislation.gov.uk, chunk by subsection, save chunks.json."""
+
 import json
 import ssl
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 import certifi  # python.org builds ship without CA certs
 
-NS = {"l": "http://www.legislation.gov.uk/namespaces/legislation",
-      "dct": "http://purl.org/dc/terms/"}
-L = "{%s}" % NS["l"]
+NS = {"l": "http://www.legislation.gov.uk/namespaces/legislation", "dct": "http://purl.org/dc/terms/"}
+L = f"{{{NS['l']}}}"
 SSL = ssl.create_default_context(cafile=certifi.where())
 BASE = "https://www.legislation.gov.uk/ukpga/2003/1/section/{}/data.xml"
 
@@ -74,7 +75,7 @@ def chunks_for(num):
 if __name__ == "__main__":
     chunks = []
     for n in SECTIONS:
-        for attempt in range(3):
+        for _attempt in range(3):
             try:
                 got = [c for c in chunks_for(n) if any(ch.isalpha() for ch in c["text"])]  # drop repealed (". . . .")
                 break
@@ -90,5 +91,5 @@ if __name__ == "__main__":
     ids = [c["citation"] for c in chunks]
     assert len(ids) == len(set(ids)), "duplicate citations"
     assert not [c for c in chunks if c["text"].endswith("—") or "()" in c["text"]], "cut-off text or empty label"
-    json.dump(chunks, open("chunks.json", "w"), indent=1, ensure_ascii=False)
+    Path("chunks.json").write_text(json.dumps(chunks, indent=1, ensure_ascii=False))
     print(f"\n{len(chunks)} chunks from {len(SECTIONS)} sections -> chunks.json")

@@ -1,4 +1,5 @@
 """POST /api/ask {"question": str, "agent": bool} -> {"answer", "answered", "sources", "steps"}. Vercel Python function."""
+
 import json
 import sys
 import time
@@ -25,8 +26,12 @@ def answer(question, use_agent):
     else:
         text, chunks = ask(question)
         sources, steps = dict(enumerate(chunks, 1)), []
-    return {"answer": text, "answered": not text.strip().lower().startswith(NO_ANSWER),
-            "sources": [{"n": n, **c} for n, c in sources.items()], "steps": steps}
+    return {
+        "answer": text,
+        "answered": not text.strip().lower().startswith(NO_ANSWER),
+        "sources": [{"n": n, **c} for n, c in sources.items()],
+        "steps": steps,
+    }
 
 
 def limited(ip, now):
@@ -51,7 +56,7 @@ class handler(BaseHTTPRequestHandler):
             question = " ".join(str(body.get("question", "")).split())
             use_agent = body.get("agent") is True
         except (ValueError, AttributeError):
-            return self.reply(400, {"error": "Send JSON like {\"question\": \"...\"}."})
+            return self.reply(400, {"error": 'Send JSON like {"question": "..."}.'})
         if not question:
             return self.reply(400, {"error": "Type a question first."})
         if len(question) > MAX_QUESTION:
@@ -63,5 +68,9 @@ class handler(BaseHTTPRequestHandler):
             return self.reply(200, answer(question, use_agent))
         except Exception as e:  # no key, Claude down, reply cut off: say so plainly, no traceback
             print(f"ask failed: {type(e).__name__}: {e}", file=sys.stderr)
-            msg = str(e) if isinstance(e, RuntimeError) else "The answer service is unavailable right now. Try again shortly."
+            msg = (
+                str(e)
+                if isinstance(e, RuntimeError)
+                else "The answer service is unavailable right now. Try again shortly."
+            )
             return self.reply(502, {"error": msg})

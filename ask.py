@@ -1,4 +1,5 @@
 """Step 4: ask(question) -> answer grounded ONLY in retrieved ITEPA chunks, with [n] citations. CLI included."""
+
 import re
 import sys
 
@@ -17,8 +18,9 @@ Rules:
 
 
 def format_sources(chunks):
-    return "\n\n".join(f'[{i}] {c["citation"]} ({c["title"]}), in force {c["date"]}\n{c["text"]}'
-                       for i, c in enumerate(chunks, 1))
+    return "\n\n".join(
+        f"[{i}] {c['citation']} ({c['title']}), in force {c['date']}\n{c['text']}" for i, c in enumerate(chunks, 1)
+    )
 
 
 def text_of(msg):
@@ -52,8 +54,11 @@ def ask(question, k=5):
     if not chunks:
         return NO_ANSWER, []
     msg = anthropic.Anthropic().messages.create(
-        model=MODEL, max_tokens=4096, system=SYSTEM,
-        messages=[{"role": "user", "content": f"Sources:\n\n{format_sources(chunks)}\n\nQuestion: {question}"}])
+        model=MODEL,
+        max_tokens=4096,
+        system=SYSTEM,
+        messages=[{"role": "user", "content": f"Sources:\n\n{format_sources(chunks)}\n\nQuestion: {question}"}],
+    )
     return check(text_of(msg), range(1, len(chunks) + 1)), chunks
 
 

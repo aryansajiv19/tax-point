@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Install
+        run: uv venv -p 3.12 .venv && uv pip install -p .venv -r requirements-dev.txt
+
+      - name: Lint
+        run: .venv/bin/ruff check . && .venv/bin/ruff format --check .
+
+      - name: Cache embedding model
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-all-MiniLM-L6-v2
+
+      - name: Edge-case tests (offline)
+        run: .venv/bin/python test_edge.py
+
+      - name: MCP server round trip
+        run: .venv/bin/python test_mcp.py
+
+      - name: Retrieval eval (fails below the hit@5 floor)
+        run: .venv/bin/python eval.py

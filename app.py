@@ -1,4 +1,5 @@
 """Streamlit UI over ask(). Run: .venv/bin/streamlit run app.py"""
+
 import html
 import re
 
@@ -21,7 +22,8 @@ def get_answer(question, use_agent):
 
 st.set_page_config(page_title="Tax Point", page_icon="§", layout="centered")
 
-st.markdown("""
+st.markdown(
+    """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
 :root { --ink:#16213A; --green:#00703C; --rule:#DDE2E8; --muted:#5C6675; --paper:#FBFCFD; }
@@ -61,25 +63,33 @@ st.markdown("""
 @media (max-width: 600px) { .tp-src { grid-template-columns: 1fr; gap: .4rem; } .stApp h1.tp-title { font-size: 2rem; } }
 #MainMenu, footer, header [data-testid="stToolbar"] { visibility: hidden; }
 </style>
-""", unsafe_allow_html=True)
+""",
+    unsafe_allow_html=True,
+)
 
 EXAMPLES = ["Is a company car taxable?", "Is commuting deductible?", "What counts as earnings?"]
 
-st.markdown('<h1 class="tp-title"><span class="tp-mark">§</span>Tax Point</h1>'
-            '<p class="tp-sub">Answers drawn only from the Income Tax (Earnings and Pensions) Act 2003, '
-            'cited to the subsection.</p>', unsafe_allow_html=True)
+st.markdown(
+    '<h1 class="tp-title"><span class="tp-mark">§</span>Tax Point</h1>'
+    '<p class="tp-sub">Answers drawn only from the Income Tax (Earnings and Pensions) Act 2003, '
+    "cited to the subsection.</p>",
+    unsafe_allow_html=True,
+)
 
 if "q" not in st.session_state:
     st.session_state.q = ""
-q = st.text_input("Question", key="q", placeholder="Ask about employment income, benefits or expenses",
-                  label_visibility="collapsed")
+q = st.text_input(
+    "Question", key="q", placeholder="Ask about employment income, benefits or expenses", label_visibility="collapsed"
+)
 cols = st.columns([1, 1, 1, 0.4])
-for col, ex in zip(cols, EXAMPLES):
+for col, ex in zip(cols, EXAMPLES, strict=False):
     # on_click runs before the rerun, so it can set the input's value (direct assignment after the widget errors)
     col.button(ex, use_container_width=True, on_click=lambda ex=ex: st.session_state.update(q=ex))
 
-use_agent = st.toggle("Research agent", help="Searches several times in the Act's own words, looks up related "
-                      "sections and checks its citations. Slower.")
+use_agent = st.toggle(
+    "Research agent",
+    help="Searches several times in the Act's own words, looks up related sections and checks its citations. Slower.",
+)
 
 
 def render_answer(text):
@@ -98,10 +108,13 @@ if q:
             st.stop()
     answered = not answer.strip().lower().startswith(NO_ANSWER)
     if not answered:
-        rest = html.escape(answer.strip()[len(NO_ANSWER):].strip(" .\n"), quote=False)
-        st.markdown(f'<div class="tp-none"><b>No answer found.</b> None of the sections checked '
-                    f'cover this question. Try naming the provision or using the Act\'s wording.'
-                    f'{"<br><br>" + rest if rest else ""}</div>', unsafe_allow_html=True)
+        rest = html.escape(answer.strip()[len(NO_ANSWER) :].strip(" .\n"), quote=False)
+        st.markdown(
+            f'<div class="tp-none"><b>No answer found.</b> None of the sections checked '
+            f"cover this question. Try naming the provision or using the Act's wording."
+            f"{'<br><br>' + rest if rest else ''}</div>",
+            unsafe_allow_html=True,
+        )
     else:
         st.markdown(f'<div class="tp-answer">\n\n{render_answer(answer)}\n\n</div>', unsafe_allow_html=True)
 
@@ -113,9 +126,13 @@ if q:
     rows = "".join(
         f'<div class="tp-src" id="src-{i}">'
         f'<div class="tp-margin">[{i}] {html.escape(c["citation"].removeprefix("ITEPA "))}'
-        f'<small>in force {html.escape(c["date"])}</small></div>'
+        f"<small>in force {html.escape(c['date'])}</small></div>"
         f'<div><div class="tp-src-title">{html.escape(c["title"])}</div>'
         f'<div class="tp-src-text">{html.escape(c["text"])}</div>'
         f'<a href="{html.escape(c["url"])}" target="_blank">Read on legislation.gov.uk</a></div></div>'
-        for i, c in sources.items())
-    st.markdown(f'<div class="tp-sources"><h3>{"Sources" if answered else "Sections checked"}</h3>{rows}</div>', unsafe_allow_html=True)
+        for i, c in sources.items()
+    )
+    st.markdown(
+        f'<div class="tp-sources"><h3>{"Sources" if answered else "Sections checked"}</h3>{rows}</div>',
+        unsafe_allow_html=True,
+    )
