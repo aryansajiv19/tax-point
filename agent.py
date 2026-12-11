@@ -1,19 +1,27 @@
 """Research agent: search in the law's own words, follow references, answer, then check every citation.
 Run: .venv/bin/python agent.py "can I deduct travel from home to my permanent workplace" """
+
 import sys
 
 import anthropic
 
 from ask import MODEL, NO_ANSWER, check, cited_numbers, format_sources, text_of
-from search import get_section, hybrid_search as search_itepa
+from search import get_section
+from search import hybrid_search as search_itepa
 
 MAX_ROUNDS = 5  # caps cost and time
 
 TOOLS = [
-    {"name": "search_itepa", "description": "Search ITEPA 2003. Returns the 5 best-matching subsections.",
-     "input_schema": {"type": "object", "properties": {"question": {"type": "string"}}, "required": ["question"]}},
-    {"name": "get_section", "description": 'Get exact text: "s.62" (whole section) or "s.62(2)" (one subsection).',
-     "input_schema": {"type": "object", "properties": {"citation": {"type": "string"}}, "required": ["citation"]}},
+    {
+        "name": "search_itepa",
+        "description": "Search ITEPA 2003. Returns the 5 best-matching subsections.",
+        "input_schema": {"type": "object", "properties": {"question": {"type": "string"}}, "required": ["question"]},
+    },
+    {
+        "name": "get_section",
+        "description": 'Get exact text: "s.62" (whole section) or "s.62(2)" (one subsection).',
+        "input_schema": {"type": "object", "properties": {"citation": {"type": "string"}}, "required": ["citation"]},
+    },
 ]
 RUN = {"search_itepa": lambda a: search_itepa(a["question"]), "get_section": lambda a: get_section(a["citation"])}
 
@@ -40,8 +48,14 @@ def research(question):
     messages = [{"role": "user", "content": question}]
     for round_no in range(MAX_ROUNDS + 1):
         last = round_no == MAX_ROUNDS
-        msg = client.messages.create(model=MODEL, max_tokens=4096, system=RESEARCH, tools=TOOLS, messages=messages,
-                                     tool_choice={"type": "none" if last else "auto"})
+        msg = client.messages.create(
+            model=MODEL,
+            max_tokens=4096,
+            system=RESEARCH,
+            tools=TOOLS,
+            messages=messages,
+            tool_choice={"type": "none" if last else "auto"},
+        )
         calls = [b for b in msg.content if b.type == "tool_use"]
         if not calls:
             break
@@ -53,23 +67,35 @@ def research(question):
             for c in found:
                 sources.setdefault(c["citation"], c)
             order = list(sources)
-            text = "\n\n".join(f'[{order.index(c["citation"]) + 1}] {c["citation"]} ({c["title"]})\n{c["text"]}'
-                               for c in found)
+            text = "\n\n".join(
+                f"[{order.index(c['citation']) + 1}] {c['citation']} ({c['title']})\n{c['text']}" for c in found
+            )
             results.append({"type": "tool_result", "tool_use_id": call.id, "content": text or "Not in the index."})
         messages.append({"role": "user", "content": results})
     draft, numbered = text_of(msg), dict(enumerate(sources.values(), 1))
     if not numbered or draft.lower().startswith(NO_ANSWER):
         return NO_ANSWER, numbered, steps
 
-    review = client.messages.create(model=MODEL, max_tokens=4096, system=REVIEW, messages=[{"role": "user", "content":
-        f"Sources:\n\n{format_sources(numbered.values())}\n\nQuestion: {question}\n\nDraft:\n{draft}"}])
+    review = client.messages.create(
+        model=MODEL,
+        max_tokens=4096,
+        system=REVIEW,
+        messages=[
+            {
+                "role": "user",
+                "content": f"Sources:\n\n{format_sources(numbered.values())}\n\nQuestion: {question}\n\nDraft:\n{draft}",
+            }
+        ],
+    )
     answer = text_of(review)
     steps.append("review: " + ("no changes" if answer == draft else "edited the draft"))
     return check(answer, numbered), numbered, steps
 
 
 if __name__ == "__main__":
-    answer, sources, steps = research(" ".join(sys.argv[1:]) or "can I deduct travel from home to my permanent workplace")
+    answer, sources, steps = research(
+        " ".join(sys.argv[1:]) or "can I deduct travel from home to my permanent workplace"
+    )
     print("Steps:", *steps, sep="\n  - ")
     print(f"\n{answer}\n\nSources:")
     for n in sorted(cited_numbers(answer)):

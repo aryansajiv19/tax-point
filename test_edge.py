@@ -1,4 +1,5 @@
 """Offline edge-case checks (no Claude calls). Run: .venv/bin/python test_edge.py"""
+
 from types import SimpleNamespace as N
 from unittest.mock import patch
 
@@ -14,7 +15,7 @@ assert search.bm25_search("asdfqwer") == []
 for q in ["???", "税金", "<script>", "car " * 5000]:
     assert search.hybrid_search(q)
 for bad in ([], [("ITEPA s.999", 0.1)]):  # database empty / out of date
-    with patch("search.vector_search", lambda *a, **k: bad):
+    with patch("search.vector_search", lambda *a, bad=bad, **k: bad):
         try:
             search.hybrid_search("car")
             raise SystemExit("should have failed")

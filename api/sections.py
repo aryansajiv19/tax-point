@@ -1,5 +1,5 @@
 """GET /api/sections -> every indexed subsection, for the Browse page. No model, no Claude."""
-import json
+
 from http.server import BaseHTTPRequestHandler
 from pathlib import Path
 

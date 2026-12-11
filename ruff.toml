@@ -1,0 +1,9 @@
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv", "chroma"]
+
+[lint]
+# pycodestyle, pyflakes, import order, bugbear, pyupgrade, simplify
+select = ["E", "W", "F", "I", "B", "UP", "SIM"]
+# Long strings (CSS, prompts) are the only E501 hits; `ruff format` already enforces line length for code.
+ignore = ["E501"]

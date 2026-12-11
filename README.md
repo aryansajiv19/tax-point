@@ -11,12 +11,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/aryansajiv19/tax-point/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/aryansajiv19/tax-point/ci.yml?branch=main&style=flat-square&label=CI"></a>
   <a href="https://tax-point.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/demo-tax--point.vercel.app-00703c?style=flat-square"></a>
   <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-16213a?style=flat-square">
   <img alt="Claude" src="https://img.shields.io/badge/LLM-Claude-16213a?style=flat-square">
-  <img alt="Retrieval hit@5" src="https://img.shields.io/badge/retrieval%20hit%405-10%2F11-00703c?style=flat-square">
+  <img alt="Retrieval hit@5" src="https://img.shields.io/badge/retrieval%20hit%405-58%2F64-00703c?style=flat-square">
   <img alt="MCP server" src="https://img.shields.io/badge/MCP-server-16213a?style=flat-square">
   <img alt="Deployed on Vercel" src="https://img.shields.io/badge/deploy-Vercel-16213a?style=flat-square">
+  <img alt="Agent answers graded correct" src="https://img.shields.io/badge/agent%20answers%20correct-63%2F64-00703c?style=flat-square">
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-16213a?style=flat-square"></a>
 </p>
 
@@ -112,45 +114,53 @@ The vector index is a precomputed 215 KB `vectors.npy` rather than a vector data
 
 ## Evaluation
 
-All numbers come from scripts in this repo and can be re-run.
+73 questions in [`evals/questions.json`](evals/questions.json): 64 the Act answers and 9 it doesn't (VAT, capital gains, inheritance tax, NI and so on). They cover plain-English questions, exact statutory phrases, and questions that need two or more sections. Each answerable question lists the subsection(s) that answer it and a reference answer taken from the statute text. Raw per-question results are in [`evals/results.json`](evals/results.json).
 
-**Retrieval** (`eval.py`, no API calls): is the expected subsection in the top 5?
+**Retrieval** (`eval.py`, no API calls, runs in CI): is an expected subsection in the top 5?
 
-| Retriever | hit@5 |
-|---|---|
-| Vector only | 9 / 11 |
-| **Hybrid (BM25 + vector, RRF, top-1 kept)** | **10 / 11** |
+| Retriever | hit@5 | MRR |
+|---|---|---|
+| BM25 only | 47 / 64 (73%) | 0.62 |
+| Vector only | 52 / 64 (81%) | 0.61 |
+| **Hybrid (BM25 + vector, RRF, top-1 kept)** | **58 / 64 (91%)** | **0.66** |
 
-**Answers** (`eval_agent.py`): 10 questions written *before* the agent first ran, plus the known retrieval miss and 2 out-of-scope questions.
+CI fails if hybrid hit@5 drops below the measured 58/64.
 
-| | Result |
-|---|---|
-| Expected subsection in plain-search top 5 | 9 / 10 |
-| Expected subsection cited in the agent's final answer | **10 / 10** |
-| Known miss ("travel from home to my permanent workplace") | Answered by the agent |
-| Out-of-scope questions (corporation tax, National Insurance) | **2 / 2 refused** |
+**Answers** (`eval_answers.py`, calls Claude): every question through both modes. A separate Claude grader compares each answer with the reference and marks it correct, partial or incorrect. Hedging that never reaches the reference's conclusion counts as partial.
+
+| | Quick answer | Research agent |
+|---|---|---|
+| Graded correct | 50 / 64 (78%) | **63 / 64 (98%)** |
+| Partial | 2 | 1 |
+| **Incorrect** | **0** | **0** |
+| Answerable but refused ("no answer found") | 12 | 0 |
+| Cites an expected subsection | 52 / 64 | **64 / 64** |
+| Out-of-scope questions refused | **9 / 9** | **9 / 9** |
+
+Neither mode gave a wrong answer: when the quick answer couldn't find support, it refused instead. Its 12 refusals are mostly vocabulary gaps ("tip" when the Act says "gratuity", "motorbike" when it says "motor cycle") and questions that need two sections. The agent closes both by searching again in the Act's wording.
 
 **What the evals taught me**
 
 - **Hybrid wins on exact legal phrases.** For "wholly, exclusively and necessarily", s.336(1) isn't in the vector top 20, but BM25 ranks it #1.
 - **RRF rewards agreement, and that can hurt.** For "what counts as earnings", vector search ranks s.62(2) #1 but BM25 doesn't find it, so plain RRF pushed it to 6th, out of the top 5, and Claude answered "insufficient evidence". Always keeping each retriever's #1 fixed it.
 - **More candidates isn't always better.** With 20 candidates per retriever, s.336(1) fell to 8th; with 10 it ranks 3rd.
+- **The cheap mode fails safe.** Quick answers trade coverage for caution: 0 incorrect, at the cost of 12 refusals the agent would have answered.
 
-**Caveats.** The sets are small and written by someone who had read the Act. The agent reads more sources than plain search, and these evals measure citations, not full legal correctness.
+**Caveats.** The questions and reference answers were written from the statute text during development, not by a tax professional. The `v1` questions were written before the agent first ran; the `v2` questions came later but weren't used to tune anything. The grader is the same model family as the system it grades, so its verdicts are a strong signal, not ground truth. I read the partial verdicts and a sample of the correct ones, and they hold up. None of this is a measure of tax advice quality.
 
 ## Engineering decisions
 
 | Decision | Why | Trade-off |
 |---|---|---|
 | Chunk by subsection, not by token count | Every retrieved unit is citable, and answers point at real legal references | Subsections like "Subsection (1) does not apply…" lose context on their own |
-| Hybrid retrieval with a top-1 guard | Covers both statutory phrasing and plain English, measured as 10/11 against 9/11 | Two indexes to keep in sync, which `embed.py` rebuilds from `chunks.json` |
+| Hybrid retrieval with a top-1 guard | Covers both statutory phrasing and plain English: 58/64 against 52/64 for vectors alone | Two indexes to keep in sync, which `embed.py` rebuilds from `chunks.json` |
 | Deterministic citation guard after generation | Refusal shouldn't depend on the model obeying a prompt | Some correct but uncited answers get refused |
 | A second review pass in the agent | Catches claims that cite a real source which doesn't actually support them | Roughly doubles the agent's cost per question |
 | NumPy over a vector database | 143 vectors, sub-millisecond search, fits a serverless function | Would need an ANN index at tens of thousands of chunks |
 | Stdlib HTTP handlers and plain HTML, no frameworks | No build step, fast cold starts, small attack surface | More hand-written UI code |
 | In-memory rate limit and answer cache | Zero infrastructure for a demo | Per instance only; a shared store (or Vercel firewall rules) for real traffic |
 
-Moving from the original Streamlit prototype to Vercel meant replacing Chroma with precomputed ONNX embeddings of the same model. Retrieval scores were unchanged (9/11 and 10/11) after the swap.
+Moving from the original Streamlit prototype to Vercel meant replacing Chroma with precomputed ONNX embeddings of the same model. Retrieval scores on the original 11-question set were unchanged (9/11 and 10/11) after the swap.
 
 ## API
 
@@ -194,13 +204,14 @@ export ANTHROPIC_API_KEY=sk-ant-...
 vercel dev                        # web app at http://localhost:3000
 ```
 
-**Tests and evals**
+**Tests and evals.** CI runs lint, both test suites and the retrieval eval on every push and pull request.
 
 ```bash
+.venv/bin/ruff check . && .venv/bin/ruff format --check .   # lint + formatting
 .venv/bin/python test_edge.py     # offline edge cases: odd input, stale index, citation parsing, lookups
 .venv/bin/python test_mcp.py      # starts the MCP server and calls both tools over stdio
-.venv/bin/python eval.py          # retrieval hit@5, no API calls
-.venv/bin/python eval_agent.py    # end-to-end agent eval (calls Claude)
+.venv/bin/python eval.py          # retrieval hit@5 on 64 questions, no API calls (fails below the floor)
+.venv/bin/python eval_answers.py  # both modes on 73 questions + Claude grader (calls Claude, ~$5)
 ```
 
 **Use it from Claude Code (MCP, no API key needed):**
@@ -225,7 +236,9 @@ claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"
 │   └── sections.py    GET /api/sections
 ├── public/            web app: Home, Ask, Browse (plain HTML/CSS/JS)
 ├── app.py             original Streamlit prototype, kept for local use
-├── eval.py · eval_agent.py · test_edge.py · test_mcp.py
+├── evals/             73 questions with expected citations and reference answers; latest results
+├── eval.py · eval_answers.py · test_edge.py · test_mcp.py
+├── .github/workflows/ CI: ruff, tests, retrieval eval
 └── docs/              logo, screenshots, demo film poster and GIF
 ```
 
@@ -235,7 +248,7 @@ claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"
 - **Subsections out of context.** Next step: contextual chunking, prepending the section heading or a short parent summary to each chunk.
 - **Coverage.** 35 sections of one Act. No HMRC manuals or case law yet, so there's no way to cite how a tribunal has read a provision.
 - **Point in time.** Each chunk stores its version date, but there's no history. A real tax tool needs the law as it stood in the tax year in question.
-- **Answer-level evaluation.** The agent's review pass hasn't itself been measured. A labelled set of supported and unsupported claims would do it.
+- **Evaluation depth.** 73 questions written by one person, graded by an LLM. Next steps: questions from real users, a tax professional's labels on a sample to calibrate the grader, and measuring the agent's review pass on its own.
 
 Tax Point is a research tool, not tax advice.
 

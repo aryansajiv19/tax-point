@@ -1,0 +1,2272 @@
+[
+ {
+  "id": "v1-01",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(2)",
+   "ITEPA s.62(1)",
+   "ITEPA s.7(2)",
+   "ITEPA s.7(6)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.62, \"earnings\" in relation to an employment means:\n\n- (a) any salary, wages or fee [1];\n- (b) any gratuity or other profit or incidental benefit of any kind obtained by the employee, if it is money or money's worth [1]; or\n- (c) anything else that constitutes an emolument of the employment [1].\n\nThis definition applies to the employment income Parts [2].\n\nRelated points on \"employment income\" (a wider term):\n- It covers earnings within Chapter 1 of Part 3, any amount treated as earnings, and any amount which counts as employment income [3].\n- Amounts that count as employment income include those arising under Part 6 (income which is not earnings or share-related), Part 7 (securities and securities options), Part 7A (employment income provided through third parties), or any other enactment [5].\n\nThe sources do not say anything further about how \"emolument\" or \"money's worth\" is interpreted.",
+  "verdict": "correct",
+  "why": "The answer reproduces the three limbs of the s.62 definition (salary/wages/fee; gratuity or other profit or incidental benefit that is money or money's worth; any other emolument), matching the reference, with extra accurate detail."
+ },
+ {
+  "id": "v1-02",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(3)",
+   "ITEPA s.62(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.62(3), \"money's worth\" means something that is either:\n\n- (a) of direct monetary value to the employee, or\n- (b) capable of being converted into money or something of direct monetary value to the employee [1].\n\nThe definition applies for the purposes of s.62(2) [1]. That subsection includes within \"earnings\" any gratuity or other profit or incidental benefit of any kind obtained by the employee if it is money or money's worth [2].",
+  "verdict": "correct",
+  "why": "The answer gives both limbs of the definition (direct monetary value to the employee, or capable of conversion into money or something of direct monetary value), matching the reference, with accurate extra context on s.62."
+ },
+ {
+  "id": "v1-03",
+  "set": "v1",
+  "kind": "legal",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.336(1)",
+   "ITEPA s.337(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Where the phrase appears:** \"wholly, exclusively and necessarily\" is the second limb of the general rule for deducting expenses from earnings in ITEPA s.336(1). A deduction is allowed only if both of the following apply:\n- (a) the employee is obliged to incur and pay the amount as holder of the employment, and\n- (b) the amount is incurred wholly, exclusively and necessarily in the performance of the duties of the employment. [2]\n\n**Related travel rule:** s.337(1) is narrower. It allows a deduction for travel expenses if the employee is obliged to incur and pay them as holder of the employment, and they are \"necessarily incurred on travelling in the performance of the duties of the employment\". [4] It uses \"necessarily\" but not \"wholly\" or \"exclusively\".\n\n**Limits of the sources:** They do not say what \"wholly\", \"exclusively\" or \"necessarily\" mean in practice, so I cannot say more on that.",
+  "verdict": "correct",
+  "why": "It states the s.336(1) general rule with both conditions: the employee is obliged to incur and pay the amount as holder of the employment, and it is incurred wholly, exclusively and necessarily in performing the duties; the extra s.337 detail is accurate."
+ },
+ {
+  "id": "v1-04",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(2)",
+   "ITEPA s.120(3)",
+   "ITEPA s.119(1)",
+   "ITEPA s.120(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Generally yes, where the car rules apply, but the sources don't say when they apply.**\n\n- If the relevant Chapter applies to a car for a tax year, the cash equivalent of the car's benefit is treated as earnings from the employment for that year [5].\n- In that case the employee is \"chargeable to tax in respect of the car\", even if the cash equivalent is nil [1][3].\n- Section 119 refers to a car \"made available as mentioned in section 114(1)\" [4]. The text of s.114(1) is not provided, so I can't say from these sources exactly when a car is caught.\n- The sources also don't give how the cash equivalent is calculated, so I can't say how much tax is due.\n\nFor the conditions that trigger the charge and the calculation, the answer is: insufficient evidence.",
+  "verdict": "partial",
+  "why": "It matches the reference's core rule (cash equivalent treated as earnings where the car chapter applies), but it says it cannot state when the chapter applies and omits the conditions of availability by reason of employment and private use."
+ },
+ {
+  "id": "v1-05",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(2)",
+   "ITEPA s.67(3)",
+   "ITEPA s.67(1)"
+  ],
+  "cites_expected": true,
+  "answer": "In the benefits code, a \"full-time working director\" is a director who is required to devote substantially the whole of his time to the service of the company in a managerial or technical capacity [2].\n\n\"Director\" itself is defined in s.67(1):\n- For a company managed by a board of directors or similar body, it means a member of that body [3].\n- For a company managed by a single director or similar person, it means that director or person [3].\n- For a company managed by the members themselves, it means a member of the company [3].\n- It also includes any person in accordance with whose directions or instructions the directors are accustomed to act [3].\n\nA person is not treated as one of those instruction-givers merely because the directors act on advice given by that person in a professional capacity [1].",
+  "verdict": "correct",
+  "why": "The answer states the reference definition verbatim (director required to devote substantially the whole of his time to the company's service in a managerial or technical capacity), and the additional detail on the definition of 'director' is accurate and does not contradict it."
+ },
+ {
+  "id": "v1-06",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(2)",
+   "ITEPA s.68(1)",
+   "ITEPA s.68(4)",
+   "ITEPA s.68(3)",
+   "ITEPA s.68(5)"
+  ],
+  "cites_expected": true,
+  "answer": "**Material interest in a company (ITEPA s.68)**\n\nFor the purposes of the benefits code, a person has a material interest in a company if condition A or condition B is met [2].\n\n**Condition A:** The person (with or without associates), or any associate of that person (with or without other associates), is either:\n- the beneficial owner of, or\n- able to control, directly, through other companies or by any other indirect means,\n\nmore than 5% of the company's ordinary share capital [1].\n\n**Condition B:** This applies only to a close company. The person (with or without associates), or any associate (with or without other associates), possesses or is entitled to acquire rights that would give an entitlement to receive more than 5% of the assets available for distribution among the participators. This applies either on a winding-up or in any other circumstances [4].\n\n**Definitions:**\n- \"Associate\" has the meaning in CTA 2010 s.448, except that \"relative\" in s.448(1) has the meaning given by s.68(5). \"Participator\" has the meaning in CTA 2010 s.454 [3].\n- A is a relative of B if A is:\n  - B's spouse or civil partner;\n  - a parent, child or remoter direct-line relation of B or of B's spouse or civil partner;\n  - a brother or sister of B or of B's spouse or civil partner; or\n  - the spouse or civil partner of a person within the direct-line or sibling categories above [5].",
+  "verdict": "correct",
+  "why": "It states the A-or-B structure, Condition A (beneficial ownership or control of more than 5% of ordinary share capital, alone or with associates) and Condition B (close company, more than 5% of assets on winding-up), with accurate extra detail."
+ },
+ {
+  "id": "v1-07",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.337(1)",
+   "ITEPA s.338(2)",
+   "ITEPA s.336(3)",
+   "ITEPA s.338(3)"
+  ],
+  "cites_expected": true,
+  "answer": "No. Under the sources, ordinary commuting is not deductible as a travel expense.\n\n- Section 338(2) states that the travel-expense deduction does not apply to the expenses of ordinary commuting, or to travel between any two places that is for practical purposes substantially ordinary commuting [2].\n- \"Ordinary commuting\" means travel between the employee's home and a permanent workplace, or between a place that is not a workplace and a permanent workplace [4].\n- The travel deduction itself is only available where the expenses are necessarily incurred on travelling in the performance of the duties of the employment [1].\n\nThe general expenses rule in s.336(1) does not appear to offer an alternative route. Section 336(3) says no deduction is allowed under that section for an amount deductible under sections 337 to 342 (travel expenses) [3]. The sources do not say expressly whether s.336(1) could apply to commuting costs that s.338(2) excludes, so I cannot say more on that point.",
+  "verdict": "correct",
+  "why": "The answer concludes ordinary commuting is not deductible and cites the exclusion for ordinary commuting and travel that is for practical purposes substantially ordinary commuting, matching the reference; the extra detail is accurate."
+ },
+ {
+  "id": "v1-08",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(5)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(2)"
+  ],
+  "cites_expected": true,
+  "answer": "The sources describe the \"24 month rule\" as follows:\n\n- **Temporary workplace defined:** A temporary workplace is a place the employee attends in performing their duties either (a) to perform a task of limited duration, or (b) for some other temporary purpose. This is subject to subsections (4) and (5) [2].\n\n- **The 24-month limit:** Under s.339(5), a place is not regarded as a temporary workplace if the employee's attendance is in the course of a period of continuous work at that place lasting more than 24 months [1].\n\n- **Related test:** A place also loses temporary status if the continuous work covers all or almost all of the period for which the employee is likely to hold the employment [1].\n\n- **Reasonable-assumption test:** The same applies where, at the time of attendance, it is reasonable to assume that the attendance will be part of such a period (more than 24 months, or all or almost all of the employment) [1].\n\n- **Consequence:** A permanent workplace is a place the employee regularly attends in performing their duties that is not a temporary workplace [3]. A place that fails the temporary test because of s.339(5) can therefore be a permanent workplace, provided the other conditions are met [1][3].\n\nThe sources do not cover subsection (4), so I cannot say how it modifies these rules. Nor do they cover how continuity of work is assessed, or the tax consequences (such as travel expense relief) of a place being permanent or temporary.",
+  "verdict": "correct",
+  "why": "It states all the reference's conditions: more than 24 months of continuous work, all or almost all of the likely period of employment, and the reasonable-assumption test; the extra detail is accurate."
+ },
+ {
+  "id": "v1-09",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(4)",
+   "ITEPA s.403(1)",
+   "ITEPA s.403(5)",
+   "ITEPA s.7(5)",
+   "ITEPA s.403(6)"
+  ],
+  "cites_expected": true,
+  "answer": "Based on the sources provided:\n\n- **Charge on the excess:** A payment or benefit to which s.403 applies counts as employment income for the relevant tax year only if and to the extent that it exceeds the £30,000 threshold [2].\n- **Aggregation:** Whether the threshold is exceeded is worked out by aggregating the payment with two groups, applying the rules in s.404 [1]:\n  - other payments or benefits for the same employee or former employee to which s.403 applies [1];\n  - payments or benefits received in 2017-18 or earlier years to which the Chapter applied in the year of receipt [1].\n- **After death:** If the payment is received after the employee's death, the excess over £30,000 (per s.404) counts as the personal representatives' employment income. Tax is assessed on them and is a debt payable out of the estate [3].\n- **Taxable person:** This means the person for whom s.403(1) or (5) treats an amount as employment income, or for whom s.402B(1) treats an amount as earnings [5].\n- **Payments outside the threshold:** Amounts treated as earnings under s.402B are described as termination payments and other benefits that cannot benefit from the s.403 threshold [4].\n\nThe sources do not say which payments s.403 applies to, what s.404's rules are, or what s.402B covers beyond that description. I can't answer those points from them.",
+  "verdict": "correct",
+  "why": "It states that the payment counts as employment income only to the extent it exceeds £30,000 and that the threshold is tested by aggregating with other s.403 payments, matching the reference; the extra details on earlier years, death and s.402B are accurate additions."
+ },
+ {
+  "id": "v1-10",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(1)",
+   "ITEPA s.403(5)",
+   "ITEPA s.406(2)",
+   "ITEPA s.401(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Yes, within limits.**\n\n- The termination payments Chapter does not apply to a payment or benefit provided in connection with termination of employment by the employee's death. [1]\n- It also does not apply to a payment or benefit provided on account of injury to, or disability of, an employee. [1]\n- \"Injury\" includes psychiatric injury but not injured feelings. [3]\n\n**Context:** The Chapter otherwise covers payments received directly or indirectly in connection with termination of employment, a change in duties, or a change in earnings. [5] Where s.403 applies and the payment is received after the employee's death, the amount over £30,000 counts as the personal representatives' employment income. [2] The sources do not explain how s.403(5) interacts with the s.406(1) exception, so I cannot say more on that point. Any further detail on that interaction is insufficient evidence.",
+  "verdict": "correct",
+  "why": "The answer states both exclusions from the termination payments Chapter (death, and injury or disability), matching the reference, and its extra detail on psychiatric injury and the s.403 context is accurate and does not contradict it."
+ },
+ {
+  "id": "v1-11",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-12",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.71(1)",
+   "ITEPA s.72(1)",
+   "ITEPA s.337(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Generally, yes: the reimbursement is treated as earnings, but a deduction may offset it.**\n\n- A sum an employer pays to an employee in respect of expenses is treated as paid by reason of the employment [1]. The only exception is where the employer is an individual and the payment is made in the normal course of their domestic, family or personal relationships [1].\n- Where the relevant Chapter applies to such a sum, it is treated as earnings from the employment for the tax year in which it is paid [2].\n- A deduction from earnings is allowed for travel expenses if you were obliged to incur and pay them as holder of the employment, and they were necessarily incurred on travelling in the performance of your duties [3].\n\nWhether the trip costs meet the s.337 conditions, and whether the exception in [1] applies to your boss, depends on facts the sources don't give. The sources also don't say how the deduction and the reimbursement net out in practice.",
+  "verdict": "correct",
+  "why": "The answer reaches the same conclusion as the reference: an expenses reimbursement is treated as earnings for the tax year it is paid, and a deduction (e.g. s.337 travel) may still apply."
+ },
+ {
+  "id": "v1-13",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-14",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-15",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(4)",
+   "ITEPA s.403(5)"
+  ],
+  "cites_expected": true,
+  "answer": "The sources point to a £30,000 threshold, but they don't give a full answer.\n\n- A payment or benefit to which s.403 applies is measured against a £30,000 threshold. It exceeds the threshold only \"if and to the extent that\", when added to other payments or benefits, it goes over £30,000 under the s.404 rules [1].\n- Those other payments or benefits include other s.403 payments for the same person. They also include payments received in 2017-18 or earlier years to which this Chapter applied [1].\n- Where the payment is received after the employee's death, only the part above £30,000 counts as employment income of the personal representatives [5]. The sources state this explicitly only for the death case, but the threshold wording in [1] suggests the same approach generally.\n\nThe sources do not say which payments s.403 covers, such as whether it includes your redundancy payment. They also don't set out the s.404 rules or any other exemptions or conditions. So I can't confirm from them exactly how much of your redundancy pay is free of tax.",
+  "verdict": "partial",
+  "why": "It identifies the £30,000 threshold and that only the excess over it (aggregated with other payments) counts as employment income, but it hedges heavily, never states the conclusion that termination payments are taxable only above £30,000, and says it can't confirm how much is tax-free."
+ },
+ {
+  "id": "v1-16",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(4)",
+   "ITEPA s.68(5)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, on the sources provided. For the \"material interest\" test, \"associate\" takes its meaning from CTA 2010 s.448, except that \"relative\" has the meaning given in s.68(5) [1]. Under s.68(5), a person is a relative of another if they are that person's spouse or civil partner [4]. Your husband is therefore your relative for this purpose.\n\nThe sources do not set out the full material-interest test, such as the shareholding thresholds or how associates' holdings are counted. They also deal only with a \"company\", so I can't say whether your \"firm\" is covered. On those points, the sources are insufficient.",
+  "verdict": "correct",
+  "why": "It answers yes, since a spouse or civil partner is a relative under s.68(5) for the material interest test, matching the reference; the caveats about thresholds and 'firm' do not contradict it."
+ },
+ {
+  "id": "v1-17",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(2)",
+   "ITEPA s.406(1)"
+  ],
+  "cites_expected": true,
+  "answer": "No. Under the sources, \"injury\" includes psychiatric injury but does not include injured feelings [1]. This matters for the exception in s.406(1), under which the Chapter does not apply to a payment or benefit provided on account of injury to, or disability of, an employee [2]. A payment for hurt (injured) feelings therefore cannot rely on the \"injury\" limb of that exception [1][2].\n\nThe sources do not say how such a payment is otherwise taxed, so I cannot comment on that.",
+  "verdict": "correct",
+  "why": "The answer says no, and states that injury includes psychiatric injury but not injured feelings, which matches the reference; the added s.406(1) context is consistent and does not contradict it."
+ },
+ {
+  "id": "v1-18",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.5(3)"
+  ],
+  "cites_expected": true,
+  "answer": "That is an \"office\". In the employment income Parts, \"office\" includes in particular any position that has an existence independent of the person who holds it and may be filled by successive holders [1].",
+  "verdict": "correct",
+  "why": "The answer identifies the post as an \"office\" and states the key condition from the reference: a position with an existence independent of the holder that may be filled by successive holders."
+ },
+ {
+  "id": "v1-19",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(5)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(6)",
+   "ITEPA s.339(2)"
+  ],
+  "cites_expected": true,
+  "answer": "**Probably not, on the sources provided.**\n\n- A temporary workplace is a place you attend to perform a task of limited duration or for some other temporary purpose, but this is subject to subsection (5) [2].\n- Under subsection (5), a place is not a temporary workplace if your attendance is in the course of a period of continuous work there lasting more than 24 months [1]. Three years exceeds that limit.\n- A period counts as \"continuous work\" at a place if your duties are performed to a significant extent there over that period [3]. If you do significant work at the client site throughout the three years, the 24-month rule applies.\n- The test also applies at the outset. The place is not temporary if, when you attend, it is reasonable to assume the attendance will be part of such a period [1]. The site may therefore have stopped being temporary before the 24 months ran out.\n- If the site is not temporary and you regularly attend it in performing your duties, it is a \"permanent workplace\" [5].\n\nThe sources do not cover the subsection (4) and (8) qualifications, so I cannot say whether they affect your case [5]. They also do not say how \"significant extent\" applies to your working pattern, for example if you split your time between sites.",
+  "verdict": "correct",
+  "why": "It concludes the site is not a temporary workplace because three years exceeds the 24-month continuous-work limit, and it also covers the expected-duration condition and the 'significant extent' requirement."
+ },
+ {
+  "id": "v1-20",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Potentially, but a weekend-only ban may not be enough.**\n\n- A car made available to you is treated as available for private use unless, in that tax year, both (a) the terms on which it is made available prohibit such use, and (b) it is not in fact used privately [1].\n- So the ban only helps if you also never use the car privately in that year [1]. If you do use it privately, the ban doesn't prevent the car being treated as available for private use [1].\n- The sources don't say whether a ban limited to weekends counts as prohibiting private use under (a). If private use is still permitted on weekdays or evenings, the condition may not be met. I can't confirm this from the sources provided.",
+  "verdict": "correct",
+  "why": "It states the statutory rule that the car is treated as available for private use unless the terms prohibit private use and it is not in fact so used, and that a ban only helps if observed, while sensibly flagging that a weekend-only ban may not satisfy the prohibition condition."
+ },
+ {
+  "id": "v1-21",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.114(1)",
+   "ITEPA s.117(2)",
+   "ITEPA s.117(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Likely position:** if your dad is an individual and lends you the car in the normal course of his domestic, family or personal relationships, the rule treating an employer-provided car as made available by reason of the employment does not apply [4][5].\n\n**Why this matters:** the car and van benefit rules apply only if the car is made available by reason of the employment, among other conditions [3]. Section 117(1) normally treats a car an employer makes available to an employee as provided by reason of the employment. That presumption is switched off by s.117(2) in the situation you describe [4][5]. So the car benefit rules would probably not apply on that basis.\n\n**Caveats:**\n- The sources don't say what counts as \"the normal course\" of family relationships, so this turns on your facts.\n- The exclusions in s.117(3) and (4) are not set out in the sources, so I can't comment on them.\n- The sources don't say how the position is treated if s.117(2) fails on the facts, for example if the employer is a company rather than an individual.",
+  "verdict": "correct",
+  "why": "It reaches the same conclusion as the reference: the car is not treated as made available by reason of the employment if the employer is an individual and provides it in the normal course of domestic, family or personal relationships, and the extra caveats do not contradict this."
+ },
+ {
+  "id": "v1-22",
+  "set": "v1",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-23",
+  "set": "v1",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-01",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-02",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(2)",
+   "ITEPA s.62(3)",
+   "ITEPA s.403(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Likely yes, on the sources provided.\n\n- \"Earnings\" includes any gratuity or other profit or incidental benefit of any kind obtained by the employee, if it is money or money's worth [1].\n- \"Money's worth\" means something that is of direct monetary value to the employee, or capable of being converted into money or something of direct monetary value to the employee [2].\n- Something you could sell for cash is capable of being converted into money, so it falls within \"money's worth\" [2]. As a benefit obtained by you from the employment, it would then fall within the definition of earnings [1].\n\nThe sources do not say how the benefit is valued or when tax is charged on it. Section 403(3) says a non-cash benefit is treated as received when it is used or enjoyed, but that applies only to \"this Chapter\" (the threshold charge) [3]. Whether it applies to your situation is not clear from the sources.",
+  "verdict": "correct",
+  "why": "It concludes yes, and explains that earnings include money or money's worth benefits and that something capable of being converted into money counts as money's worth, matching the reference; the caveat on valuation and timing is extra and does not contradict it."
+ },
+ {
+  "id": "v2-03",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-04",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.4(1)",
+   "ITEPA s.5(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. Under ITEPA s.4(1), \"employment\" for the purposes of the employment income Parts includes in particular any employment in the service of the Crown [3]. It also includes employment under a contract of service or a contract of apprenticeship [3].\n\nThe sources do not define \"employee\" for ordinary employment in terms beyond this. They only say that, for offices, \"employee\" means the office-holder [4].",
+  "verdict": "correct",
+  "why": "The answer says yes and states that employment includes any employment in the service of the Crown, matching the reference; the extra detail on contracts of service and apprenticeship is accurate."
+ },
+ {
+  "id": "v2-05",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.5(3)",
+   "ITEPA s.5(2)",
+   "ITEPA s.5(1)",
+   "ITEPA s.6(5)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally yes, subject to some indicated exceptions.\n\n- The employment income provisions that are expressed to apply to employments apply equally to offices, unless otherwise indicated [3].\n- For an office, being \"employed\" means holding the office, \"employee\" means the office-holder, and \"employer\" means the person under whom the office is held [2].\n- \"Office\" includes any position that exists independently of its holder and may be filled by successive holders [1].\n\nExceptions and carve-outs: employment income is not charged under this Part where it falls within the trading income charge under certain provisions, including those covering voluntary office-holders' compensation for lost profits and payments to company directors [4]. The sources do not set out other differences.",
+  "verdict": "correct",
+  "why": "It says offices are treated like employments unless otherwise indicated, and that the office-holder is the employee, matching the reference; the extra detail on definitions and exceptions is consistent with it."
+ },
+ {
+  "id": "v2-06",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.7(3)",
+   "ITEPA s.7(4)",
+   "ITEPA s.7(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Based on the sources, the two terms differ in what they cover:\n\n- **General earnings** means (a) earnings within Chapter 1 of Part 3, or (b) any amount treated as earnings (see s.7(5)), in each case excluding exempt income [1].\n- **Specific employment income** means any amount which counts as employment income (see s.7(6)), excluding any exempt income [3].\n\nBoth are components of \"employment income\", which is defined as earnings within Chapter 1 of Part 3, any amount treated as earnings, or any amount which counts as employment income [5]. So general earnings corresponds to the first two limbs (earnings and amounts treated as earnings), while specific employment income corresponds to the third limb (amounts that count as employment income) [1][3][5]. Both exclude exempt income [1][3].\n\nThe sources do not explain what falls under subsections (5) or (6) in detail, so I cannot say more about which items fall in each category.",
+  "verdict": "correct",
+  "why": "It states that general earnings are Chapter 1 Part 3 earnings or amounts treated as earnings, and that specific employment income is amounts that count as employment income, with both excluding exempt income, matching the reference. It omits the example Parts 6, 7 and 7A, but the reference gives these only as examples."
+ },
+ {
+  "id": "v2-07",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-08",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence\n\nThe sources set out when the company car benefit rules apply to \"a car\" (ss.114, 118, 119, 120), but none of them defines \"car\" or says whether a motorbike counts as one."
+ },
+ {
+  "id": "v2-09",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.115(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Under s.115(1), the distinction depends on whether the vehicle is a goods vehicle:\n\n- **Van**: a mechanically propelled road vehicle that is a goods vehicle, has a design weight not exceeding 3,500 kilograms, and is not a motor cycle [1].\n- **Car**: a mechanically propelled road vehicle that is not a goods vehicle, a motor cycle, an invalid carriage, or a vehicle of a type not commonly used as a private vehicle and unsuitable to be so used [1].\n\nSo a vehicle counts as a van rather than a car if it is a goods vehicle with a design weight of 3,500 kg or less [1]. The sources do not define \"goods vehicle\" itself.",
+  "verdict": "correct",
+  "why": "It identifies a van as a mechanically propelled road vehicle that is a goods vehicle within a maximum design weight (3,500 kg), and notes a goods vehicle is not a car; the extra detail is accurate, and the missing definition of goods vehicle is only a minor omission."
+ },
+ {
+  "id": "v2-10",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(1)",
+   "ITEPA s.119(2)",
+   "ITEPA s.120(3)",
+   "ITEPA s.119(1)"
+  ],
+  "cites_expected": true,
+  "answer": "No, on the sources provided, the offer alone does not create taxable earnings.\n\n- The rule applies where, in a tax year, a car is made available as mentioned in s.114(1), its CO2 emissions figure does not exceed 75 g/km, and an alternative to the benefit of the car is offered [5].\n- In that situation, the mere fact that the alternative is offered does not result in an amount in respect of the benefit constituting earnings under Chapter 1 of Part 3 (earnings) [2].\n\nCaveats from the sources:\n- This only addresses the general earnings charge triggered by the offer itself [2]. A separate rule treats the cash equivalent of the car benefit as earnings if the car benefit Chapter applies to the car for the year. That cash equivalent can be nil [1][3].\n- The sources do not say how the cash equivalent is calculated, or what happens if you actually take the cash. I can't answer those points from these sources.\n- I also can't confirm from the sources that your car meets the conditions in s.119(1), such as the 75 g/km limit [5].",
+  "verdict": "correct",
+  "why": "It concludes no, and states the key conditions (car made available under s.114(1), CO2 not above 75 g/km, an alternative offered) and that the offer alone does not make the benefit earnings under Chapter 1; the added caveats are accurate and do not contradict the reference."
+ },
+ {
+  "id": "v2-11",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(2)",
+   "ITEPA s.120(1)",
+   "ITEPA s.120(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, on the sources provided, you can still be chargeable to tax in respect of the car even if the cash equivalent of the benefit is nil.\n\n- Where the car-benefit Chapter applies to a car for a tax year, the cash equivalent of the benefit is treated as earnings from the employment for that year [2].\n- In that case, \"including a case where the cash equivalent of the benefit of the car is nil\", the employee is referred to as being \"chargeable to tax in respect of the car\" for that year [1].\n\nIn practice, a nil cash equivalent means the amount treated as earnings is zero, but the \"chargeable\" status still applies [1][2].\n\nThe sources do not say what the status is used for. Section 120 is also subject to section 120A [5], and the text of that section is not provided, so I can't say how it affects the answer.",
+  "verdict": "correct",
+  "why": "The answer matches the reference: even with a nil cash equivalent the employee is referred to as chargeable to tax in respect of the car for that year, and it correctly notes the amount treated as earnings is zero."
+ },
+ {
+  "id": "v2-12",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(2)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)",
+   "ITEPA s.114(3A)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, on the sources provided, the car is treated as available for private use.\n\n- A car made available to an employee is treated as available for private use unless, in that tax year, both (a) the terms on which it is made available prohibit private use, and (b) it is not so used [2].\n- Both conditions must be met for the car to escape that treatment. A contractual ban satisfies only (a). Because you do use the car privately, (b) fails [2].\n- \"Private use\" means any use other than the employee's business travel [1].\n\nBecause the car is available for private use, that requirement for the Chapter to apply is met, alongside the other conditions in s.114(1), namely that it is made available without transfer of property and by reason of the employment [3].\n\nThe sources do not say how the charge is calculated, so I can't address that. The van exception for insignificant private use [4] applies only to vans, not cars.",
+  "verdict": "correct",
+  "why": "It concludes yes, the car is treated as available for private use, and correctly states both conditions (terms prohibit private use AND not in fact so used), explaining that actual private use defeats the exception."
+ },
+ {
+  "id": "v2-13",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.117(4)",
+   "ITEPA s.120(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not, on the facts you describe.\n\n- Section 117(1), the general rule that a car is treated as made available by reason of employment, does not apply where three conditions are all met [2]:\n  - (a) your employer carries on a business under which cars of the same kind are made available to the public for sale or lease [2];\n  - (b) the car was sold or leased to you in the normal course of that business [2];\n  - (c) the terms might reasonably be expected to be agreed between the employer and an arm's-length member of the public [2].\n- If all three are met, the car is not treated as made available by reason of employment. Because the benefit rule in s.120(1) only applies where the Chapter applies to the car [3], no car benefit cash equivalent would be treated as earnings on that basis.\n- Condition (c) is the key point. \"Same terms as the public\" would need to hold in substance, meaning terms that an arm's-length customer could reasonably be expected to get [2]. Staff discounts or other preferential terms could undermine this.\n- Note that the sources do not cover the car being a sale rather than a lease in other respects, or any other charges (for example, on discounts). They also do not set out s.117(1) itself, so I cannot confirm more than the exclusion above.",
+  "verdict": "correct",
+  "why": "It concludes the car is probably not a taxable car benefit because the employer sells or leases such cars to the public, the sale was in the normal course of that business, and the terms match those offered to the public (framed as arm's-length terms)."
+ },
+ {
+  "id": "v2-14",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(1)",
+   "ITEPA s.117(3)",
+   "ITEPA s.120(2)",
+   "ITEPA s.120(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not, if the conditions in s.117(3) are all met. That provision disapplies s.117(1), which covers cars made available by reason of employment, where:\n\n- (a) your employer carries on a vehicle hire business under which cars of the same kind are made available to members of the public for hire [2];\n- (b) the car was hired to you in the normal course of that business [2]; and\n- (c) in hiring it you were acting as an ordinary member of the public [2].\n\nHiring at the public rate may be relevant to (c), but the sources do not say that the rate alone is decisive. If all three conditions are satisfied, the car is not treated as made available by reason of employment under s.117(1) [2].\n\nThe sources do not set out the content of s.117(1) or the rest of the car benefit rules, so I cannot confirm the wider consequences. If the car benefit charge applies, the cash equivalent is treated as earnings under s.120(1) [1]. That can include a nil cash equivalent, in which case you are still \"chargeable to tax in respect of the car\" [3][5].",
+  "verdict": "correct",
+  "why": "It concludes the car is probably not treated as made available by reason of employment, and states the key conditions: the employer hires such cars to the public, and this car was hired in the normal course of that business, with the employee acting as an ordinary member of the public (equivalent to public terms)."
+ },
+ {
+  "id": "v2-15",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.114(3A)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**It depends on whether your private use counts as \"insignificant\". The sources don't say whether \"very rare\" use meets that test.**\n\n- The van charge applies to a van made available to you by reason of your employment and available for your private use [5].\n- A van is treated as available for private use unless the terms on which it is made available prohibit private use and it is not in fact used privately [3]. Because you do use it privately, even rarely, it is treated as available for private use, so the Chapter can apply [3][5].\n- The Chapter does not apply to a van for a tax year if your private use (or that of your family or household) in that year is insignificant [1].\n\nThe sources give no definition or threshold for \"insignificant\", so I can't say whether your use qualifies. On that point: insufficient evidence.",
+  "verdict": "correct",
+  "why": "It states the key rule that the van chapter does not apply if private use in the tax year is insignificant, and sensibly notes that whether 'very rare' use qualifies depends on that test without overclaiming."
+ },
+ {
+  "id": "v2-16",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(2)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)",
+   "ITEPA s.114(3A)"
+  ],
+  "cites_expected": true,
+  "answer": "Under the provisions provided, \"private use\" of a car or van made available to an employee (or a member of their family or household) means any use other than the employee's business travel [1].\n\nRelated points:\n- A car or van is treated as available for private use unless, in the tax year, the terms on which it is made available prohibit private use and it is not in fact used privately [2].\n- Availability for private use is one of the conditions for the car and van benefit rules to apply [3].\n- The rules do not apply to a van if private use of it in the tax year is insignificant [4].\n\nThe sources refer to section 171(1) for the meaning of \"business travel\", but do not set out its text, so I cannot say more about that definition [1].",
+  "verdict": "correct",
+  "why": "The answer states that private use means any use other than the employee's business travel, matching the reference, and the extra points on availability for private use are accurate additions."
+ },
+ {
+  "id": "v2-17",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [
+   "ITEPA s.338(3)",
+   "ITEPA s.338(5)"
+  ],
+  "cites_expected": false,
+  "answer": "insufficient evidence\n\nThe sources use the term \"workplace\" but do not define it. Source [2] defines \"ordinary commuting\" as travel between the employee's home and a permanent workplace, or between a place that is not a workplace and a permanent workplace. Source [3] defines \"private travel\" by reference to places that are or are not a workplace. Neither source says what a workplace is."
+ },
+ {
+  "id": "v2-18",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(8)",
+   "ITEPA s.339(5)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(3)"
+  ],
+  "cites_expected": true,
+  "answer": "**Possibly, but it depends on your facts.** The sources set out a test for an \"area\" rather than a single place.\n\nUnder s.339(8), you are treated as having a permanent workplace consisting of an area if all of these apply [1]:\n- (a) Your duties are defined by reference to an area, whether or not they also require attendance outside it [1].\n- (b) In performing those duties you attend different places within the area [1].\n- (c) None of the individual places you attend is itself a permanent workplace [1].\n- (d) The area would be a permanent workplace if subsections (2), (3), (5), (6) and (7) referred to the area where they refer to a place [1].\n\nFor (d), the area is tested as if it were a place:\n- A permanent workplace is a place you regularly attend in performing your duties that is not a temporary workplace [4].\n- A temporary workplace is one you attend for a task of limited duration or some other temporary purpose [5].\n- A place is not temporary if your attendance is part of continuous work there lasting more than 24 months, or covering all or almost all of the period you're likely to hold the employment [2].\n\nIf your region is defined in your duties, you move around within it, and you have no individual permanent workplace, your region is likely to be treated as a permanent workplace. Whether it is depends on applying the (d) tests to your circumstances.\n\nThe sources do not include subsections (6) and (7), so I can't confirm how they affect condition (d). Section 339(4) (a place that is your base, or where tasks are allocated, is permanent) also applies to individual places [3]. That could be relevant if you work from a particular location, such as home, though the sources don't say whether it would.",
+  "verdict": "correct",
+  "why": "It sets out the s.339(8) area test with the key conditions (duties defined by reference to an area, attending different places within it, none individually a permanent workplace) plus the additional condition (d), and concludes the region is likely a permanent workplace if these are met."
+ },
+ {
+  "id": "v2-19",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-20",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-21",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.340(5)",
+   "ITEPA s.340(6)",
+   "ITEPA s.340(1)"
+  ],
+  "cites_expected": true,
+  "answer": "For this rule, \"group\" means a company and its 51% subsidiaries [2]. This definition applies to Condition D, which requires the employments to be with companies in the same group [1]. Condition D is one of conditions A to D, all of which must be met for the travel expenses deduction [5].",
+  "verdict": "correct",
+  "why": "The answer states that a group is a company and its 51% subsidiaries, which matches the reference, and the added detail about Condition D is extra context rather than a contradiction."
+ },
+ {
+  "id": "v2-22",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.341(2)",
+   "ITEPA s.341(1)",
+   "ITEPA s.341(7)",
+   "ITEPA s.341(3)",
+   "ITEPA s.341(8)"
+  ],
+  "cites_expected": true,
+  "answer": "Incidental UK duties don't by themselves stop you meeting Condition A, but the sources don't let me confirm that you can claim.\n\n- A deduction for starting travel expenses is allowed only if conditions A to C are met [2].\n- Condition A is that the duties are performed wholly outside the UK [1]. UK duties whose performance is merely incidental to your duties abroad are treated as performed outside the UK for this purpose [3]. So incidental UK duties should not defeat Condition A.\n- Condition B is that you are UK resident [4].\n- Condition C is not set out in the sources provided, so I can't say whether you meet it.\n- \"Starting travel expenses\" means expenses you incur travelling from a place in the UK to take up the employment [5].\n\nWhether you can claim therefore also depends on Condition B and on Condition C, which the sources don't cover.",
+  "verdict": "correct",
+  "why": "It reaches the reference's conclusion that merely incidental UK duties are treated as performed outside the UK for Condition A, and the extra caveat about Conditions B and C is accurate additional detail rather than a contradiction."
+ },
+ {
+  "id": "v2-23",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.336(1)",
+   "ITEPA s.336(2)",
+   "ITEPA s.336(3)",
+   "ITEPA s.338(1)"
+  ],
+  "cites_expected": true,
+  "answer": "The general rule is in ITEPA s.336(1): a deduction from earnings is allowed for an amount if:\n\n- (a) the employee is obliged to incur and pay it as holder of the employment, and\n- (b) the amount is incurred wholly, exclusively and necessarily in the performance of the duties of the employment [1].\n\nRelated points:\n- Other provisions in the Chapter add rules allowing deductions for particular kinds of expenses, and rules preventing particular deductions [2].\n- No deduction is allowed under s.336 for an amount deductible under sections 337 to 342 (travel expenses) [3]. For example, travel for necessary attendance is dealt with separately in s.338 [5].",
+  "verdict": "correct",
+  "why": "The answer states both conditions from the reference: the employee must be obliged to incur and pay the amount as holder of the employment, and it must be incurred wholly, exclusively and necessarily in performing the duties; the extra detail on ITEPA s.336 is accurate."
+ },
+ {
+  "id": "v2-24",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.70(3)",
+   "ITEPA s.70(5)",
+   "ITEPA s.70(2)"
+  ],
+  "cites_expected": true,
+  "answer": "**Possibly yes, depending on timing.** The rules in that Chapter still apply if you no longer hold the job when the sum is paid or paid away, provided you held the employment at some point in the tax year in which it was paid or paid away [1].\n\nOther conditions still apply:\n- The sum must have been put at your disposal in respect of expenses, by reason of the employment, and then paid away by you in respect of expenses [5].\n- The Chapter does not apply to the extent the sum is earnings from the employment under another provision [3].\n\nThe sources do not say expressly what happens if you left in an earlier tax year. The wording in [1] suggests the rule would not be met in that case, but I can't confirm that from the sources alone.",
+  "verdict": "correct",
+  "why": "It reaches the same conclusion as the reference: the rules apply after you have left, provided you held the employment at some point in the tax year of payment. It does not mention that 'employee' includes former or prospective employees, but its answer implies this, and the extra caveats are consistent with the reference."
+ },
+ {
+  "id": "v2-25",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.71(1)",
+   "ITEPA s.70(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Possibly not, but it depends on the facts.**\n\n- An employer's payment of expenses to an employee is treated as paid by reason of the employment unless two conditions are both met [2].\n- The first condition is that the employer is an individual [2]. Your mum appears to meet this if she is employing you personally rather than through a company.\n- The second is that the payment is made in the normal course of the employer's domestic, family or personal relationships [2]. Whether paying your bus fares as part of family life meets this is a question of fact. The sources don't say how it applies to your circumstances.\n\nIf both conditions are met, the payment is not automatically treated as paid by reason of the employment [2]. That matters because the expenses Chapter applies only to sums paid in respect of expenses and by reason of the employment [3]. The sources don't say how to decide the point if the deeming rule doesn't apply, so I can't go further on that.",
+  "verdict": "correct",
+  "why": "It states the same rule and both conditions (employer is an individual; payment made in the normal course of domestic, family or personal relationships), and concludes that if both are met the payment is not deemed to be by reason of employment, though it hedges on applying it to the facts."
+ },
+ {
+  "id": "v2-26",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(2)",
+   "ITEPA s.68(1)",
+   "ITEPA s.68(3)",
+   "ITEPA s.68(5)",
+   "ITEPA s.68(4)"
+  ],
+  "cites_expected": true,
+  "answer": "You need more than 5%. A person has a material interest if condition A or B is met [2].\n\n- **Condition A:** you (alone or with associates), or an associate of yours, is the beneficial owner of, or able to control (directly or indirectly), more than 5% of the company's ordinary share capital [1].\n- **Condition B (close companies only):** you (alone or with associates), or an associate, possess or are entitled to acquire rights that would give an entitlement to more than 5% of the assets available for distribution among the participators. This applies on a winding-up or in any other circumstances [3].\n\nHoldings of associates count towards the 5% [1][3]. \"Associate\" is defined by CTA 2010 s.448, but \"relative\" is defined by ITEPA s.68(5) [5]. That covers spouses or civil partners, direct-line relatives, siblings, and their spouses or civil partners [4].",
+  "verdict": "correct",
+  "why": "It states the core test of more than 5% of ordinary share capital, owned or controlled alone or with associates (Condition A), and adds accurate detail on the close-company asset-distribution condition and the associates definition."
+ },
+ {
+  "id": "v2-27",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(2)",
+   "ITEPA s.67(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Not merely because of the advice. Under the benefits code, \"director\" includes any person in accordance with whose directions or instructions the directors are accustomed to act [2]. However, a person is not regarded as such merely because the directors act on advice given by that person in a professional capacity [1].\n\nThe sources do not say what else would make an accountant a director (for example, if they gave directions beyond professional advice), beyond the general \"accustomed to act\" test in [2].",
+  "verdict": "correct",
+  "why": "The answer concludes that an accountant is not treated as a director merely because directors act on their professional advice, matching the reference, and it correctly states the 'accustomed to act' test and the professional-capacity exception."
+ },
+ {
+  "id": "v2-28",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.69(2)",
+   "ITEPA s.69(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. For the purposes of the benefits code, the extended definition of \"control\" applies, with the necessary modifications, to an unincorporated association in the same way as it applies to a body corporate [1]. This extended meaning builds on the definition of \"control\" in section 995 of ITA 2007, which is applied for the purposes of ITEPA by section 719 [2].",
+  "verdict": "correct",
+  "why": "The answer says yes, the definition of control applies to unincorporated associations with necessary modifications, as it does to a body corporate, which matches the reference; the extra statutory references do not contradict it."
+ },
+ {
+  "id": "v2-29",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.64(1)",
+   "ITEPA s.64(2)"
+  ],
+  "cites_expected": true,
+  "answer": "No. Where the same benefit would give rise to both an amount of earnings (A) and an amount treated as earnings under the benefits code (B), section 64 applies [1]. In that case:\n\n- A is treated as earnings as defined in Chapter 1 of Part 2 [2].\n- Only the amount by which B exceeds A, if any, is treated as earnings under the benefits code [2].\n\nSo the benefits code charges only the excess of B over A, and the benefit is not taxed twice on the same amount [2].",
+  "verdict": "correct",
+  "why": "It says no double taxation, A is treated as earnings, and only the excess of B over A is treated as earnings under the benefits code, matching the reference."
+ },
+ {
+  "id": "v2-30",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.401(1)",
+   "ITEPA s.403(3)"
+  ],
+  "cites_expected": true,
+  "answer": "A non-cash benefit is treated as received when it is used or enjoyed [2]. This rule applies for the purposes of the Chapter, which covers payments and benefits connected with the termination of employment [1][2]. Section 403(3) itself notes that section 402B(3) is an exception to this rule, but the sources do not set out what that section says [2].",
+  "verdict": "correct",
+  "why": "The answer states the non-cash benefit is treated as received when it is used or enjoyed, matching the reference; the added notes about the Chapter and the s402B(3) exception are extra detail and do not contradict it."
+ },
+ {
+  "id": "v2-31",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(2)",
+   "ITEPA s.403(5)",
+   "ITEPA s.403(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Under the sources, a termination payment is taxed in the tax year in which it is received. Section 403(2) defines \"the relevant tax year\" as \"the tax year in which the payment or other benefit is received\" [2]. That is the year to which the charge applies where a payment exceeds the £30,000 threshold [4].\n\nWhere the payment is received after the employee's death, the excess over £30,000 counts as the personal representatives' employment income for the relevant year [3].",
+  "verdict": "correct",
+  "why": "The answer states that the relevant tax year is the one in which the payment or benefit is received, matching the reference, and the extra detail on the £30,000 threshold and death cases does not contradict it."
+ },
+ {
+  "id": "v2-32",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-33",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(2)",
+   "ITEPA s.406(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Based on the sources, a payment on account of psychiatric injury can fall within the exception, but with limits.\n\n- Chapter 3 (the termination payments Chapter) does not apply to a payment or other benefit provided on account of injury to, or disability of, an employee [2].\n- \"Injury\" in that exception includes psychiatric injury, but it does not include injured feelings [1].\n\nSo a leaving payment made on account of a psychiatric injury is within the s.406(1)(b) exception [1][2]. A payment for injured feelings is not [1].\n\nThe sources do not say how a payment would be treated under other parts of the tax code, or how to decide whether a given payment is truly \"on account of\" psychiatric injury rather than injured feelings. On those points, there is insufficient evidence.",
+  "verdict": "correct",
+  "why": "It concludes that a payment on account of psychiatric injury falls within the injury exception and that injured feelings do not, which matches the reference; the caveats about other tax provisions are extra and do not contradict it."
+ },
+ {
+  "id": "v2-34",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.401(1)",
+   "ITEPA s.402(4)"
+  ],
+  "cites_expected": true,
+  "answer": "No. The sources state that the right to receive a payment or benefit is not itself a benefit for the purposes of this Chapter [2]. The Chapter applies to the payments and other benefits actually received in connection with the termination of employment (or a change in duties or earnings) [1], not to the bare right to receive them [2].",
+  "verdict": "correct",
+  "why": "The answer says No, matching the reference that the right to receive a payment or benefit is not itself a benefit for the purposes of the Chapter, and the added detail about the Chapter covering actual receipts is accurate."
+ },
+ {
+  "id": "v2-35",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.413(A1)",
+   "ITEPA s.413(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Not necessarily. \"Most of your career\" abroad may not be enough, and the sources don't let me say whether your payment is exempt.\n\n- **Foreign service test:** The Chapter does not apply if your foreign service made up one of the following [3]:\n  - three-quarters or more of your whole period of service to termination, or\n  - the whole of the last 10 years, where service exceeded 10 years, or\n  - one-half or more of the whole period, including any 10 of the last 20 years, where service exceeded 20 years.\n\n  \"Most\" of your career could be less than three-quarters, so the exact split matters.\n\n- **Residence condition:** If the payment falls within s.401(1)(a), you must also be non-UK resident for the tax year in which the employment terminates [1]. Payments within s.401(1)(b) or (c) are not subject to this condition [1].\n\n- **Gap in the sources:** They don't set out what s.401(1)(a), (b) or (c) cover, so I can't say which limb your payment falls under.\n\nTo decide, you would need your service dates, how much of it was foreign service, your residence status for the termination year, and the type of payment.",
+  "verdict": "correct",
+  "why": "It states the three-quarters test, the whole-of-last-10-years condition where service exceeded 10 years, and the other specified proportion (one-half including 10 of last 20 years), matching the reference's conclusion that the Chapter doesn't apply in those cases, with extra accurate caveats."
+ },
+ {
+  "id": "v2-36",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(5)",
+   "ITEPA s.406(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Under s.403(5), if a termination payment or benefit is received after the employee's death, the personal representatives are taxed on it, not the deceased. The amount counts as their employment income for the relevant year to the extent it exceeds £30,000, under the rules in s.404. The tax is assessed on them and is a debt payable out of the estate [1].\n\nThis Chapter does not apply to a payment provided in connection with the termination of employment by the employee's death, or on account of injury to or disability of the employee [3]. The s.403(5) charge on personal representatives therefore does not apply to those payments.",
+  "verdict": "correct",
+  "why": "The answer says the personal representatives are taxed on the amount exceeding £30,000 and that the tax is a debt payable out of the estate, matching the reference; the added exclusion for payments on termination by death or for injury or disability is accurate extra detail."
+ },
+ {
+  "id": "v2-37",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.1(1)",
+   "ITEPA s.1(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. Section 1(1) says the Act imposes charges to income tax on pension income (see Part 9) [1]. It also provides for the assessment, collection and recovery of income tax on pension income that is PAYE income (see Part 11) [2].",
+  "verdict": "correct",
+  "why": "It answers yes and says the Act charges income tax on pension income under Part 9, matching the reference; the reference's mention of employment and social security income is context, not a key condition."
+ },
+ {
+  "id": "v2-38",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(6)",
+   "ITEPA s.338(1)",
+   "ITEPA s.338(5)",
+   "ITEPA s.339(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.338(1), travel expenses are deductible from earnings if both of the following apply [2]:\n- (a) The employee is obliged to incur and pay them as holder of the employment.\n- (b) The expenses are attributable to the employee's necessary attendance at any place in the performance of the duties of the employment.\n\nRelated points from the sources:\n- \"Workplace\" means a place at which the employee's attendance is necessary in the performance of the duties of the employment [5].\n- Section 338 must be read with s.359, which covers disallowance of travel expenses relating to mileage allowances and reliefs [1].\n- \"Private travel\" in s.338(4) means travel between the employee's home and a non-workplace, or between two places neither of which is a workplace [3]. The sources do not give the text of subsection (4), so I cannot say how it operates.",
+  "verdict": "correct",
+  "why": "It states that travel expenses are deductible where the employee is obliged to incur and pay them and they are attributable to necessary attendance at any place in the performance of the duties, matching the reference; the extra points on workplace, s.359 and private travel are accurate and do no harm."
+ },
+ {
+  "id": "v2-39",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(3)",
+   "ITEPA s.67(1)",
+   "ITEPA s.67(2)"
+  ],
+  "cites_expected": true,
+  "answer": "The phrase comes from the definition of \"full-time working director\" in the benefits code. That is a director who is required to devote substantially the whole of his time to the service of the company in a managerial or technical capacity [2].\n\n\"Director\" itself means:\n- a member of the board or similar body managing the company's affairs;\n- the single director or similar person, where one manages the company;\n- a member, where the members manage the company themselves;\n- any person in accordance with whose directions or instructions the directors are accustomed to act [3].\n\nA person is not treated as such a person merely because the directors act on advice they give in a professional capacity [4].\n\nThe sources do not say how much time counts as \"substantially the whole\". They do not give a percentage or hours test.",
+  "verdict": "correct",
+  "why": "It identifies the phrase as part of the definition of a full-time working director, required to devote substantially the whole of his time to the company's service in a managerial or technical capacity, matching the reference; the extra detail on 'director' is accurate."
+ },
+ {
+  "id": "v2-40",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(4)",
+   "ITEPA s.339(7)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.339(4), a place the employee regularly attends in performing their duties is treated as a permanent workplace, not a temporary one, if it forms \"the base from which those duties are performed\". The same applies if the tasks to be carried out in those duties are allocated there [2].\n\nThe sources do not define \"base\" any further, so I can say no more on its meaning.\n\nA change to the place where duties are performed is disregarded if it would not substantially affect the employee's journey or travel expenses [4]. That disregard applies only for the purposes of s.339(5) and (6) [4].",
+  "verdict": "correct",
+  "why": "The answer states that a regularly attended place is treated as a permanent workplace if it is the base from which duties are performed or where tasks are allocated, matching the reference; the added detail on the disregard is extra."
+ },
+ {
+  "id": "v2-41",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.4(1)",
+   "ITEPA s.66(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.4(1), \"employment\" in the employment income Parts includes, in particular, any employment under a contract of service [1]. The same provision also covers employment under a contract of apprenticeship and employment in the service of the Crown [1].\n\nIn the benefits code, \"employment\" has a different definition: a taxable employment under Part 2 [4].\n\nThe sources do not say what makes a contract one \"of service\", so I cannot go further on that point.",
+  "verdict": "correct",
+  "why": "The answer states that employment includes employment under a contract of service, a contract of apprenticeship, and service of the Crown, matching the reference; the extra benefits-code remark does not contradict it."
+ },
+ {
+  "id": "v2-42",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-43",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "quick",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)",
+   "ITEPA s.118(2)"
+  ],
+  "cites_expected": true,
+  "answer": "**Probably not, on these sources, provided both conditions hold for the whole tax year.**\n\n- The car and van benefit rules apply only if the car is made available to the employee or a family or household member, by reason of the employment, and is available for private use [2].\n- A car made available to a family or household member is treated as available for private use unless, in that year, (a) the terms prohibit private use and (b) it is not in fact so used [1].\n- Your facts meet both limbs: the contract bans private use and your son never uses it privately. The car is therefore not treated as available for private use, so condition (c) in s.114(1) isn't met and the Chapter doesn't apply [1][2].\n\n**Caveats:**\n- \"Private use\" means any use other than the employee's business travel [3]. Any non-business use by your son, even occasional, would defeat limb (b).\n- The sources don't include s.117(1) (the \"by reason of employment\" test) or the charging provisions. I can't say whether any other tax charge could arise.",
+  "verdict": "correct",
+  "why": "It concludes the car is not treated as available for private use, so the Chapter doesn't apply, and states both conditions (terms prohibit private use and it is not in fact so used), matching the reference."
+ },
+ {
+  "id": "v2-44",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-45",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-46",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-47",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-48",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-49",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-50",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "quick",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-01",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(2)",
+   "ITEPA s.7(2)",
+   "ITEPA s.7(6)",
+   "ITEPA s.62(3)",
+   "ITEPA s.62(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Under ITEPA s.62, \"earnings\" from an employment means:\n\n- any salary, wages or fee [1];\n- any gratuity or other profit or incidental benefit of any kind that the employee obtains, if it is money or money's worth [1]; or\n- anything else that constitutes an emolument of the employment [1].\n\n\"Money's worth\" means something that is of direct monetary value to the employee, or that can be converted into money or into something of direct monetary value to the employee [6].\n\nTwo related points:\n\n- Other statutory provisions can treat amounts as earnings, and s.62(1) does not affect how they work [7].\n- \"Employment income\" is wider than earnings. It covers earnings, amounts treated as earnings, and amounts that count as employment income under Part 6, Part 7, Part 7A or any other enactment [3][5].",
+  "verdict": "correct",
+  "why": "The answer reproduces all three limbs of the reference definition (salary/wages/fee; gratuity or other profit or incidental benefit that is money or money's worth; any other emolument) and adds accurate extra detail on s.62."
+ },
+ {
+  "id": "v1-02",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(3)",
+   "ITEPA s.62(2)"
+  ],
+  "cites_expected": true,
+  "answer": "For the purposes of s.62(2), “money’s worth” means something that is either:\n- (a) of direct monetary value to the employee, or\n- (b) capable of being converted into money or something of direct monetary value to the employee [1].\n\nThe term appears in the definition of “earnings”. That definition covers any gratuity or other profit or incidental benefit of any kind obtained by the employee, if it is money or money’s worth [2].",
+  "verdict": "correct",
+  "why": "The answer gives both limbs of the reference definition: of direct monetary value to the employee, or capable of being converted into money or something of direct monetary value to the employee. The added context on s.62 earnings is accurate."
+ },
+ {
+  "id": "v1-03",
+  "set": "v1",
+  "kind": "legal",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.336(1)",
+   "ITEPA s.337(1)",
+   "ITEPA s.336(2)",
+   "ITEPA s.336(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Section 336 ITEPA 2003 sets out the \"wholly, exclusively and necessarily\" test.\n\n- **General rule:** A deduction from earnings is allowed for an amount if two conditions are met [2]:\n  - The employee is obliged to incur and pay it as holder of the employment [2].\n  - The amount is incurred wholly, exclusively and necessarily in the performance of the duties of the employment [2].\n- **Travel expenses:** No deduction is allowed under s.336 for an amount that is deductible under sections 337 to 342 [7]. Section 337 has its own, different test. It requires that the employee is obliged to incur and pay the expenses as holder of the employment, and that they are \"necessarily incurred on travelling in the performance of the duties of the employment\" [3]. The words \"wholly\" and \"exclusively\" do not appear in that test [3].\n- **Other rules:** The rest of the Chapter contains additional rules that allow deductions for particular kinds of expenses and rules that prevent particular kinds of deductions [6].\n\nThe sources I found don't define \"wholly\", \"exclusively\" or \"necessarily\".",
+  "verdict": "correct",
+  "why": "It cites s.336 ITEPA 2003 and states both key conditions: the employee must be obliged to incur and pay the amount as holder of the employment, and it must be incurred wholly, exclusively and necessarily in performing the duties; the travel detail is accurate extra."
+ },
+ {
+  "id": "v1-04",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(2)",
+   "ITEPA s.118(2)",
+   "ITEPA s.114(1)",
+   "ITEPA s.118(1)",
+   "ITEPA s.120(1)",
+   "ITEPA s.120(3)",
+   "ITEPA s.120(4)",
+   "ITEPA s.117(1)",
+   "ITEPA s.117(2)",
+   "ITEPA s.117(3)",
+   "ITEPA s.117(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Often, yes. A company car can be taxable, but not in every case.\n\n**When it is taxable**\n- The rules apply for a tax year if, in that year, the car is made available to the employee or to a member of their family or household. The car must be made available without any transfer of the property in it. [3]\n- The car must also be made available by reason of the employment, and it must be available for private use. [3]\n- If those conditions are met, the cash equivalent of the benefit of the car is treated as earnings from the employment for that year. [6]\n- This is subject to s.120A. I haven't retrieved that section, so I can't say what it changes. [8]\n- The cash equivalent can be nil. Even then, the employee is still treated as \"chargeable to tax in respect of the car\". [1][7]\n\n**Made available by reason of the employment**\n- A car an employer makes available to an employee or their family or household is treated as made available by reason of the employment. [9]\n- There are three exceptions:\n  - The employer is an individual, and the car is made available in the normal course of their domestic, family or personal relationships. [10]\n  - The employer runs a vehicle hire business, and the car is hired to the employee in the normal course of that business. The employee must be acting as an ordinary member of the public. [11]\n  - The employer sells or leases cars to the public, and the car is sold or leased to the employee in the normal course of that business. The terms must be ones that might reasonably be expected to be agreed with a member of the public dealing at arm's length. [12]\n\n**Private use**\n- \"Private use\" means any use other than the employee's business travel. [2]\n- A car is treated as available for private use unless two things are both true in that year. The terms on which it is made available must prohibit private use, and it must not in fact be used privately. [4]\n\nThe sources I retrieved don't cover how the cash equivalent is calculated.",
+  "verdict": "correct",
+  "why": "It states the key conditions (car made available to employee or family/household by reason of employment and available for private use) and concludes the cash equivalent is treated as earnings for that year, matching the reference."
+ },
+ {
+  "id": "v1-05",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(2)",
+   "ITEPA s.67(3)",
+   "ITEPA s.67(1)"
+  ],
+  "cites_expected": true,
+  "answer": "In the benefits code, a \"full-time working director\" is a director who is required to devote substantially the whole of his time to the service of the company in a managerial or technical capacity [2].\n\n\"Director\" has its own meaning in the code. It covers:\n- a member of the board or similar body, where a board or similar body manages the company's affairs;\n- the single director or similar person, where one manages the company's affairs;\n- a member of the company, where the members manage the affairs themselves [3].\n\nIt also includes any person whose directions or instructions the directors are accustomed to act on [3]. A person doesn't count under that last limb merely because the directors act on advice he gives in a professional capacity [1].",
+  "verdict": "correct",
+  "why": "The answer states the same definition as the reference: a director required to devote substantially the whole of his time to the company's service in a managerial or technical capacity. The extra detail on the meaning of 'director' is accurate and does not contradict it."
+ },
+ {
+  "id": "v1-06",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(2)",
+   "ITEPA s.68(1)",
+   "ITEPA s.68(4)",
+   "ITEPA s.68(3)",
+   "ITEPA s.68(5)"
+  ],
+  "cites_expected": true,
+  "answer": "For the purposes of the benefits code, a person has a material interest in a company if condition A or condition B is met [2].\n\n- **Condition A:** The person (with or without one or more associates), or any associate of that person (with or without one or more other such associates), is the beneficial owner of, or able to control, more than 5% of the company's ordinary share capital. The control can be exercised directly, through other companies, or by any other indirect means [1].\n- **Condition B:** This applies only to a close company. The person (with or without one or more associates), or any associate of that person (with or without one or more other such associates), possesses or is entitled to acquire rights that would give an entitlement to receive more than 5% of the assets which would then be available for distribution among the participators. The entitlement can arise on a winding-up or in any other circumstances [4].\n\n**Definitions**\n- \"Associate\" has the meaning given by section 448 of CTA 2010. For this purpose, \"relative\" in section 448(1) has the meaning given by s.68(5). \"Participator\" has the meaning given by section 454 of CTA 2010 [3].\n- A person (\"A\") is a relative of another (\"B\") if A is one of the following [5]:\n  - B's spouse or civil partner.\n  - A parent, child or remoter relation in the direct line of B or of B's spouse or civil partner.\n  - A brother or sister of B or of B's spouse or civil partner.\n  - The spouse or civil partner of a person within the direct-line or sibling categories above.",
+  "verdict": "correct",
+  "why": "It states that condition A or B suffices, gives A as beneficial ownership or control of more than 5% of ordinary share capital (alone or with associates), and gives B as a close-company entitlement to more than 5% of assets, matching the reference; the extra definitions are accurate."
+ },
+ {
+  "id": "v1-07",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.337(1)",
+   "ITEPA s.338(2)",
+   "ITEPA s.336(3)",
+   "ITEPA s.338(3)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(4)",
+   "ITEPA s.338(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Not under the necessary-attendance rule. The sources show that ordinary commuting is excluded from that deduction.\n\n- Section 338(1) allows a deduction for travel expenses attributable to the employee's necessary attendance at a place in performing the duties of the employment. The employee must also be obliged to incur and pay them as holder of the employment [12].\n- That rule does not apply to the expenses of ordinary commuting. It also does not apply to travel between any two places that is, for practical purposes, substantially ordinary commuting [2].\n- \"Ordinary commuting\" means travel between the employee's home and a permanent workplace. It also covers travel between a place that is not a workplace and a permanent workplace [7].\n- A \"permanent workplace\" is a place the employee regularly attends in performing the duties of the employment, and which is not a temporary workplace. This is subject to subsections (4) and (8) of s.339 [9]. A place the employee regularly attends is treated as permanent if it is the base from which the duties are performed, or if the tasks to be carried out are allocated there [10].\n- The general travel-in-performance-of-duties rule in s.337 is a separate deduction. It covers expenses necessarily incurred on travelling in the performance of the duties of the employment [1]. The sources I retrieved do not say how it applies to commuting.\n- Section 336(3) says no deduction is allowed under that section for an amount that is deductible under ss.337–342 [3].",
+  "verdict": "correct",
+  "why": "It concludes that ordinary commuting is not deductible under the necessary-attendance rule, and it states both exclusions: ordinary commuting and travel that is for practical purposes substantially ordinary commuting."
+ },
+ {
+  "id": "v1-08",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(5)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(6)",
+   "ITEPA s.339(7)"
+  ],
+  "cites_expected": true,
+  "answer": "**The 24-month rule (s.339 ITEPA)**\n\n- A \"temporary workplace\" is a place the employee attends in performing their duties, either for a task of limited duration or for some other temporary purpose. This is subject to subsections (4) and (5) [2].\n- A place is **not** a temporary workplace if the employee's attendance is in the course of a period of continuous work at that place that either:\n  - lasts more than 24 months, or\n  - makes up all or almost all of the period for which the employee is likely to hold the employment [1].\n- A place is also not a temporary workplace if the attendance is at a time when it is reasonable to assume it will be in the course of such a period [1]. So the test can bite from the outset, not only after 24 months have passed.\n- A period counts as \"continuous work\" at a place if, over that period, the duties of the employment are performed to a significant extent at that place [5].\n- A change to the place where duties are performed, whether actual or contemplated, is disregarded for these purposes if it has no substantial effect on the employee's journey or travel expenses [6].\n- Separately, a place the employee regularly attends is treated as a permanent workplace, not a temporary one, if either of these applies [4]:\n  - it is the base from which the duties are performed, or\n  - the tasks to be carried out are allocated there.\n- A \"permanent workplace\" is a place the employee regularly attends in performing the duties that is not a temporary workplace. This is subject to subsections (4) and (8) [3].",
+  "verdict": "correct",
+  "why": "It states that a place is not a temporary workplace if attendance is in the course of continuous work lasting more than 24 months or all/almost all of the likely employment period, or if it is reasonable to assume it will be, which matches the reference."
+ },
+ {
+  "id": "v1-09",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(4)",
+   "ITEPA s.403(1)",
+   "ITEPA s.403(5)",
+   "ITEPA s.7(5)",
+   "ITEPA s.403(6)",
+   "ITEPA s.403(2)",
+   "ITEPA s.403(3)"
+  ],
+  "cites_expected": true,
+  "answer": "The £30,000 threshold works as follows, based on s.403. The sources I could retrieve don't include s.404 or s.402B, so they don't cover everything.\n\n- **Charge above the threshold:** A payment or benefit to which s.403 applies counts as employment income for the relevant tax year, but only to the extent that it exceeds the £30,000 threshold [2].\n- **Relevant tax year:** This is the tax year in which the payment or benefit is received [6].\n- **When it is received:** A cash benefit is received when it is paid, when a payment is made on account of it, or when the recipient becomes entitled to require payment. A non-cash benefit is received when it is used or enjoyed. The provision cross-refers to s.402B(3) for this rule [7].\n- **Aggregation:** The threshold is tested against a total. That total includes other payments or benefits in respect of the same employee or former employee to which s.403 applies. It also includes payments or benefits received in 2017-18 or earlier years to which this Chapter applied in the year they were received [1]. The detailed rules are in s.404, which I couldn't retrieve [1].\n- **Payment after death:** The excess over £30,000, calculated under s.404, counts as employment income of the personal representatives. The tax is assessed on them and is a debt payable out of the estate [3].\n- **Section 402B:** Section 402B covers termination payments and other benefits that cannot benefit from the s.403 threshold. Amounts under it are treated as earnings [4][5]. I couldn't retrieve its text, so I can't say which payments it covers.",
+  "verdict": "correct",
+  "why": "It states that a s.403 payment counts as employment income for the tax year of receipt only to the extent it exceeds £30,000, and that the threshold is tested against an aggregate of other such payments, matching the reference."
+ },
+ {
+  "id": "v1-10",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(1)",
+   "ITEPA s.403(5)",
+   "ITEPA s.406(2)",
+   "ITEPA s.401(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Under s.406, the termination payments Chapter does not apply to a payment or other benefit provided:\n\n- in connection with the termination of employment by the employee's death, or\n- on account of injury to, or disability of, an employee. [1]\n\n\"Injury\" includes psychiatric injury but does not include injured feelings. [3]\n\nThe Chapter in question covers payments and benefits received in connection with the termination of employment, a change in its duties, or a change in its earnings. [5] Where it does apply, a payment received after the employee's death counts as the personal representatives' employment income if or to the extent that it exceeds £30,000, according to the rules in section 404. [2] The s.406 exception takes death and disability payments outside that Chapter. [1]\n\nThe sources I retrieved don't say whether such payments are taxed or exempt under other parts of the Act.",
+  "verdict": "correct",
+  "why": "The answer states that s.406 takes payments connected with termination by death, or on account of injury or disability, outside the termination payments Chapter, which matches the reference; the extra detail on injury and the caveat about other parts of the Act are accurate and do not conflict."
+ },
+ {
+  "id": "v1-11",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(3)",
+   "ITEPA s.338(1)",
+   "ITEPA s.338(2)",
+   "ITEPA s.337(1)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(5)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally, no. The sources I found don't allow a deduction for that travel.\n\n- Section 338 allows a deduction for travel expenses attributable to necessary attendance at a place in performing the duties of the employment. The employee must be obliged to incur and pay those expenses as holder of the employment [4].\n- That allowance does not apply to \"ordinary commuting\". It also doesn't apply to travel between any two places that is, for practical purposes, substantially ordinary commuting [8].\n- \"Ordinary commuting\" means travel between your home and a permanent workplace. It also covers travel between a place that is not a workplace and a permanent workplace [2].\n- A \"permanent workplace\" is a place you regularly attend in performing your duties and that is not a temporary workplace [13]. A place you regularly attend is treated as permanent, not temporary, if it is the base from which you perform your duties or if your tasks are allocated there [15]. A place is also not regarded as temporary if you attend it in the course of continuous work lasting more than 24 months, or covering all or almost all of the time you're likely to hold the job [16].\n- Section 337 separately allows a deduction for expenses necessarily incurred on travelling in the performance of your duties [10]. The sources I retrieved don't say how it applies to home-to-permanent-workplace travel.\n\nThe sources don't set out the conditions for other travel rules, such as s.340 and s.341.",
+  "verdict": "correct",
+  "why": "It concludes 'generally, no', explains that the s.338 deduction excludes ordinary commuting, and defines ordinary commuting as home to a permanent workplace, matching the reference."
+ },
+ {
+  "id": "v1-12",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(1)",
+   "ITEPA s.337(1)",
+   "ITEPA s.72(1)",
+   "ITEPA s.70(1)",
+   "ITEPA s.70(2)",
+   "ITEPA s.72(3)",
+   "ITEPA s.72(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally yes, but a deduction may cancel it out.\n\n- A sum your employer pays you in respect of expenses, by reason of the employment, falls within this Chapter [6]. The same applies to a sum put at your disposal for expenses that you then pay away [7].\n- Where the Chapter applies, the sum is treated as earnings from the employment for the tax year in which it is paid or paid away [5].\n- That treatment does not stop you claiming a deduction under the listed provisions [9]. These include the general rule for expense deductions (s.336) and travel in the performance of duties (s.337) [8].\n- Travel expenses are deductible if you were obliged to incur and pay them as holder of the employment, and they were necessarily incurred on travelling in the performance of your duties [3]. A deduction is also allowed if they are attributable to your necessary attendance at a place in performing your duties [1].\n\nSo a reimbursement for genuine business travel is treated as earnings. If the costs qualify for one of these deductions, the deduction can offset it. These sources don't cover non-travel costs under s.336, or any other rules that might exempt particular payments.",
+  "verdict": "correct",
+  "why": "It states that expense reimbursements paid by reason of the employment are treated as earnings for the tax year of payment, and that this does not prevent deductions under provisions such as ss.336-341, matching the reference."
+ },
+ {
+  "id": "v1-13",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.341(1)",
+   "ITEPA s.341(8)",
+   "ITEPA s.341(7)",
+   "ITEPA s.341(2)",
+   "ITEPA s.341(3)",
+   "ITEPA s.341(4)",
+   "ITEPA s.341(5)",
+   "ITEPA s.341(6)",
+   "ITEPA s.341(9)"
+  ],
+  "cites_expected": true,
+  "answer": "Possibly, if you meet the conditions in s.341.\n\n**What s.341 allows**\n- It allows a deduction from earnings for \"starting travel expenses\" if conditions A to C are met [1]. These are expenses you incur in travelling from a place in the UK to take up the employment [2]. A person who is \"to be\" an employee is treated as an employee for this purpose [2].\n\n**The conditions**\n- **A:** The duties of the employment are performed wholly outside the UK [8]. UK duties that are merely incidental to the duties performed abroad are treated as performed outside the UK for this purpose. This applies if the employment is in substance one whose duties fall to be performed outside the UK in the tax year [12][7].\n- **B:** You are UK resident [9].\n- **C:** Where the employer is a foreign employer, you must not be a \"qualifying new resident\" under Chapter 5C of Part 2 of ITEPA or Chapter 5 of Part 8 of ITTOIA 2005 [10].\n\n**Limits**\n- If the travel is only partly attributable to taking up the employment, only the part properly attributable to it is deductible [11].\n- The section must be read with s.359 (disallowance of travel expenses: mileage allowances and reliefs) [13].",
+  "verdict": "correct",
+  "why": "It reaches the same conclusion as the reference and states all three conditions: duties wholly outside the UK, UK resident, and the foreign-employer exclusion for qualifying new residents."
+ },
+ {
+  "id": "v1-14",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.340(1)",
+   "ITEPA s.340(5)",
+   "ITEPA s.340(2)",
+   "ITEPA s.340(4)",
+   "ITEPA s.340(3)",
+   "ITEPA s.340(6)",
+   "ITEPA s.340(8)"
+  ],
+  "cites_expected": true,
+  "answer": "Possibly yes. Section 340 allows a deduction from earnings for travel expenses if conditions A to D are all met [1]:\n\n- **A:** You are obliged to incur and pay the expenses [3].\n- **B:** The travel is for the purpose of performing the duties of the employment at the destination [11].\n- **C:** You have performed the duties of the other employment at the place you travel from [10].\n- **D:** Both employments are with companies in the same group [2]. \"Group\" means a company and its 51% subsidiaries [12].\n\nSection 340 must be read with section 359 (disallowance of travel expenses: mileage allowances and reliefs) [13]. The sources don't set out what s.359 says, so I can't say how it applies to you.",
+  "verdict": "correct",
+  "why": "The answer says yes (\"possibly yes\") and states all four conditions A to D matching the reference: obliged to incur expenses, travel to perform duties at destination, performed other employment duties at departure place, and both employments with companies in the same group."
+ },
+ {
+  "id": "v1-15",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(4)",
+   "ITEPA s.403(1)",
+   "ITEPA s.406(1)",
+   "ITEPA s.401(1)",
+   "ITEPA s.7(5)",
+   "ITEPA s.403(2)",
+   "ITEPA s.403(6)"
+  ],
+  "cites_expected": true,
+  "answer": "Under the termination payments rules, only the part of a termination payment above £30,000 counts as employment income. [1][2]\n\n- The rules apply to payments and benefits received in connection with the termination of your employment. They also apply to payments connected with a change in your duties or earnings. [5]\n- The £30,000 is a combined limit. The payment is added to other payments or benefits to which the section applies. It is also added to some received in 2017-18 or earlier tax years. [1]\n- The excess is taxed in the tax year in which you receive it. [2][7]\n- The rules do not apply to payments made on termination by death, or on account of injury or disability. [4]\n\nThe sources mention section 402B, which concerns payments that can't benefit from the threshold, but don't set out its terms, so I can't say whether it affects you. [6][9] They also don't cover the detail of how section 404 applies the threshold, or any other tax such as National Insurance.",
+  "verdict": "correct",
+  "why": "The answer states that only the part of a termination payment above £30,000 counts as employment income, matching the reference, and the extra detail it adds is consistent with it."
+ },
+ {
+  "id": "v1-16",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(5)",
+   "ITEPA s.68(4)",
+   "ITEPA s.68(1)",
+   "ITEPA s.68(3)",
+   "ITEPA s.68(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, on the assumption that your \"stake in the firm\" means a material interest in a company under s.68. The question doesn't make clear whether it does.\n\n- A person has a \"material interest\" in a company if condition A or B is met [3]. Both conditions look at the person's own holding together with that of their \"associates\" [5][4].\n  - Condition A: you, with or without associates, are the beneficial owner of more than 5% of the ordinary share capital, or able to control more than 5% of it [5].\n  - Condition B: the company is a close company and you, with or without associates, possess or are entitled to acquire rights that would give an entitlement to more than 5% of the assets available for distribution among the participators [4].\n- \"Associate\" takes its meaning from CTA 2010 s.448. For this purpose, \"relative\" in s.448(1) is defined by s.68(5) [2].\n- Under s.68(5), a person is your relative if they are your spouse or civil partner [1]. Your husband therefore counts as your relative for this purpose.\n- The same subsection also covers other people [1]:\n  - parents, children and remoter direct-line relations, either yours or your spouse's;\n  - brothers and sisters, either yours or your spouse's;\n  - the spouses or civil partners of those direct-line relations and siblings.\n\nThe sources I retrieved don't set out the full CTA 2010 s.448 definition of \"associate\". I can't say from them who else counts as an associate beyond relatives, or exactly how a relative's holding is treated under that section.",
+  "verdict": "correct",
+  "why": "It answers yes, citing s.68(5) as including a spouse or civil partner as a relative for the material interest test, matching the reference; the added detail and the caveat about the assumption don't contradict it."
+ },
+ {
+  "id": "v1-17",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(2)",
+   "ITEPA s.406(1)",
+   "ITEPA s.401(1)"
+  ],
+  "cites_expected": true,
+  "answer": "No. For the exception in section 406, \"injury\" does not cover injured feelings.\n\n- The termination payments Chapter does not apply to a payment or benefit provided on account of injury to, or disability of, an employee [2].\n- \"Injury\" there includes psychiatric injury, but it does not include injured feelings [1].\n\nSo a payout for hurt feelings does not qualify for this injury exception [1][2]. If it is received in connection with the termination of employment, or a change in duties or earnings, the Chapter can still apply to it [5].",
+  "verdict": "correct",
+  "why": "The answer concludes that hurt feelings are not covered by 'injury', and it notes that psychiatric injury is included, which matches the reference. The extra detail about s.406 and the Chapter still applying is accurate."
+ },
+ {
+  "id": "v1-18",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.5(3)",
+   "ITEPA s.5(2)"
+  ],
+  "cites_expected": true,
+  "answer": "An \"office\". In the employment income Parts, \"office\" includes in particular \"any position which has an existence independent of the person who holds it and may be filled by successive holders\" [1].\n\nFor an office, being employed means being the office-holder. The \"employee\" is the office-holder. The \"employer\" is the person under whom the office-holder holds office [2].",
+  "verdict": "correct",
+  "why": "The answer identifies the term as an 'office' and quotes the statutory definition (position with existence independent of the holder, filled by successive holders), matching the reference; the extra detail on employee/employer is accurate."
+ },
+ {
+  "id": "v1-19",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(5)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(6)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not. Under s.339, a place is not a temporary workplace if your attendance is in the course of a period of continuous work there that lasts more than 24 months [1]. The same applies if it is reasonable to assume, at the time you attend, that the attendance will be part of such a period [1]. Three years is more than 24 months, so the client site would not be treated as a temporary workplace, provided your work there counts as continuous work [1][6].\n\n- **What counts as continuous work:** a period is continuous work at a place if, over that period, you perform the duties of the employment there to a significant extent [6].\n- **Other ways to fail the test:** a place is also not temporary if your attendance is in the course of a period of continuous work at that place that makes up all or almost all of the period you are likely to hold the employment [1].\n- **Base or task allocation:** a place you regularly attend is treated as a permanent workplace if it is the base from which you perform your duties, or if your tasks are allocated there [5].\n- **Why it matters:** a \"permanent workplace\" is a place you regularly attend that is not a temporary workplace [4]. A temporary workplace is one you attend for a task of limited duration or for some other temporary purpose, subject to the rules above [3].\n\nThe sources I retrieved don't cover the tax consequences, such as travel expense relief, so I haven't addressed those.",
+  "verdict": "correct",
+  "why": "It concludes that a three-year placement is not a temporary workplace because continuous work there exceeds 24 months (actual or reasonably expected), which matches the reference, and the extra detail on continuous work and other tests is accurate."
+ },
+ {
+  "id": "v1-20",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(2)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Probably not, if the ban only covers weekends.**\n\n- The car rules apply to a car made available to you by reason of your employment that is \"available for the employee's or member's private use\" [3].\n- A car is treated as available for private use unless, in that tax year, both of these are true: the terms on which it is made available prohibit such use, and it is not so used [2].\n- \"Private use\" means any use other than your business travel [1]. It isn't limited to weekends.\n\nA ban on weekend use leaves other non-business use permitted, so the terms don't prohibit private use as a whole. The car would therefore still be treated as available for private use [2]. Both conditions must be met, so even a full ban wouldn't help if you still used the car privately [2].\n\nThe sources I found don't say how \"business travel\" is defined (s.171(1) is only cross-referenced), so I haven't checked how particular journeys, such as commuting, are treated.",
+  "verdict": "correct",
+  "why": "It states the statutory rule that a car is treated as available for private use unless the terms prohibit private use and it is not so used, and notes that a ban helps only if observed. It also adds that a weekends-only ban doesn't prohibit private use as a whole."
+ },
+ {
+  "id": "v1-21",
+  "set": "v1",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.114(1)",
+   "ITEPA s.117(1)",
+   "ITEPA s.117(2)"
+  ],
+  "cites_expected": true,
+  "answer": "The car benefit charge may not apply, but only if the loan really is a family favour.\n\n- The car benefit rules apply to a car made available to an employee, or to a member of their family or household. The car must be made available by reason of the employment and be available for private use [1].\n- A car made available by an employer to an employee is treated as made available by reason of the employment unless an exception applies [2].\n- One exception may cover your situation. It applies where the employer is an individual and the car is made available \"in the normal course of the employer's domestic, family or personal relationships\" [4]. If your dad is employing you personally and the loan fits that description, the car is not treated as made available by reason of the employment [2][4].\n\nThe sources I retrieved don't say how to decide whether a loan is made in the normal course of family relationships. If your dad's company is the employer rather than your dad as an individual, the exception wouldn't apply on its wording [4].",
+  "verdict": "correct",
+  "why": "It reaches the same conclusion as the reference and states both key conditions: the employer must be an individual, and the car must be made available in the normal course of domestic, family or personal relationships."
+ },
+ {
+  "id": "v1-22",
+  "set": "v1",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v1-23",
+  "set": "v1",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-01",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(2)",
+   "ITEPA s.62(3)",
+   "ITEPA s.7(3)"
+  ],
+  "cites_expected": true,
+  "answer": "**Probably yes.** Under the statutory definition, \"earnings\" from an employment include \"any gratuity or other profit or incidental benefit of any kind obtained by the employee if it is money or money's worth\" [1]. A tip is a gratuity, and a cash tip is money.\n\n- \"Money's worth\" means something of direct monetary value to you, or something that can be converted into money or something of direct monetary value [6]. So non-cash tips can count too.\n- \"General earnings\" are earnings within Chapter 1 of Part 3, excluding any exempt income [7]. A tip that falls within an exemption would therefore not be taxed as general earnings.\n\nThe sources I retrieved don't say whether a tip paid directly by a customer, rather than by your employer, counts as earnings in relation to your employment. They also don't cover any rules on how tips are shared out or paid through payroll. On those points I can't say more from these sources.\n\nSources:\n[1] ITEPA s.62(2)\n[6] ITEPA s.62(3)\n[7] ITEPA s.7(3)",
+  "verdict": "correct",
+  "why": "It concludes that tips are earnings because a gratuity or incidental benefit that is money or money's worth falls within the s.62(2) definition, matching the reference, and the extra detail on money's worth and exemptions is accurate."
+ },
+ {
+  "id": "v2-02",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.62(3)",
+   "ITEPA s.62(2)",
+   "ITEPA s.62(4)",
+   "ITEPA s.7(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally, yes. Under the Act, something you could sell for cash can count as earnings. There are some qualifications, covered below.\n\n- \"Earnings\" includes \"any gratuity or other profit or incidental benefit of any kind obtained by the employee if it is money or money's worth\" [2].\n- \"Money's worth\" means something that is either \"of direct monetary value to the employee\" or \"capable of being converted into money or something of direct monetary value to the employee\" [1]. A benefit you could sell for cash fits the second limb.\n- \"Earnings\" also covers salary, wages or fees, and anything else that is an emolument of the employment [2].\n\nTwo qualifications:\n- Some statutory provisions treat amounts as earnings in their own right [3]. The general definition of earnings doesn't affect how those provisions operate.\n- The \"general earnings\" that are taxed exclude any exempt income [7]. So if an exemption applies, the amount is excluded from general earnings.\n\nThe sources I found don't say how the amount is valued, or whether the benefit has to come \"by reason of\" the employment. I haven't covered those points.\n\nSources:\n[1] ITEPA s.62(3)\n[2] ITEPA s.62(2)\n[3] ITEPA s.62(4)\n[7] ITEPA s.7(3)",
+  "verdict": "correct",
+  "why": "It answers 'generally yes' and cites the money's worth definition, including the 'capable of being converted into money' limb and the 'direct monetary value' limb, matching the reference; the added qualifications are accurate extras."
+ },
+ {
+  "id": "v2-03",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.4(1)",
+   "ITEPA s.4(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, for the employment income Parts of ITEPA 2003. \"Employment\" there includes employment under a contract of apprenticeship, alongside employment under a contract of service and employment in the service of the Crown [1]. \"Employed\", \"employee\" and \"employer\" have corresponding meanings [4]. An apprentice under a contract of apprenticeship is therefore within the definition of employment.",
+  "verdict": "correct",
+  "why": "The answer says yes and gives the reference's key condition: employment includes employment under a contract of apprenticeship, citing ITEPA 2003, with only accurate extra detail."
+ },
+ {
+  "id": "v2-04",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.4(1)",
+   "ITEPA s.4(2)",
+   "ITEPA s.66(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. In the employment income Parts, \"employment\" expressly includes \"any employment in the service of the Crown\" [1]. \"Employed\", \"employee\" and \"employer\" have corresponding meanings [3]. So someone employed in the service of the Crown is an employee for those Parts.\n\nIn the benefits code, \"employment\" means a taxable employment under Part 2, and \"employed\", \"employee\" and \"employer\" have corresponding meanings [5].",
+  "verdict": "correct",
+  "why": "The answer says yes and cites that employment includes any employment in the service of the Crown, matching the reference; the extra detail on corresponding terms and the benefits code is accurate and does not contradict it."
+ },
+ {
+  "id": "v2-05",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.5(3)",
+   "ITEPA s.5(2)",
+   "ITEPA s.5(1)",
+   "ITEPA s.6(5)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally yes, with exceptions [3][4].\n\n- The employment income provisions that are expressed to apply to employments apply equally to offices, \"unless otherwise indicated\" [3].\n- Where they apply to an office, being employed means holding the office. \"Employee\" means the office-holder. \"Employer\" means the person under whom the office is held [2].\n- \"Office\" includes any position that has an existence independent of the person who holds it and that successive holders may fill [1].\n- Some office-related income is outside the employment income charge. It is instead taxed as trading income under ITTOIA 2005 or CTA 2009 where particular provisions apply. Examples are voluntary office-holders' compensation for lost profits, payments to company directors, and professionals' incidental income from an office or employment [4].",
+  "verdict": "correct",
+  "why": "It says yes, with the key condition that provisions expressed to apply to employments apply equally to offices unless otherwise indicated, and that the employee means the office-holder; the extra detail on exceptions is consistent with 'unless otherwise indicated'."
+ },
+ {
+  "id": "v2-06",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.7(3)",
+   "ITEPA s.7(4)",
+   "ITEPA s.7(2)",
+   "ITEPA s.7(6)",
+   "ITEPA s.7(5)",
+   "ITEPA s.62(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Both terms are defined in s.7 ITEPA, and both exclude exempt income [1][3]. They differ in where the amount comes from.\n\n**General earnings** [1]:\n- These are earnings within Chapter 1 of Part 3. \"Earnings\" means salary, wages or fees, any gratuity or other profit or incidental benefit that is money or money's worth, and anything else that is an emolument of the employment [8].\n- They also include amounts treated as earnings under certain provisions [1]. Those provisions are [6]:\n  - Chapters 7 to 11 of the Part in question, covering agency workers, workers under arrangements made by intermediaries, managed service companies and purported umbrella companies.\n  - The benefits code in Chapters 2 to 10 of Part 3.\n  - Chapter 12 of Part 3, on payments treated as earnings.\n  - Section 402B, on termination payments and other benefits that cannot benefit from the s.403 threshold.\n  - Section 262 of CAA 2001, on balancing charges.\n\n**Specific employment income** [3]:\n- This is any amount that counts as employment income under s.7(6) [3]. That means amounts counting as employment income by virtue of [5]:\n  - Part 6, which covers income that is not earnings or share-related.\n  - Part 7, on securities and securities options.\n  - Part 7A, on employment income provided through third parties.\n  - Any other enactment.\n\n**Relationship:** \"Employment income\" is the wider category. It covers earnings, amounts treated as earnings, and amounts that count as employment income [4]. In short, general earnings are earnings or amounts treated as earnings. Specific employment income is amounts that count as employment income under the provisions listed above.",
+  "verdict": "correct",
+  "why": "The answer matches the reference: general earnings are Chapter 1 Part 3 earnings or amounts treated as earnings, specific employment income is amounts counting as employment income (Parts 6, 7, 7A), and both exclude exempt income."
+ },
+ {
+  "id": "v2-07",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.114(1)",
+   "ITEPA s.117(1)",
+   "ITEPA s.118(1)",
+   "ITEPA s.116(1)",
+   "ITEPA s.118(2)",
+   "ITEPA s.117(2)",
+   "ITEPA s.117(3)",
+   "ITEPA s.117(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, it can still apply to you. The sources don't cover how the charge is calculated or who bears it.\n\n- The car rules apply to a car in a tax year if the car is made available \"to an employee or a member of the employee's family or household\". The car must also be made available by reason of the employment and be available for private use [1].\n- A car your employer makes available to a family or household member is treated as made available by reason of your employment. This is the default. It doesn't apply only if one of the exceptions in s.117 fits [2].\n- A car is also treated as \"available to an employee\" if it is made available, by reason of the employment, to a member of the employee's family or household [4].\n- Private use is treated as available unless both of these are true in that year: the terms prohibit private use, and the car isn't actually used privately [3]. \"Private use\" means any use other than the employee's business travel [5]. Your wife's ordinary driving would therefore normally count.\n\nThe exceptions to the \"by reason of employment\" presumption are:\n- The employer is an individual and provides the car in the normal course of the employer's domestic, family or personal relationships [7].\n- The employer carries on a vehicle hire business, and the car is hired in the normal course of that business to the employee or family member acting as an ordinary member of the public [8].\n- The employer carries on a business of making such cars available for sale or lease to the public, and the car is sold or leased in the normal course of that business on terms that might reasonably be expected between the employer and an arm's-length member of the public [9].\n\nUnless one of these applies, or private use is both prohibited and not happening, the car rules are likely to apply to you.",
+  "verdict": "correct",
+  "why": "It answers yes and states the key condition that the car is made available to the employee or a family or household member by reason of the employment, and the extra detail on exceptions and private use is accurate."
+ },
+ {
+  "id": "v2-08",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.115(1)",
+   "ITEPA s.115(2)"
+  ],
+  "cites_expected": true,
+  "answer": "No. For the company car charge, a \"car\" is a mechanically propelled road vehicle that is not a motor cycle (among other exclusions) [2]. \"Motor cycle\" has the meaning given by section 185(1) of the Road Traffic Act 1988 [4]. That Act's definition isn't in the sources I have, so I can't say exactly which vehicles it covers.\n\nThe same section also excludes goods vehicles, invalid carriages, and vehicles of a type not commonly used as a private vehicle and unsuitable to be so used [2]. Vans are defined separately, and a motor cycle can't be a van either [2].",
+  "verdict": "correct",
+  "why": "It answers No and states the key condition that a car is a mechanically propelled road vehicle that is not a motor cycle, adding accurate extra detail about other exclusions."
+ },
+ {
+  "id": "v2-09",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.115(1)",
+   "ITEPA s.115(2)"
+  ],
+  "cites_expected": true,
+  "answer": "For the purposes of that Chapter (the car and van benefits Chapter), the Act defines \"van\" and \"car\" as follows.\n\n**Van** means a mechanically propelled road vehicle that meets all three of these conditions [1]:\n- It is a goods vehicle.\n- It has a design weight not exceeding 3,500 kg.\n- It is not a motor cycle.\n\n**Car** means a mechanically propelled road vehicle that is not any of the following [1]:\n- a goods vehicle\n- a motor cycle\n- an invalid carriage\n- a vehicle of a type not commonly used as a private vehicle and unsuitable to be so used\n\n**Defined terms** [2]:\n- A \"goods vehicle\" is a vehicle of a construction primarily suited for the conveyance of goods or burden of any description.\n- \"Design weight\" is the weight the vehicle is designed or adapted not to exceed when in normal use and travelling on a road laden.\n- \"Invalid carriage\" and \"motor cycle\" have the meanings given by section 185(1) of the Road Traffic Act 1988.\n\nIn practice, a goods vehicle (one built primarily to carry goods) that is not a motor cycle is a van if its design weight is 3,500 kg or less. It is not a car, because the definition of \"car\" excludes goods vehicles [1][2].\n\nThe sources I found don't say how a goods vehicle over 3,500 kg is treated.",
+  "verdict": "correct",
+  "why": "It defines a van as a mechanically propelled road vehicle that is a goods vehicle (primarily suited for carrying goods or burden) within a design weight limit (3,500 kg), and states that goods vehicles are excluded from 'car', matching the reference with extra accurate detail."
+ },
+ {
+  "id": "v2-10",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(1)",
+   "ITEPA s.119(2)",
+   "ITEPA s.120(3)",
+   "ITEPA s.119(1)",
+   "ITEPA s.120(4)"
+  ],
+  "cites_expected": true,
+  "answer": "No, not if the car meets the low-emission condition in section 119. The sources only cover the offer itself, so they don't say what happens if you actually take the cash.\n\n- Section 119 applies where a car is made available to you as mentioned in section 114(1), its CO2 emissions figure is no more than 75 grams per kilometre, and an alternative to the benefit of the car is offered [4].\n- In that case, \"the mere fact that the alternative is offered\" does not result in an amount in respect of the benefit constituting earnings under Chapter 1 of this Part (earnings) [2].\n\nIf your car's emissions are above 75 g/km, section 119 doesn't apply. The sources I retrieved don't say how the offer is treated in that case.\n\nSeparately, the car benefit charge in this Chapter can still apply. Where this Chapter applies to a car for a tax year, the cash equivalent of the benefit is treated as earnings for that year, even if that cash equivalent is nil [1][3]. This is subject to section 120A [6]. Section 119(2) only means the offer doesn't, by itself, create an earnings amount under Chapter 1 [2].",
+  "verdict": "correct",
+  "why": "It answers No, states the 75g/km CO2 condition and that an alternative is offered, and explains that the mere offer does not make the benefit earnings under Chapter 1, matching the reference."
+ },
+ {
+  "id": "v2-11",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(2)",
+   "ITEPA s.120(3)",
+   "ITEPA s.120(1)",
+   "ITEPA s.114(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes, in the technical sense you are still \"chargeable to tax in respect of the car\", but the amount taxed is nil.\n\n- If the car chapter applies to your car for a tax year, the cash equivalent of the car benefit is treated as earnings from your employment for that year [7].\n- The Act says explicitly that this includes a case where the cash equivalent is nil. In that case you are still referred to as \"chargeable to tax in respect of the car\" for that year [1].\n- Any reference in the Act to the cash equivalent being treated as earnings also covers a nil cash equivalent [6].\n\nSo a nil figure doesn't take you outside the car benefit rules. The cash equivalent treated as your earnings is nil [6][7].\n\nThe sources I retrieved don't say what else follows from being chargeable at nil. For example, car fuel benefit is dealt with in separate provisions [9], and I didn't retrieve those rules.",
+  "verdict": "correct",
+  "why": "It concludes that you are still referred to as 'chargeable to tax in respect of the car' even where the cash equivalent is nil, matching the reference, and it states the key condition that this is a formal status with a nil amount taxed."
+ },
+ {
+  "id": "v2-12",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(1)",
+   "ITEPA s.118(2)",
+   "ITEPA s.114(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. On the sources I found, the car is treated as available for your private use.\n\nUnder s.118(1), a car made available to you is treated as available for private use unless, in that tax year, both of these are true: (a) the terms on which it is made available prohibit private use, and (b) it is not so used [1]. Both conditions must be met to escape that treatment.\n\nYour contract satisfies (a), but you do use the car privately, so (b) fails. \"Private use\" means any use other than your business travel [2].\n\nThe car is therefore treated as available for your private use. That is one of the conditions for the car and van benefit rules in this Chapter to apply under s.114(1) [3]. The other conditions are that the car is made available (without any transfer of the property in it) to you or a member of your family or household, and that it is made available by reason of the employment [3].\n\nThe sources I retrieved do not cover how the benefit is calculated or taxed.",
+  "verdict": "correct",
+  "why": "It concludes yes and states the key condition that the car escapes treatment as available for private use only if private use is both prohibited by the terms and not in fact made, which fails here because the car is used privately."
+ },
+ {
+  "id": "v2-13",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.117(4)",
+   "ITEPA s.120(1)",
+   "ITEPA s.117(1)",
+   "ITEPA s.116(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not, provided certain conditions are met.\n\n- A car is \"available\" to an employee only if it is made available by reason of the employment and \"without any transfer of the property in it\" [7]. An outright purchase transfers ownership, so it appears to fall outside that definition.\n- A car made available by an employer is normally treated as made available by reason of the employment [6]. That default does not apply if all three of these conditions are met [2]:\n  - (a) Your employer runs a business that makes cars of the same kind available to the public for sale or lease.\n  - (b) The car was sold to you in the normal course of that business.\n  - (c) The terms might reasonably be expected to be agreed between the employer and a member of the public dealing at arm's length.\n- If your purchase meets all three, the car is not treated as made available by reason of employment [2]. The charge in [3] treats the cash equivalent of the benefit of a car as earnings only where the Chapter applies to the car, so on that basis it should not arise.\n\nIf the terms were better than an arm's-length member of the public would get, for example a staff discount, or the sale was outside the normal course of the dealership's business, the exclusion in [2] does not apply. The sources I retrieved don't say how any such discount would be taxed, so I can't say more on that.",
+  "verdict": "correct",
+  "why": "It concludes the car is probably not a taxable benefit and states the key conditions (employer sells cars to the public, sale in the normal course of business, on terms available to the public/arm's length), with accurate extra detail."
+ },
+ {
+  "id": "v2-14",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.120(1)",
+   "ITEPA s.117(3)",
+   "ITEPA s.117(1)",
+   "ITEPA s.116(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not, under the car benefit rules in this Chapter. That depends on the conditions below all being met.\n\n- **General rule:** A car that an employer makes available to an employee, or to a member of their family or household, is regarded as made available by reason of the employment, unless an exception applies [6].\n- **Exception for hire businesses:** That general rule does not apply where all three of these are true [2]:\n  1. Your employer carries on a vehicle hire business under which cars of the same kind are made available to the public for hire.\n  2. The car was hired to you in the normal course of that business.\n  3. In hiring it, you were acting as an ordinary member of the public.\n- **Why it matters:** A car is \"available\" to an employee for this Chapter if it is made available by reason of the employment and without any transfer of the property in it [8]. If the exception applies, the general rule that treats the car as made available by reason of employment does not apply [2]. The charge treating the cash equivalent of the car benefit as earnings applies where the Chapter applies to the car [1].\n\nTo rely on the exception, check that the car was of a kind your employer hires out to the public. Also check that nothing about the hire, such as a discount or special terms, took you outside ordinary public dealings.\n\nThe sources cover only this Chapter's car benefit rules. They don't say whether any other charge could apply.",
+  "verdict": "correct",
+  "why": "It concludes the car is probably not treated as made available by reason of employment, and states the key conditions: employer hires cars to the public, hired in the normal course of business, and employee acting as an ordinary member of the public (public terms)."
+ },
+ {
+  "id": "v2-15",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.114(1)",
+   "ITEPA s.118(2)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(3A)"
+  ],
+  "cites_expected": true,
+  "answer": "**It may not be taxed, if the private use really is insignificant. The sources don't define \"insignificant\", so it depends on the facts.**\n\n- The Chapter on cars, vans and related benefits applies to a van that is made available to you (or a member of your family or household) by reason of your employment and is available for private use. [1]\n- Private use means any use other than your business travel. [2]\n- A van is treated as available for private use unless two things are both true. The terms on which it is made available must prohibit private use, and the van must not in fact be used privately. [3] If there is no such prohibition, or the van is used privately, it counts as available for private use. [3]\n- Even so, the Chapter does not apply to a van for a tax year if the private use of it in that year, by you or a member of your family or household, is insignificant. [4]\n\nOccasional private use could therefore fall outside the charge. The sources don't say what counts as \"insignificant\", so I can't say whether your use qualifies. [4]\n\nThe exemption applies year by year. [4]",
+  "verdict": "correct",
+  "why": "It concludes the van charge does not apply if private use in the tax year is insignificant, matching the reference, and adds accurate context while noting the facts decide whether use is insignificant."
+ },
+ {
+  "id": "v2-16",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(2)",
+   "ITEPA s.118(1)",
+   "ITEPA s.114(1)"
+  ],
+  "cites_expected": true,
+  "answer": "In the car and van benefit rules, \"private use\" means any use other than for the employee's business travel [1]. The cross-reference for \"business travel\" is section 171(1), but that section isn't in the indexed text, so its definition is not available here.\n\nThe rules also treat a car as available for private use in the following way:\n- A car or van made available in a tax year to an employee, or to a member of their family or household, is treated as available for private use [2].\n- The exception is where, in that year, the terms on which it is made available prohibit private use and it is not in fact so used [2].\n- Both conditions must be met for the exception to apply, so a prohibition that is ignored in practice does not count [2].\n\nAvailability for private use is one of the conditions for the Chapter to apply to a car or van in a tax year. The other two are that the car or van is made available without any transfer of the property in it to an employee or a member of the employee's family or household, and that it is made available by reason of the employment [3].",
+  "verdict": "correct",
+  "why": "The answer states that private use means any use other than for the employee's business travel, matching the reference, and the added detail on availability for private use is accurate."
+ },
+ {
+  "id": "v2-17",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(3)",
+   "ITEPA s.338(5)",
+   "ITEPA s.339(1)",
+   "ITEPA s.339(8)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(2)"
+  ],
+  "cites_expected": true,
+  "answer": "A \"workplace\", in relation to an employment, is a place at which the employee's attendance is necessary in the performance of the duties of the employment [6].\n\nThe Act also defines a \"permanent workplace\". This is a place that the employee regularly attends in performing the duties of the employment and that is not a temporary workplace [9]. This is subject to the rules on bases, task allocation and areas [9]. A place the employee regularly attends is treated as permanent, not temporary, in two cases. One is where it forms the base from which the duties are performed. The other is where the tasks to be carried out in performing the duties are allocated there [8]. An area can also be treated as a permanent workplace in certain cases where the duties are defined by reference to that area [7].\n\nThe distinction matters for the rules on travel for necessary attendance. \"Ordinary commuting\" is travel between the employee's home and a permanent workplace, or between a place that is not a workplace and a permanent workplace [2]. \"Private travel\" is travel between the employee's home and a place that is not a workplace, or between two places neither of which is a workplace [3].",
+  "verdict": "correct",
+  "why": "It states the workplace definition as a place where the employee's attendance is necessary in performing the duties of the employment, matching the reference, and the additional detail on permanent workplaces is accurate."
+ },
+ {
+  "id": "v2-18",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(4)",
+   "ITEPA s.338(3)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(8)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(5)",
+   "ITEPA s.339(6)",
+   "ITEPA s.339(7)"
+  ],
+  "cites_expected": true,
+  "answer": "Possibly yes. The permanent workplace would be the area, not a particular place. Whether it applies to you depends on your facts.\n\n**Area as a permanent workplace.** Under s.339(8) you are treated as having a permanent workplace consisting of an area if all of the following apply [5]:\n- Your duties are defined by reference to an area. It doesn't matter whether they also require you to attend places outside it [5].\n- In performing those duties you attend different places within the area [5].\n- None of the individual places you attend is itself a permanent workplace [5].\n- The area would be a permanent workplace if the tests for a single place were applied to the area instead [5].\n\n**Tests applied to the area.** These are the tests in s.339(2), (3), (5), (6) and (7) [5]:\n- A permanent workplace is a place you regularly attend in performing your duties that is not a temporary workplace [3].\n- A temporary workplace is a place you attend for a task of limited duration or some other temporary purpose [9].\n- A place is not a temporary workplace if your attendance is part of continuous work there that lasts more than 24 months. The same applies if it covers all or almost all of the time you are likely to hold the employment. It also applies if, at the time, it is reasonable to assume the attendance will be part of such a period [10].\n- Work is continuous at a place if your duties are performed there to a significant extent over the period [11].\n- For the continuous-work tests, an actual or contemplated change to where duties are performed is disregarded if it has no substantial effect on your journey or travel costs [12].\n\n**Individual places.** A place you regularly attend is treated as a permanent workplace if it is the base from which you perform your duties, or if your tasks are allocated there [1]. The sources don't say how this applies if you work from home.\n\n**Why it matters.** Ordinary commuting is travel between your home, or a place that isn't a workplace, and a permanent workplace [2].\n\nThe sources don't say what follows for tax relief once an area is your permanent workplace. They also don't apply the tests to your circumstances. The answer turns on whether your duties are defined by reference to your region and on how you actually work.",
+  "verdict": "correct",
+  "why": "It reaches the same conclusion as the reference (an area can be a permanent workplace) and states the key conditions: duties defined by reference to an area, attending different places within it, and none of those places being a permanent workplace, plus the extra condition."
+ },
+ {
+  "id": "v2-19",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(3)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(5)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(6)",
+   "ITEPA s.338(1)",
+   "ITEPA s.338(2)",
+   "ITEPA s.338(6)",
+   "ITEPA s.339(4)"
+  ],
+  "cites_expected": true,
+  "answer": "**Short answer:** Probably yes, if you are an employee. It depends on whether the client site counts as a \"temporary workplace\" or a \"permanent workplace\" for your employment.\n\n**The rule**\n- A deduction is allowed for travel expenses if you are obliged to incur and pay them as holder of the employment. The expenses must also be attributable to your necessary attendance at a place in performing your duties [8].\n- The deduction does not cover ordinary commuting [9]. Ordinary commuting is travel between your home and a permanent workplace [2].\n- A permanent workplace is a place you regularly attend in performing your duties that is not a temporary workplace [6].\n- A temporary workplace is a place you attend to perform a task of limited duration, or for some other temporary purpose [3].\n\n**Applying it to six months**\n- A place is not treated as temporary if your attendance is part of a continuous period of work there that lasts more than 24 months [4]. It is also not temporary if the period covers all or almost all of the time you are likely to hold the employment [4].\n- The same applies if it is reasonable to assume your attendance will be part of such a period [4].\n- A six-month assignment is well under 24 months. So, unless one of the exceptions applies, the site should be capable of being a temporary workplace, and the home-to-site travel should then not be ordinary commuting [3][4][9].\n- The exception is where the six months would be all or almost all of the time you are likely to hold the employment. For example, you might be hired only for this client project [4].\n- A period counts as \"continuous work\" at a place if you perform your duties there to a significant extent over that period [7].\n\n**Cases where the site is treated as permanent**\n- A regularly attended place is treated as permanent if it forms the base from which your duties are performed [13].\n- It is also treated as permanent if your tasks are allocated there [13].\n\n**Other points**\n- This section must be read with s.359, which covers mileage allowances and reliefs [11]. I haven't checked its effect.\n- These rules apply to employees. The sources I retrieved don't address self-employed or contractor tax treatment, for example working through your own company. I haven't covered that.",
+  "verdict": "correct",
+  "why": "It concludes that a six-month client site is likely a temporary workplace (under 24 months), so home-to-site travel is not ordinary commuting and can be deductible under the necessary-attendance rule, and it adds accurate caveats on the exceptions."
+ },
+ {
+  "id": "v2-20",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(1)",
+   "ITEPA s.337(1)",
+   "ITEPA s.338(5)",
+   "ITEPA s.338(2)",
+   "ITEPA s.338(3)",
+   "ITEPA s.338(4)"
+  ],
+  "cites_expected": true,
+  "answer": "Generally no, on the sources I could find. They don't mention gyms specifically, so this is an inference from the general rules.\n\n- **Basic test.** A deduction is allowed for travel expenses if the employee must incur and pay them as holder of the employment. The expenses must also be necessarily incurred on travelling in the performance of the duties, or be attributable to necessary attendance at a place in performing the duties [4][3].\n- **Private travel.** The necessary-attendance relief does not apply to private travel, or to travel that is for practical purposes substantially private travel [11]. Private travel includes travel between the employee's home and a place that is not a workplace [5]. If a gym is not a workplace, home-to-gym travel would be private travel, and that relief would not apply.\n- **Possible exception.** If the gym were itself a workplace, and you travelled there in the performance of your duties, the rules in [4] and [3] could apply. The sources I retrieved don't define \"workplace\", so I can't confirm whether a particular gym would qualify.\n- **Commuting.** The necessary-attendance relief also does not apply to ordinary commuting. That means travel between home and a permanent workplace, or between a non-workplace and a permanent workplace [9][10].",
+  "verdict": "correct",
+  "why": "It concludes 'generally no' and states the key condition that private travel includes home to a place that is not a workplace, with a sensible caveat about a gym being a workplace."
+ },
+ {
+  "id": "v2-21",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.340(6)",
+   "ITEPA s.340(5)"
+  ],
+  "cites_expected": true,
+  "answer": "A \"group\" is a company together with its 51% subsidiaries [1]. This definition applies \"in this section\", meaning s.340, the rule on travel between group employments [1].\n\nThe group test is Condition D. It requires that the employments are with companies in the same group [2].\n\nThe sources I retrieved don't define \"51% subsidiary\", so I can't say how that term is worked out.",
+  "verdict": "correct",
+  "why": "The answer states that a group is a company and its 51% subsidiaries, matching the reference; the added points about s.340 and Condition D, and the admission that '51% subsidiary' is not defined in its sources, do not contradict it."
+ },
+ {
+  "id": "v2-22",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.341(7)",
+   "ITEPA s.341(8)",
+   "ITEPA s.341(2)",
+   "ITEPA s.341(6)",
+   "ITEPA s.341(3)",
+   "ITEPA s.341(1)",
+   "ITEPA s.341(4)",
+   "ITEPA s.341(5)",
+   "ITEPA s.341(9)"
+  ],
+  "cites_expected": true,
+  "answer": "Possibly, yes. Incidental UK duties don't by themselves rule out a deduction for starting travel expenses under s.341, but the other conditions still have to be met.\n\n- **The basic rule:** A deduction from earnings is allowed for starting travel expenses if conditions A to C are met [9]. Starting travel expenses are expenses you incur in travelling from a place in the UK to take up the employment [2].\n- **Condition A:** The duties must be performed wholly outside the UK [3].\n- **How incidental UK duties are treated:** If the employment is in substance one whose duties fall to be performed outside the UK in the tax year [4], UK duties that are merely incidental to the overseas duties are treated as performed outside the UK for condition A [1]. Condition A can therefore still be met.\n- **Condition B:** You must be UK resident [5].\n- **Condition C:** If your employer is a foreign employer, you must not be a qualifying new resident for the purposes of Chapter 5C of Part 2 of ITEPA or Chapter 5 of Part 8 of ITTOIA 2005 [11].\n- **Partial attribution:** If the travel is only partly attributable to taking up the employment, only the part properly attributable to it is deductible [12].\n- **Mileage allowances:** The section must be read with s.359 (disallowance of travel expenses: mileage allowances and reliefs) [13]. I haven't looked at s.359.\n\nThe sources don't say what counts as \"merely incidental\". That depends on your facts.",
+  "verdict": "correct",
+  "why": "The answer concludes yes, incidental UK duties are treated as performed outside the UK for condition A where the employment is in substance overseas, matching the reference, and adds accurate extra detail on other conditions."
+ },
+ {
+  "id": "v2-23",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.336(1)",
+   "ITEPA s.336(3)",
+   "ITEPA s.336(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Under section 336 of ITEPA, an employee can deduct an amount from their earnings if both of these conditions are met [1]:\n- The employee is obliged to incur and pay the amount as holder of the employment [1].\n- The amount is incurred wholly, exclusively and necessarily in the performance of the duties of the employment [1].\n\nTwo other points qualify this rule:\n- No deduction is allowed under section 336 for an amount that is deductible under sections 337 to 342 (travel expenses) [2].\n- Other provisions in the same Chapter contain additional rules allowing deductions for particular kinds of expense, and rules preventing particular kinds of deduction [3].",
+  "verdict": "correct",
+  "why": "It states both conditions from the reference (obliged to incur and pay as holder of the employment; wholly, exclusively and necessarily in performing the duties), and the extra qualifications on ss.337-342 and other provisions are accurate additional detail."
+ },
+ {
+  "id": "v2-24",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.401(1)",
+   "ITEPA s.70(4)",
+   "ITEPA s.70(5)",
+   "ITEPA s.70(1)",
+   "ITEPA s.70(2)",
+   "ITEPA s.70(3)"
+  ],
+  "cites_expected": true,
+  "answer": "Possibly, yes. It depends on when the payment was made.\n\n- The expenses rules in this Chapter cover a sum paid to an employee for expenses \"by reason of the employment\" [8]. They also cover a sum put at the employee's disposal for expenses and then paid away by them [9].\n- It does not matter whether you still held the employment when the sum was paid or paid away. The condition is that you held the employment at some point in the tax year of the payment [10].\n- References to an \"employee\" in the Chapter include a prospective or former employee [3]. So having left the job does not by itself take you outside the rules.\n- The Chapter does not apply to the extent that the sum is already earnings from the employment under another provision [6].\n\nThe sources I found do not say what happens if the payment falls in a later tax year, after you had already left. Section 70(3) requires that the employment be held at some point in the tax year of payment [10].\n\nThere are also separate rules for payments connected with termination of employment [1]. Whether those apply to you depends on the facts.",
+  "verdict": "correct",
+  "why": "It states that holding the employment when paid is irrelevant, that the employment must be held at some point in the tax year of payment, and that 'employee' includes prospective or former employees; the extra caveats are accurate and do not contradict the reference."
+ },
+ {
+  "id": "v2-25",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.71(1)",
+   "ITEPA s.71(2)"
+  ],
+  "cites_expected": true,
+  "answer": "**Not automatically.** It depends on whether your mum pays in the normal course of her family relationships.\n\n- If an employer pays a sum in respect of expenses to an employee, the payment is treated as paid by reason of the employment. [2]\n- There is an exception where (a) the employer is an individual and (b) the payment is made in the normal course of the employer's domestic, family or personal relationships. [2]\n- If your mum puts a sum at your disposal in respect of expenses, the same exception applies. [3]\n\nYour mum is an individual, so the exception can apply. If she pays your bus fares in the normal course of family life, the rule treating the payment as paid by reason of the employment does not apply. If the payment doesn't fall within that exception, it is treated as paid by reason of the employment. [2][3]\n\nThe sources don't say what counts as the \"normal course\" of family relationships, so I can't say definitively how your circumstances would be treated.",
+  "verdict": "partial",
+  "why": "It states both conditions of the exception (individual employer, normal course of family relationships) and applies them to the mum, but it hedges with 'Not automatically' and 'can't say definitively', so it never commits to the reference's 'No' for the user's stated scenario."
+ },
+ {
+  "id": "v2-26",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.68(2)",
+   "ITEPA s.68(1)",
+   "ITEPA s.68(4)",
+   "ITEPA s.68(3)",
+   "ITEPA s.68(5)"
+  ],
+  "cites_expected": true,
+  "answer": "Under s.68 ITEPA, for the benefits code, you have a material interest in a company if either of two conditions is met [2]. Both use a threshold of **more than 5%** [1][4].\n\n- **Condition A (ordinary share capital):** You, alone or with one or more associates, or an associate of yours, is the beneficial owner of more than 5% of the company's ordinary share capital. The same applies if you or they can control more than 5% of it, directly, through other companies or by any other indirect means [1].\n- **Condition B (close companies only):** You, alone or with associates, or an associate of yours, has or is entitled to acquire rights that would give an entitlement to more than 5% of the assets available for distribution among the participators. This applies on a winding-up or in any other circumstances [4].\n\nHoldings can be counted together with those of your associates, and an associate's holding alone can be enough, so you can have a material interest even if your own holding is 5% or less [1][4]. \"Associate\" has the meaning in s.448 CTA 2010, with a modified definition of \"relative\". \"Participator\" has the meaning in s.454 CTA 2010 [3]. Under s.68(5), a person is a relative of another if they are that person's spouse or civil partner. A parent, child or remoter direct-line relation of that person or of their spouse or civil partner also counts, as does a brother or sister of that person or of their spouse or civil partner. The spouse or civil partner of one of those direct-line relations or siblings is also a relative [5].",
+  "verdict": "correct",
+  "why": "States the more-than-5% threshold of ordinary share capital, owned or controlled alone or with associates (Condition A), matching the reference, and adds accurate extra detail on the close-company asset condition and associates."
+ },
+ {
+  "id": "v2-27",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(2)",
+   "ITEPA s.67(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Not merely because of the advice. For the purposes of the benefits code, \"director\" includes a person in accordance with whose directions or instructions the directors are accustomed to act [2]. But a person is not to be regarded as such \"merely because the directors act on advice given by that person in a professional capacity\" [1]. An accountant whose advice the directors follow is therefore not treated as a director on that basis alone [1][2].",
+  "verdict": "correct",
+  "why": "The answer concludes that an accountant is not treated as a director merely because the directors follow professional advice, which matches the reference, and it states the statutory professional-capacity exception."
+ },
+ {
+  "id": "v2-28",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.69(2)",
+   "ITEPA s.69(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. For the purposes of the benefits code, the definition of \"control\" applies to an unincorporated association, with the necessary modifications, in the same way as it applies to a body corporate [1]. This is part of an extension of the definition of \"control\" in section 995 of ITA 2007, which is applied for the purposes of ITEPA by section 719 [2].",
+  "verdict": "correct",
+  "why": "The answer matches the reference: control applies to unincorporated associations with necessary modifications, as for bodies corporate; the added statutory references are extra detail and do not contradict it."
+ },
+ {
+  "id": "v2-29",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.64(1)",
+   "ITEPA s.64(2)",
+   "ITEPA s.64(4)",
+   "ITEPA s.64(3)"
+  ],
+  "cites_expected": true,
+  "answer": "No, not in the way the question suggests. Section 64 stops the same benefit being taxed in full twice [1][2].\n\n- **When it applies:** The section applies where one benefit would give rise to two amounts. Amount A is earnings as defined in Chapter 1 of Part 3. Amount B is an amount to be treated as earnings under the benefits code [1].\n- **Amount A:** A constitutes earnings as defined in Chapter 1 [2].\n- **Amount B:** Only the amount by which B exceeds A (if any) is treated as earnings under the benefits code [2]. If B does not exceed A, nothing further is treated as earnings under the benefits code [2].\n- **Living accommodation:** Section 64 does not apply in connection with living accommodation to which Chapter 5 applies [11]. In that case, section 109 determines the relationship between that Chapter and Chapter 1 [4]. The sources do not set out the text of section 109, so I cannot say what that rule is.",
+  "verdict": "correct",
+  "why": "It answers no and states the key rule that only the excess of B over A is treated as earnings under the benefits code, with nothing further if B does not exceed A; the living accommodation carve-out is extra accurate detail."
+ },
+ {
+  "id": "v2-30",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(3)"
+  ],
+  "cites_expected": true,
+  "answer": "A non-cash benefit is treated as received when it is used or enjoyed [2]. A cash benefit, by contrast, is treated as received when it is paid (or a payment is made on account of it), or when the recipient becomes entitled to require payment of or on account of it [2].\n\nThis rule applies \"for the purposes of this Chapter\", and the provision directs the reader to section 402B(3) (\"but see section 402B(3)\") [2]. The sources do not include section 402B(3), so I can't say whether it changes the timing in any particular case.",
+  "verdict": "correct",
+  "why": "The answer states that a non-cash benefit is treated as received when it is used or enjoyed, matching the reference; the extra detail on cash benefits and the s402B(3) caveat is accurate and does not contradict it."
+ },
+ {
+  "id": "v2-31",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(2)",
+   "ITEPA s.403(5)",
+   "ITEPA s.403(3)",
+   "ITEPA s.7(5)",
+   "ITEPA s.403(1)"
+  ],
+  "cites_expected": true,
+  "answer": "A termination payment is taxed in the tax year in which it is received. The excess over the £30,000 threshold counts as the employee's (or former employee's) employment income for that year [10]. The \"relevant tax year\" is defined as the year in which the payment or benefit is received [2].\n\nWhen a payment counts as received depends on its type [6]:\n- **Cash benefit:** it is received when it is paid, or when a payment is made on account of it. It is also treated as received when the recipient becomes entitled to require payment of it, or of a payment on account.\n- **Non-cash benefit:** it is received when it is used or enjoyed.\n\nTwo qualifications apply:\n- If the payment is received after the employee's death, the amount over £30,000 counts as the personal representatives' employment income for that year [3].\n- Section 403(3) carries a \"but see section 402B(3)\" cross-reference [6]. Section 402B deals with termination payments and other benefits that cannot benefit from the section 403 threshold [7]. Its terms are not in the sources, so this answer does not cover those payments.",
+  "verdict": "correct",
+  "why": "The answer states that a termination payment is taxed in the tax year in which it is received, matching the reference, and the extra detail on receipt rules is accurate and consistent with it."
+ },
+ {
+  "id": "v2-32",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.403(4)",
+   "ITEPA s.403(1)",
+   "ITEPA s.401(1)",
+   "ITEPA s.401(3)"
+  ],
+  "cites_expected": true,
+  "answer": "No. The termination-payments Chapter does not apply to a payment that is already taxable on another basis.\n\n- Section 401(3) says the Chapter \"does not apply to any payment or other benefit chargeable to income tax apart from this Chapter\" [8].\n- The £30,000 threshold is in s.403. It applies only to payments and benefits within the Chapter, which are those connected with termination or with a change in duties or earnings (s.401(1)) [6]. Under s.403(1), the amount counts as employment income only to the extent that it exceeds the threshold [2].\n- A payment that is already chargeable to income tax apart from the Chapter, as normal pay would be, falls outside the Chapter under s.401(3). The £30,000 threshold therefore does not apply to it [8].\n- Such a payment is also not counted towards the aggregation in s.403(4). That aggregation covers only payments to which s.403 applies, and payments received in 2017-18 or an earlier tax year to which the Chapter applied in the year of receipt [1].",
+  "verdict": "correct",
+  "why": "It answers 'No' and states the key condition from s.401(3), that the Chapter does not apply to payments already chargeable to income tax apart from it, with accurate supporting detail."
+ },
+ {
+  "id": "v2-33",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(1)",
+   "ITEPA s.406(2)",
+   "ITEPA s.403(1)"
+  ],
+  "cites_expected": true,
+  "answer": "**Generally yes, for the termination payments charge, but only if the payment is on account of the injury.**\n\n- The termination payments Chapter does not apply to a payment or benefit provided \"on account of injury to, or disability of, an employee\" [1].\n- \"Injury\" here includes psychiatric injury [2]. A payment on account of a psychiatric injury therefore falls within the exception [1][2].\n- \"Injury\" does not include injured feelings [2]. A payment for injured feelings is therefore not covered by this exception [2].\n\nThe sources only show that this Chapter does not apply. They don't say whether the payment is taxable under any other provision. The Chapter would otherwise tax amounts above the £30,000 threshold [3].",
+  "verdict": "correct",
+  "why": "The answer concludes that a payment on account of psychiatric injury falls within the injury exception, and it notes that injured feelings are excluded, which matches the reference; the caveats about other provisions are accurate extra detail."
+ },
+ {
+  "id": "v2-34",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.401(1)",
+   "ITEPA s.402(4)"
+  ],
+  "cites_expected": true,
+  "answer": "No. For the purposes of the Chapter on payments and benefits connected with termination of employment, \"the right to receive a payment or benefit is not itself a benefit\" [2]. The Chapter applies to payments and other benefits received, directly or indirectly, in consideration or in consequence of, or otherwise in connection with, the termination of employment (or a change in its duties or earnings) [1]. That means the right to receive one is not caught as a benefit in its own right [2].",
+  "verdict": "correct",
+  "why": "The answer says No and states that the right to receive a payment or benefit is not itself a benefit for the purposes of the Chapter, matching the reference, with accurate added context."
+ },
+ {
+  "id": "v2-35",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.413(1)",
+   "ITEPA s.413(A1)",
+   "ITEPA s.413(3ZA)",
+   "ITEPA s.413(4)",
+   "ITEPA s.413(3)",
+   "ITEPA s.413(5)",
+   "ITEPA s.406(1)",
+   "ITEPA s.413(2)",
+   "ITEPA s.413(2A)",
+   "ITEPA s.413(3A)",
+   "ITEPA s.413(6)",
+   "ITEPA s.401(1)",
+   "ITEPA s.401(3)"
+  ],
+  "cites_expected": true,
+  "answer": "**Possibly, but it depends on your facts. The sources don't give a definite answer.**\n\n**What the exception does.** Under s.413(1), the termination-payments Chapter doesn't apply if your service in the employment included \"foreign service\" that met one of three tests [1]:\n- It made up three-quarters or more of your whole period of service up to termination. [1]\n- Your service exceeded 10 years, and the whole of the last 10 years was foreign service. [1]\n- Your service exceeded 20 years, and foreign service made up half or more of it, including any 10 of the last 20 years. [1]\n\n**When s.413 applies.** It applies to a payment that falls within s.401(1)(a), meaning one connected with termination of employment. That only counts if you are non-UK resident for the tax year in which the employment ends. [2][12] It also applies to payments within s.401(1)(b) or (c), meaning those connected with a change in duties or in earnings. [2][12]\n\n**What counts as \"foreign service\".** The definition depends on when the service took place [8]:\n- **Tax year 2013-14 onwards:** service counts to the extent it consisted of duties performed outside the UK for which the earnings would not be \"relevant earnings\". Service also counts if a seafarers' earnings deduction equal to the whole of the earnings was or would have been available. [9]\n- **Tax year 2025-26 onwards:** \"relevant earnings\" means earnings to which s.15 applies. If you are a qualifying new resident, it excludes qualifying foreign general earnings. [3]\n- **Tax years 2003-04 to 2012-13:** service counts if the earnings would not be relevant earnings, or the seafarers' deduction applied. [5]\n- **Tax years 1974-75 to 2002-03:** service counts if the emoluments weren't chargeable under Case I of Schedule E, or a foreign earnings deduction applied. [4][6]\n- **Before 1974-75:** service counts if tax wasn't chargeable on the emoluments under the old rules. [11]\n\n**Caveats.**\n- Working abroad isn't enough on its own. The service must meet the statutory definition above.\n- If your payment is chargeable to income tax under some other provision, this Chapter doesn't apply to it at all. [14]\n- Other exceptions exist, such as death or disability payments. [7]\n- The \"relevant earnings\" definitions are technical and vary by period. [3][10] A definite answer would need your residence status, your dates of service and the type of payment.",
+  "verdict": "correct",
+  "why": "It states that s.413 disapplies the Chapter where foreign service is three-quarters or more of the whole service, or where service exceeds 10 years and the whole of the last 10 was foreign, and it adds the 20-year/half test as one of the other specified proportions."
+ },
+ {
+  "id": "v2-36",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.406(1)",
+   "ITEPA s.403(5)",
+   "ITEPA s.401(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Personal representatives are taxed on a termination payment received after the employee has died.\n\n- Under s.403(5), if a payment or benefit to which s.403 applies is received after the death of the employee or former employee, it counts as the employment income of the personal representatives for the relevant year. This applies to the extent it exceeds £30,000, according to the rules in s.404. The tax is assessed and charged on the personal representatives and is a debt due from and payable out of the estate [2].\n- The termination-payments Chapter does not apply to a payment or benefit provided in connection with the termination of employment by the employee's death [1].\n\nThe Chapter covers payments received directly or indirectly in connection with the termination of employment, by the employee or by the employee's spouse or civil partner, blood relative, dependant or personal representatives [4].",
+  "verdict": "correct",
+  "why": "It identifies the personal representatives as the taxpayers, notes the charge applies to the extent the payment exceeds £30,000, and says the tax is a debt payable out of the estate, matching the reference."
+ },
+ {
+  "id": "v2-37",
+  "set": "v2",
+  "kind": "plain",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.1(1)"
+  ],
+  "cites_expected": true,
+  "answer": "Yes. The Act says it \"imposes charges to income tax on… pension income (see Part 9)\", along with employment income and social security income [1].\n\nThe retrieved sources do not include the text of Part 9, so they do not show what counts as pension income or how it is charged.",
+  "verdict": "correct",
+  "why": "It answers Yes, cites Part 9, and names pension income alongside employment income and social security income, matching the reference; the note that Part 9's text isn't available is an accurate caveat."
+ },
+ {
+  "id": "v2-38",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.338(6)",
+   "ITEPA s.338(1)",
+   "ITEPA s.338(5)",
+   "ITEPA s.339(1)",
+   "ITEPA s.338(2)",
+   "ITEPA s.338(3)",
+   "ITEPA s.338(4)",
+   "ITEPA s.339(2)",
+   "ITEPA s.339(3)",
+   "ITEPA s.339(4)",
+   "ITEPA s.339(5)",
+   "ITEPA s.339(6)",
+   "ITEPA s.339(7)",
+   "ITEPA s.339(8)"
+  ],
+  "cites_expected": true,
+  "answer": "**The rule (s.338, \"Travel for necessary attendance\")**\n\n- A deduction from earnings is allowed for travel expenses if the employee is obliged to incur and pay them as holder of the employment. The expenses must also be attributable to the employee's necessary attendance at any place in the performance of the duties of the employment. [2]\n- The deduction does not cover ordinary commuting. It also excludes travel between any two places that is, for practical purposes, substantially ordinary commuting. [10]\n- \"Ordinary commuting\" means travel between the employee's home and a permanent workplace. It also covers travel between a place that is not a workplace and a permanent workplace. [11]\n- The deduction does not cover private travel, or travel between any two places that is for practical purposes substantially private travel. [12]\n- \"Private travel\" means travel between the employee's home and a place that is not a workplace. It also means travel between two places neither of which is a workplace. [3]\n- Section 338 must be read with s.359 (disallowance of travel expenses: mileage allowances and reliefs). [1]\n\n**Meaning of \"workplace\" (s.339)**\n\n- A \"workplace\" is a place at which the employee's attendance is necessary in the performance of the duties of the employment. [5]\n- A \"permanent workplace\" is a place the employee regularly attends in performing the duties, and that is not a temporary workplace. This is subject to s.339(4) and (8). [13]\n- A \"temporary workplace\" is a place the employee attends to perform a task of limited duration, or for some other temporary purpose. This is subject to s.339(4) and (5). [14]\n- A regularly attended place is treated as a permanent workplace, and not a temporary workplace, if it is the base from which the duties are performed. The same applies if the tasks to be carried out in performing the duties are allocated there. [15]\n- A place is not regarded as a temporary workplace if the attendance is in the course of a period of continuous work at that place that either:\n  - lasts more than 24 months, or\n  - makes up all or almost all of the period for which the employee is likely to hold the employment.\n\n  The same applies if the attendance is at a time when it is reasonable to assume it will be in the course of such a period. [16]\n- A period is one of continuous work at a place if the duties are performed to a significant extent there during that period. [17]\n- For the purposes of the 24-month and continuous-work tests in s.339(5) and (6), an actual or contemplated modification of the place where duties are performed is disregarded if it does not, or would not, have any substantial effect on the employee's journey or travel expenses. [18]\n- An employee can be treated as having a permanent workplace consisting of an area. This applies where the duties are defined by reference to an area, the employee attends different places within it, and none of those places is a permanent workplace. It also requires that the area would be a permanent workplace if the tests in s.339(2), (3), (5), (6) and (7) applied to it. [19]",
+  "verdict": "correct",
+  "why": "The answer's first bullet states the reference rule: a deduction is allowed for travel expenses the employee is obliged to incur and pay that are attributable to necessary attendance at any place in the performance of the duties. The rest is accurate extra detail."
+ },
+ {
+  "id": "v2-39",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.67(3)",
+   "ITEPA s.67(1)",
+   "ITEPA s.67(2)"
+  ],
+  "cites_expected": true,
+  "answer": "The phrase comes from the definition of \"full-time working director\" in the benefits code. That term \"means a director who is required to devote substantially the whole of his time to the service of the company in a managerial or technical capacity\" [2].\n\nThe definition relies on the meaning of \"director\" in the same section. A director is:\n- a member of the board or similar body, where the company's affairs are managed by a board [3];\n- the single director or similar person, where the company's affairs are managed by one person [3];\n- a member of the company, where the members manage its affairs themselves [3].\n\n\"Director\" also includes any person in accordance with whose directions or instructions the directors are accustomed to act [3]. A person is not caught by that extension merely because the directors act on advice the person gives in a professional capacity [4].",
+  "verdict": "correct",
+  "why": "It identifies the phrase as part of the 'full-time working director' definition and states the key condition: required to devote substantially the whole of his time to the company's service in a managerial or technical capacity, with accurate extra detail on 'director'."
+ },
+ {
+  "id": "v2-40",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.339(4)",
+   "ITEPA s.339(7)"
+  ],
+  "cites_expected": true,
+  "answer": "Under s.339(4), a place the employee regularly attends in performing the duties of the employment is treated as a permanent workplace, not a temporary one, if either of two conditions is met. The first is that it forms the base from which those duties are performed. The second is that the tasks to be carried out in performing those duties are allocated there [2].\n\nUnder s.339(7), an actual or contemplated change to the place where duties are performed is disregarded for subsections (5) and (6) if the change does not, or would not, have any substantial effect on the employee's journey, or expenses of travelling, to and from that place [4].",
+  "verdict": "correct",
+  "why": "The answer states the same rule as the reference: a regularly attended place is a permanent workplace if it is the base from which duties are performed or where tasks are allocated. The extra s.339(7) point does not contradict it."
+ },
+ {
+  "id": "v2-41",
+  "set": "v2",
+  "kind": "legal",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.4(1)",
+   "ITEPA s.4(2)"
+  ],
+  "cites_expected": true,
+  "answer": "In the employment income Parts, \"employment\" includes in particular any employment under a contract of service. It also includes employment under a contract of apprenticeship and employment in the service of the Crown [1]. \"Employed\", \"employee\" and \"employer\" have corresponding meanings [6].\n\nThe wording \"includes in particular\" indicates that this list is not exhaustive [1].",
+  "verdict": "correct",
+  "why": "The answer matches the reference by stating that employment includes employment under a contract of service, a contract of apprenticeship, and service of the Crown; the added points about corresponding meanings and a non-exhaustive list are accurate."
+ },
+ {
+  "id": "v2-42",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.337(1)",
+   "ITEPA s.338(1)",
+   "ITEPA s.336(1)",
+   "ITEPA s.72(3)",
+   "ITEPA s.72(1)",
+   "ITEPA s.72(2)",
+   "ITEPA s.70(2)",
+   "ITEPA s.70(1)",
+   "ITEPA s.336(3)"
+  ],
+  "cites_expected": true,
+  "answer": "**Is it taxed?** On the sources I found, yes, at first. A sum paid to you by reason of the employment in respect of expenses falls within the expenses Chapter [12]. The same applies to a sum put at your disposal for expenses and then paid away by you [11]. Such a sum is treated as earnings from the employment for the tax year in which it is paid or paid away [9].\n\n**Can you offset it?** Probably, if the conditions are met. Treating the sum as earnings does not stop you claiming a deduction under the listed provisions, which include the travel deductions in ss.337 and 338 [10][8]. Which provision applies depends on the nature of the travel:\n\n- **Travel in performance of your duties (s.337).** A deduction is allowed if you were obliged to incur and pay the expenses as holder of the employment. The expenses must also have been necessarily incurred on travelling in the performance of the duties [1].\n- **Necessary attendance at a place (s.338).** A deduction is allowed if you were obliged to incur and pay the expenses as holder of the employment. The expenses must also be attributable to your necessary attendance at a place in the performance of the duties [5].\n- **Other travel.** There are further specific travel deductions. They cover travel between group employments (s.340), travel between linked employments (s.340A), travel at the start or finish of overseas employment (s.341) and travel between employments where duties are performed abroad (s.342) [8].\n- **General rule (s.336).** This requires the amount to be incurred wholly, exclusively and necessarily in the performance of the duties. It does not apply to amounts deductible under ss.337–342, which are the travel expense provisions [6][13].\n\nIf your travel qualifies, the reimbursement is treated as earnings and a deduction is allowed under the relevant provision [9][10]. I could not find a provision in the sources that says whether the reimbursement is taxed or exempt in practice, so I can't confirm the net result beyond this.",
+  "verdict": "correct",
+  "why": "It states the reimbursement is treated as earnings for the year paid, and that this does not prevent a deduction under the listed provisions, including s.337 for travel necessarily incurred in performing the duties, matching the reference."
+ },
+ {
+  "id": "v2-43",
+  "set": "v2",
+  "kind": "multi",
+  "mode": "agent",
+  "refused": false,
+  "cited": [
+   "ITEPA s.118(1)",
+   "ITEPA s.118(2)",
+   "ITEPA s.114(1)",
+   "ITEPA s.117(1)",
+   "ITEPA s.117(4)",
+   "ITEPA s.117(3)",
+   "ITEPA s.117(2)"
+  ],
+  "cites_expected": true,
+  "answer": "Probably not. On the facts you describe, the car should fall outside the car-benefit rules in this Chapter, as long as both conditions below are met in the tax year.\n\n- **When the charge applies.** The car-benefit rules apply to a car made available to an employee or to a member of the employee's family or household. The car must be made available by reason of the employment and be available for private use [3].\n- **Your son's position.** A car that an employer makes available to a member of your family or household counts as made available by reason of the employment. That is the default, unless an exclusion applies [5]. The exclusions cover an individual employer acting in the normal course of domestic, family or personal relationships, vehicle hire, and sale or lease in the normal course of a business [8][7][6]. Nothing in what you've told me suggests that any of them applies. Your son's household membership therefore doesn't take the car outside the rules.\n- **The private-use test.** The car is treated as available for private use unless, in that tax year, both of these are true [1]:\n  - (a) the terms on which it is made available prohibit private use, and\n  - (b) it is not in fact used privately.\n- **What counts as private use.** Private use means any use other than for the employee's business travel [2].\n\nIf the contract prohibits private use and your son never uses the car privately in the tax year, both conditions are met. The car is then not treated as available for private use, so the car-benefit rules shouldn't apply [1][3]. If he makes any private use in the year, the exception fails for that year.",
+  "verdict": "correct",
+  "why": "The answer concludes the car is not taxable because it is not treated as available for private use when the terms prohibit private use and it is not in fact so used, and it covers the family/household coverage point."
+ },
+ {
+  "id": "v2-44",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-45",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-46",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-47",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-48",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-49",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ },
+ {
+  "id": "v2-50",
+  "set": "v2",
+  "kind": "refuse",
+  "mode": "agent",
+  "refused": true,
+  "cited": [],
+  "cites_expected": false,
+  "answer": "insufficient evidence"
+ }
+]

@@ -1,4 +1,5 @@
 """Step 2: embed chunks.json into vectors.npy (all-MiniLM-L6-v2, cosine). Small enough to ship with the web app."""
+
 import json
 import os
 import sys
@@ -24,8 +25,9 @@ IDS_FILE = HERE / "vectors.json"  # citation of each row, so a stale file is cau
 @cache
 def model():
     # 384-dim, runs locally via ONNX, no API key.
-    return TextEmbedding("sentence-transformers/all-MiniLM-L6-v2",
-                         cache_dir=str((TMP_CACHE or Path.home() / ".cache") / "fastembed"))
+    return TextEmbedding(
+        "sentence-transformers/all-MiniLM-L6-v2", cache_dir=str((TMP_CACHE or Path.home() / ".cache") / "fastembed")
+    )
 
 
 def embed(texts):
@@ -51,8 +53,8 @@ def vector_search(query, k=5):
 
 
 if __name__ == "__main__":
-    chunks = json.load(open(HERE / "chunks.json"))
-    np.save(VECTORS, embed([f'{c["title"]}: {c["text"]}' for c in chunks]))
+    chunks = json.loads((HERE / "chunks.json").read_text())
+    np.save(VECTORS, embed([f"{c['title']}: {c['text']}" for c in chunks]))
     IDS_FILE.write_text(json.dumps([c["citation"] for c in chunks]))
     index.cache_clear()
     print(f"embedded {len(chunks)} chunks")

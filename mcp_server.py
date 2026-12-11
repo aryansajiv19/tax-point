@@ -1,4 +1,5 @@
 """MCP server: lets any MCP client (Claude Code, Claude Desktop) search the legislation index."""
+
 from mcp.server import MCPServer
 
 from search import get_section, hybrid_search

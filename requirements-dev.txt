@@ -2,3 +2,4 @@
 certifi
 streamlit
 mcp>=2
+ruff

@@ -8,7 +8,10 @@ brag-output*
 app.py
 ingest.py
 eval.py
-eval_agent.py
+eval_answers.py
+evals
+.github
+ruff.toml
 test_*.py
 mcp_server.py
 README.md
