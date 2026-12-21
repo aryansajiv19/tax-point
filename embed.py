@@ -16,6 +16,7 @@ if TMP_CACHE:
     os.environ.setdefault("HF_HOME", str(TMP_CACHE / "hf"))
     os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # xet keeps its own cache/logs under $HOME
 from fastembed import TextEmbedding  # noqa: E402
+from fastembed.rerank.cross_encoder import TextCrossEncoder  # noqa: E402
 
 HERE = Path(__file__).parent  # so it works from any folder (e.g. launched by an MCP client)
 VECTORS = HERE / "vectors.npy"
@@ -28,6 +29,19 @@ def model():
     return TextEmbedding(
         "sentence-transformers/all-MiniLM-L6-v2", cache_dir=str((TMP_CACHE or Path.home() / ".cache") / "fastembed")
     )
+
+
+@cache
+def reranker():
+    # Cross-encoder: reads query and passage together, so it scores relevance more sharply than either retriever.
+    # ~90 MB ONNX, downloaded on first use like the embedder.
+    return TextCrossEncoder(
+        "Xenova/ms-marco-MiniLM-L-6-v2", cache_dir=str((TMP_CACHE or Path.home() / ".cache") / "fastembed")
+    )
+
+
+def rerank_scores(query, texts):
+    return list(reranker().rerank(query, texts))
 
 
 def embed(texts):

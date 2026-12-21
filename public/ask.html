@@ -117,6 +117,15 @@
         <div class="meta"><span>${data.answered ? 'Answered' : 'Checked'} ${secs < 0.3 ? '(cached)' : `in ${secs.toFixed(1)}s`} from ${data.sources.length} subsection${data.sources.length === 1 ? '' : 's'}</span>
         <button type="button" id="copy">Copy link</button></div>${steps}
         <section class="sources"><h3>${data.answered ? 'Sources' : 'Sections checked'}</h3>${sources}</section>`;
+      // Hover or focus a [n] to read the cited passage in place, without losing your spot in the answer.
+      const byN = Object.fromEntries(data.sources.map((c) => [c.n, c]));
+      out.querySelectorAll('.answer a.cite').forEach((a) => {
+        const c = byN[a.textContent];
+        if (!c) return;
+        const text = c.text.length > 260 ? c.text.slice(0, 260).replace(/\s+\S*$/, '') + '…' : c.text;
+        a.insertAdjacentHTML('afterend', `<span class="peek" role="tooltip" id="peek-${a.textContent}-${Math.random().toString(36).slice(2, 7)}"><b>${esc(c.citation)} · ${esc(c.title)}</b>${esc(text)}</span>`);
+        a.setAttribute('aria-describedby', a.nextElementSibling.id);
+      });
       $('#copy').onclick = (e) => navigator.clipboard?.writeText(location.href).then(() => { e.target.textContent = 'Link copied'; });
     }
 
