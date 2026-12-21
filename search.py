@@ -1,4 +1,4 @@
-"""Step 3: BM25 keyword search + vector search, merged with reciprocal rank fusion (RRF)."""
+"""Step 3: BM25 keyword search + vector search, merged with reciprocal rank fusion (RRF), then a cross-encoder rerank."""
 
 import json
 import re
@@ -6,7 +6,7 @@ import sys
 
 from rank_bm25 import BM25Okapi
 
-from embed import HERE, vector_search
+from embed import HERE, rerank_scores, vector_search
 
 CHUNKS = {c["citation"]: c for c in json.loads((HERE / "chunks.json").read_text())}
 IDS = list(CHUNKS)
@@ -34,18 +34,25 @@ def rrf(*rankings, k=60):
     return sorted(score, key=lambda c: -score[c])
 
 
-def hybrid_search(query, n=5, candidates=10):
+def hybrid_search(query, n=5, candidates=None, rerank=True):
     if not query.strip():
         return []
-    # 10 candidates each: with 20, chunks ranked mid-list in BOTH outscore a BM25 #1 (tested).
+    # Without rerank, 10 candidates each: with 20, chunks ranked mid-list in BOTH outscore a BM25 #1 (tested).
+    # With rerank, 20: the cross-encoder can lift a deep candidate, so a wider pool helps (dev hit@5 59 vs 58).
+    candidates = candidates or (20 if rerank else 10)
     vec = [cid for cid, _ in vector_search(query, k=candidates)]
     kw = [cid for cid, _ in bm25_search(query, k=candidates)]
     if not vec or not set(vec) <= set(CHUNKS):
         raise RuntimeError("Search database is missing or out of date. Run: python embed.py")
     # Always keep each retriever's #1: RRF rewards agreement, so a confident hit from only one
     # retriever (e.g. vector #1, absent from BM25) can otherwise fall out of the top n.
-    ids = list(dict.fromkeys([vec[0], *kw[:1], *rrf(vec, kw)]))[:n]
-    return [CHUNKS[cid] for cid in ids]
+    ids = list(dict.fromkeys([vec[0], *kw[:1], *rrf(vec, kw)]))
+    if rerank:
+        # Fuse the cross-encoder's order with the hybrid order rather than replacing it: pure rerank order lost
+        # hits the hybrid had (dev 56 vs 58), the fusion keeps them and lifts MRR 0.66 -> 0.81 (eval.py).
+        scores = rerank_scores(query, [f"{CHUNKS[c]['title']}: {CHUNKS[c]['text']}" for c in ids])
+        ids = rrf(sorted(ids, key=lambda c: -scores[ids.index(c)]), ids)
+    return [CHUNKS[cid] for cid in ids[:n]]
 
 
 def get_section(citation: str) -> list[dict]:

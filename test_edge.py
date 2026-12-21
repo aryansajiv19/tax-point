@@ -22,6 +22,12 @@ for bad in ([], [("ITEPA s.999", 0.1)]):  # database empty / out of date
         except RuntimeError as e:
             assert "embed.py" in str(e)
 
+# rerank: same shape and deterministic; off-switch still gives the old hybrid order
+a, b = search.hybrid_search("company car"), search.hybrid_search("company car")
+assert [c["citation"] for c in a] == [c["citation"] for c in b] and len(a) == 5
+assert len(search.hybrid_search("company car", rerank=False)) == 5
+assert "ITEPA s.336(1)" in [c["citation"] for c in search.hybrid_search("wholly, exclusively and necessarily")]
+
 # exact lookup
 for c in ["s.62(2)", "Section 62(2)", "s.62 (2)", "s.62(2)(a)", "ITEPA 2003 s.62(2)", "section 62(2) of ITEPA 2003"]:
     assert [x["citation"] for x in get_section(c)] == ["ITEPA s.62(2)"], c

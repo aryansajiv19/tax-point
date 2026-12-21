@@ -96,6 +96,10 @@ def summary(rows):
             f"  cites expected subs  {sum(r['cites_expected'] for r in ans):>3}/{n}  {sum(r['cites_expected'] for r in ans) / n:6.1%}",
             f"  out-of-scope refused {sum(r['refused'] for r in out):>3}/{len(out)}",
         ]
+        for name, sets in (("dev (v1+v2)", ("v1", "v2")), ("held-out (v3)", ("v3",))):
+            part = [r for r in ans if r["set"] in sets]
+            ok = sum(r.get("verdict") == "correct" for r in part)
+            lines.append(f"  correct, {name:13} {ok:>3}/{len(part)}")
     return "\n".join(lines)
 
 
