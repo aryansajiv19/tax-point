@@ -8,9 +8,8 @@ from embed import HERE, vector_search
 from search import CHUNKS, bm25_search, hybrid_search
 
 QUESTIONS = json.loads((HERE / "evals" / "questions.json").read_text())
-FLOOR = (
-    58 / 64
-)  # measured baseline (Dec 2026). Below this fails CI. Raise it when retrieval improves; never lower it to pass
+# Minimum hybrid hits (dev, held-out), as measured. Below either fails CI. Raise when retrieval improves; never lower.
+FLOOR = {"dev": 58, "held-out": 26}
 
 
 def ranks(found, want):
@@ -18,15 +17,16 @@ def ranks(found, want):
     return next((i for i, cid in enumerate(found, 1) if cid in want), None)
 
 
-def score(retrieve):
+def score(retrieve, items=None):
+    items = IN_SCOPE if items is None else items
     hits, rr, misses = 0, 0.0, []
-    for item in IN_SCOPE:
+    for item in items:
         r = ranks(retrieve(item["q"]), set(item["cite"]))
         hits += r is not None
         rr += 1 / r if r else 0
         if r is None:
             misses.append(item["id"])
-    return hits, rr / len(IN_SCOPE), misses
+    return hits, rr / len(items), misses
 
 
 IN_SCOPE = [x for x in QUESTIONS if x["kind"] != "refuse"]
@@ -40,19 +40,21 @@ if __name__ == "__main__":
         "hybrid": lambda q: [c["citation"] for c in hybrid_search(q, 5)],
     }
     n = len(IN_SCOPE)
-    print(
-        f"{n} answerable questions ({sum(x['set'] == 'v1' for x in IN_SCOPE)} v1, "
-        f"{sum(x['set'] == 'v2' for x in IN_SCOPE)} v2)\n"
-    )
-    print(f"{'retriever':8}  {'hit@5':>12}  {'MRR':>5}")
+    dev = [x for x in IN_SCOPE if x["set"] in ("v1", "v2")]
+    held = [x for x in IN_SCOPE if x["set"] == "v3"]  # written before any reranker experiment; never tuned on
+    print(f"{n} answerable questions: {len(dev)} dev (v1+v2), {len(held)} held out (v3)\n")
+    print(f"{'retriever':14}  {'all hit@5':>9}  {'MRR':>4}  {'dev':>7}  {'held-out':>8}")
     results = {}
     for name, fn in retrievers.items():
         hits, mrr, misses = score(fn)
-        results[name] = hits / n
+        dh, _, _ = score(fn, dev)
+        hh, _, _ = score(fn, held)
+        results[name] = {"dev": dh, "held-out": hh}
         print(
-            f"{name:8}  {hits:>3}/{n} {hits / n:6.1%}  {mrr:.2f}"
+            f"{name:14}  {hits:>3}/{n} {hits / n:4.0%}  {mrr:.2f}  {dh:>3}/{len(dev)}  {hh:>4}/{len(held)}"
             + (f"   misses: {' '.join(misses)}" if name == "hybrid" else "")
         )
-    if results["hybrid"] < FLOOR:
-        sys.exit(f"\nFAIL: hybrid hit@5 {results['hybrid']:.1%} is below the {FLOOR:.1%} floor")
-    print(f"\nOK: hybrid hit@5 is at or above the {FLOOR:.1%} floor")
+    got = results["hybrid"]
+    if any(got[k] < FLOOR[k] for k in FLOOR):
+        sys.exit(f"\nFAIL: hybrid hit@5 {got} is below the floor {FLOOR}")
+    print(f"\nOK: hybrid hit@5 {got} is at or above the floor {FLOOR}")
