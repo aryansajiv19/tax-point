@@ -5,9 +5,10 @@ import sys
 
 import anthropic
 
-from ask import MODEL, NO_ANSWER, check, cited_numbers, format_sources, text_of
+from ask import MODEL, NO_ANSWER, ask, check, cited_numbers, format_sources, text_of
 from search import get_section
 from search import hybrid_search as search_itepa
+from tracing import claude, span
 
 MAX_ROUNDS = 5  # caps cost and time
 
@@ -48,7 +49,9 @@ def research(question):
     messages = [{"role": "user", "content": question}]
     for round_no in range(MAX_ROUNDS + 1):
         last = round_no == MAX_ROUNDS
-        msg = client.messages.create(
+        msg = claude(
+            client,
+            f"research round {round_no + 1}",
             model=MODEL,
             max_tokens=4096,
             system=RESEARCH,
@@ -62,7 +65,8 @@ def research(question):
         messages.append({"role": "assistant", "content": msg.content})
         results = []
         for call in calls:
-            found = RUN[call.name](call.input)
+            with span(call.name):
+                found = RUN[call.name](call.input)
             steps.append(f"{call.name}({next(iter(call.input.values()), '')})")
             for c in found:
                 sources.setdefault(c["citation"], c)
@@ -76,7 +80,9 @@ def research(question):
     if not numbered or draft.lower().startswith(NO_ANSWER):
         return NO_ANSWER, numbered, steps
 
-    review = client.messages.create(
+    review = claude(
+        client,
+        "review",
         model=MODEL,
         max_tokens=4096,
         system=REVIEW,
@@ -90,6 +96,16 @@ def research(question):
     answer = text_of(review)
     steps.append("review: " + ("no changes" if answer == draft else "edited the draft"))
     return check(answer, numbered), numbered, steps
+
+
+def route(question):
+    """Quick answer first; the research agent only if that refuses. Same return shape as research().
+    The citation guard makes a refusal a reliable signal, so no extra "is this hard?" model call is needed."""
+    answer, chunks = ask(question)
+    if chunks and answer.strip().lower().startswith(NO_ANSWER):
+        answer, sources, steps = research(question)
+        return answer, sources, ["quick answer: no support found, escalated to the agent", *steps]
+    return answer, dict(enumerate(chunks, 1)), []
 
 
 if __name__ == "__main__":
