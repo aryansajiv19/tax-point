@@ -58,8 +58,10 @@ Tax Point inverts the usual chatbot contract:
 
 | | |
 |---|---|
+| **Auto mode** | Tries the quick answer first and sends the research agent only when that finds no support. On the dev set it gets 59/64 right against 52/64 for quick alone, using the agent on 8 of the 64. |
 | **Quick answer** | One hybrid search plus a cross-encoder rerank, then a grounded Claude answer from the top 5 subsections. A few seconds. |
 | **Research agent** | Rewrites the question in the Act's own wording, follows cross-references with tools, then a second Claude pass checks every sentence against its sources. |
+| **Tracing** | Every answer reports its time, tokens and cost per step, in the API response and as one JSON log line. |
 | **Verifiable citations** | Hover or tab to any `[n]` marker to read the cited passage in place; click it to jump to the full subsection, with its in-force date and a link to legislation.gov.uk. |
 | **Browse the Act** | All 35 indexed sections (143 subsections), filterable, so you can see exactly what the system can and can't answer from. |
 | **MCP server** | The same index exposed as `search_itepa` and `get_section` tools for Claude Code or any MCP client. |
@@ -117,7 +119,13 @@ Claude receives only the numbered sources and a system prompt that forbids outsi
 
 `agent.py` runs a tool-use loop (`search_itepa`, `get_section`) capped at 5 rounds. It searches in the user's words, then in the Act's vocabulary, and fetches any section a source refers to. A separate review call then checks each sentence against its cited sources, deleting or correcting anything unsupported, and the citation guard runs again on the result.
 
-### 6. Serving
+### 6. Adaptive routing and tracing
+
+`agent.route` runs the quick answer and escalates to the agent only if the result is a refusal. The citation guard already turns unsupported answers into refusals, so the router needs no extra classifier call. The cost is that genuinely out-of-scope questions get escalated too, and the agent then refuses them.
+
+`tracing.py` records each search, tool call and Claude call as a span with its duration, tokens and cost. It uses only the standard library.
+
+### 7. Serving
 
 The web app is plain HTML, CSS and JavaScript in `public/`, with two Vercel Python functions behind it:
 
@@ -180,6 +188,18 @@ Research agent:
 
 The with-rerank agent run stopped partway when the API account ran out of credit, so the agent hasn't been run on the held-out set yet. The table only counts questions it finished, and `evals/results.json` holds only completed rows. Each column is a single run, so a difference of one or two questions is within run-to-run noise. The fall in quick-mode refusals from 12 to 8 is the clearest effect.
 
+Auto routing (quick, then the agent if quick refuses), worked out from the with-rerank rows above rather than a separate run:
+
+| Dev, 64 answerable questions | Quick | Auto |
+|---|---|---|
+| Graded correct | 52 (81%) | **59 (92%)** |
+| Partial | 4 | 5 |
+| **Incorrect** | **0** | **0** |
+| Refused | 8 | **0** |
+| Sent to the agent | n/a | 8 (12.5%) |
+
+There is no held-out figure for auto yet: 3 of the 30 held-out questions would escalate, and the agent hasn't been run on them. `eval_answers.py` also has a `plain` mode, the same model with no retrieval, as a baseline. It hasn't been run yet.
+
 No mode gave a wrong answer in any run: when the quick answer couldn't find support, it refused instead. Its remaining refusals are mostly vocabulary gaps ("tip" when the Act says "gratuity", "motorbike" when it says "motor cycle") and questions that need two sections. The agent closes both by searching again in the Act's wording.
 
 **What the evals taught me**
@@ -214,7 +234,7 @@ Moving from the original Streamlit prototype to Vercel meant replacing Chroma wi
 `POST /api/ask`
 
 ```json
-{ "question": "Is commuting deductible?", "agent": false }
+{ "question": "Is commuting deductible?", "mode": "auto" }
 ```
 
 ```json
@@ -223,13 +243,16 @@ Moving from the original Streamlit prototype to Vercel meant replacing Chroma wi
   "answered": true,
   "sources": [{ "n": 2, "citation": "ITEPA s.338(2)", "title": "Travel for necessary attendance",
                 "text": "...", "url": "https://www.legislation.gov.uk/ukpga/2003/1/section/338/2", "date": "..." }],
-  "steps": []
+  "steps": [],
+  "trace": { "secs": 4.1, "cost_usd": 0.0031, "claude_calls": 1, "input_tokens": 940, "output_tokens": 122, "spans": [ ... ] }
 }
 ```
 
+`mode` is `quick` (default), `auto` or `agent`. The older `"agent": true` still works. The numbers above are illustrative.
+
 | Status | Meaning |
 |---|---|
-| `400` | Empty, malformed or over-long question |
+| `400` | Empty, malformed or over-long question, or an unknown mode |
 | `429` | More than 6 questions a minute from one IP |
 | `502` | Upstream failure (Claude unavailable or misconfigured), with a plain-English message |
 
@@ -256,9 +279,11 @@ vercel dev                        # web app at http://localhost:3000
 ```bash
 .venv/bin/ruff check . && .venv/bin/ruff format --check .   # lint + formatting
 .venv/bin/python test_edge.py     # offline edge cases: odd input, stale index, rerank, citation parsing, lookups
+.venv/bin/python test_route.py    # offline: routing, tracing, API modes, eval bookkeeping
 .venv/bin/python test_mcp.py      # starts the MCP server and calls both tools over stdio
 .venv/bin/python eval.py          # retrieval hit@5 + MRR on 94 questions, dev vs held-out, no API calls (fails below the floor)
-.venv/bin/python eval_answers.py  # both modes on 108 questions + Claude grader (calls Claude, costs money)
+.venv/bin/python eval_answers.py  # all modes on 108 questions + Claude grader (calls Claude, costs money)
+.venv/bin/python eval_answers.py --summary   # print the saved results, no API calls
 ```
 
 **Use it from Claude Code (MCP, no API key needed):**
@@ -276,7 +301,8 @@ claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"
 ├── embed.py           MiniLM-L6 embeddings (fastembed / ONNX) -> vectors.npy; loads the reranker
 ├── search.py          BM25 + vector search, RRF with top-1 guard, cross-encoder rerank, get_section lookup
 ├── ask.py             grounded answer + citation guard (also a CLI)
-├── agent.py           tool-use research agent with a review pass
+├── agent.py           tool-use research agent with a review pass; auto routing
+├── tracing.py         time, tokens and cost per step
 ├── mcp_server.py      MCP tools: search_itepa, get_section
 ├── api/
 │   ├── ask.py         POST /api/ask: validation, rate limit, cache
@@ -284,7 +310,7 @@ claude mcp add tax-point -- "$PWD/.venv/bin/python" "$PWD/mcp_server.py"
 ├── public/            web app: Home, Ask, Browse (plain HTML/CSS/JS)
 ├── app.py             original Streamlit prototype, kept for local use
 ├── evals/             108 questions (dev v1+v2, held-out v3) with expected citations and reference answers; latest results
-├── eval.py · eval_answers.py · test_edge.py · test_mcp.py
+├── eval.py · eval_answers.py · test_edge.py · test_route.py · test_mcp.py
 ├── .github/workflows/ CI: ruff, tests, retrieval eval
 └── docs/              logo, screenshots, demo film poster and GIF
 ```

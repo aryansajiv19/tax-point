@@ -21,10 +21,11 @@
         <textarea class="field" id="q" name="q" aria-label="Your question" maxlength="400" required
           placeholder="Ask about employment income, benefits, expenses or termination payments"></textarea>
         <div class="mode" role="radiogroup" aria-label="Answer mode">
-          <label><input type="radio" name="mode" value="quick" checked><span>Quick answer</span></label>
-          <label><input type="radio" name="mode" value="agent"><span>Research agent</span></label>
+          <label><input type="radio" name="mode" value="auto" checked><span>Auto</span></label>
+          <label><input type="radio" name="mode" value="quick"><span>Quick</span></label>
+          <label><input type="radio" name="mode" value="agent"><span>Agent</span></label>
         </div>
-        <p class="hint" id="mode-hint">Searches once and answers from the top five subsections. A few seconds.</p>
+        <p class="hint" id="mode-hint">Tries the quick answer first, and sends the research agent only if that finds no support.</p>
         <button class="btn" id="go" type="submit">Ask the Act</button>
       </form>
       <section class="recent" id="recent" hidden>
@@ -45,7 +46,8 @@
   <script>
     const EXAMPLES = ['Is a company car taxable?', 'Is commuting deductible?', 'What counts as earnings?',
       'Are termination payments under £30,000 taxed?', 'What is a full-time working director?'];
-    const HINTS = { quick: 'Searches once and answers from the top five subsections. A few seconds.',
+    const HINTS = { auto: 'Tries the quick answer first, and sends the research agent only if that finds no support.',
+      quick: 'Searches once and answers from the top five subsections. A few seconds.',
       agent: 'Searches several times in the Act’s own words, follows cross-references and checks its citations. Up to a minute or two.' };
     const $ = (s) => document.querySelector(s);
     const form = $('#form'), q = $('#q'), out = $('#out'), go = $('#go');
@@ -64,14 +66,17 @@
     function store(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
     function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }
 
+    // Links from before auto mode: no parameter meant quick, agent=1 meant the agent. They keep that meaning.
+    const modeParam = (m) => ({ quick: '', agent: '&agent=1' }[m] ?? '&mode=auto');
+
     function showRecent() {
       const items = store('tp:recent', []);
       $('#recent').hidden = !items.length;
-      $('#recent ul').innerHTML = items.map((r) => `<li><a href="/ask?q=${encodeURIComponent(r.q)}${r.agent ? '&agent=1' : ''}">${esc(r.q)}</a></li>`).join('');
+      $('#recent ul').innerHTML = items.map((r) => `<li><a href="/ask?q=${encodeURIComponent(r.q)}${modeParam(r.mode ?? (r.agent ? 'agent' : 'quick'))}">${esc(r.q)}</a></li>`).join('');
     }
-    function remember(question, agent) {
+    function remember(question, mode) {
       const items = store('tp:recent', []).filter((r) => r.q !== question);
-      save('tp:recent', [{ q: question, agent }, ...items].slice(0, 8));
+      save('tp:recent', [{ q: question, mode }, ...items].slice(0, 8));
       showRecent();
     }
 
@@ -79,20 +84,20 @@
     form.addEventListener('change', () => { $('#mode-hint').textContent = HINTS[mode()]; });
 
     let timer;
-    async function run(question, agent) {
+    async function run(question, mode) {
       clearInterval(timer);
       go.disabled = true;
       const started = Date.now();
       out.innerHTML = `<h1 class="question">${esc(question)}</h1><div class="loading">
-        <p class="status" id="status">${agent ? 'Research agent at work' : 'Searching the Act'} <span id="secs"></span></p>
+        <p class="status" id="status">${mode === 'agent' ? 'Research agent at work' : 'Searching the Act'} <span id="secs"></span></p>
         <div class="bar" style="width:92%"></div><div class="bar" style="width:84%"></div><div class="bar" style="width:66%"></div></div>`;
       timer = setInterval(() => { const s = $('#secs'); if (s) s.textContent = `· ${Math.round((Date.now() - started) / 1000)}s`; }, 1000);
       try {
-        const res = await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question, agent }) });
+        const res = await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question, mode }) });
         const data = await res.json().catch(() => ({ error: 'The server sent an unexpected reply. Try again.' }));
         if (!res.ok || data.error) throw new Error(data.error || `Request failed (${res.status}).`);
         show(question, data, (Date.now() - started) / 1000);
-        remember(question, agent);
+        remember(question, mode);
       } catch (e) {
         out.innerHTML = `<h1 class="question">${esc(question)}</h1><p class="err"><b>Could not get an answer.</b> ${esc(e.message)}</p>`;
       } finally {
@@ -113,10 +118,12 @@
           <div class="margin">[${c.n}] ${esc(c.citation.replace(/^ITEPA /, ''))}<small>in force ${esc(c.date)}</small></div>
           <div><div class="src-title">${esc(c.title)}</div><div class="src-text">${esc(c.text)}</div>
           <a class="ext" href="${esc(c.url)}" target="_blank" rel="noopener">Read on legislation.gov.uk ↗</a></div></div>`).join('');
+      const t = data.trace;
+      const cost = t ? ` · ${t.claude_calls} Claude call${t.claude_calls === 1 ? '' : 's'}, $${t.cost_usd.toFixed(4)}` : '';
       out.innerHTML = `<h1 class="question">${esc(question)}</h1>${body}
-        <div class="meta"><span>${data.answered ? 'Answered' : 'Checked'} ${secs < 0.3 ? '(cached)' : `in ${secs.toFixed(1)}s`} from ${data.sources.length} subsection${data.sources.length === 1 ? '' : 's'}</span>
+        <div class="meta"><span>${data.answered ? 'Answered' : 'Checked'} ${secs < 0.3 ? '(cached)' : `in ${secs.toFixed(1)}s`} from ${data.sources.length} subsection${data.sources.length === 1 ? '' : 's'}${cost}</span>
         <button type="button" id="copy">Copy link</button></div>${steps}
-        <section class="sources"><h3>${data.answered ? 'Sources' : 'Sections checked'}</h3>${sources}</section>`;
+        <section class="sources"><h2>${data.answered ? 'Sources' : 'Sections checked'}</h2>${sources}</section>`;
       // Hover or focus a [n] to read the cited passage in place, without losing your spot in the answer.
       const byN = Object.fromEntries(data.sources.map((c) => [c.n, c]));
       out.querySelectorAll('.answer a.cite').forEach((a) => {
@@ -141,25 +148,25 @@
       setTimeout(() => el.classList.remove('flash'), 1400);
     });
 
-    function start(question, agent, push) {
+    function start(question, m, push) {
       question = question.replace(/\s+/g, ' ').trim();
       if (!question) return;
       q.value = question;
-      form.mode.value = agent ? 'agent' : 'quick';
+      form.mode.value = m;
       $('#mode-hint').textContent = HINTS[mode()];
-      if (push) history.pushState(null, '', `/ask?q=${encodeURIComponent(question)}${agent ? '&agent=1' : ''}`);
+      if (push) history.pushState(null, '', `/ask?q=${encodeURIComponent(question)}${modeParam(m)}`);
       document.title = `${question} · Tax Point`;
-      run(question, agent);
+      run(question, m);
     }
 
-    form.addEventListener('submit', (e) => { e.preventDefault(); start(q.value, mode() === 'agent', true); });
+    form.addEventListener('submit', (e) => { e.preventDefault(); start(q.value, mode(), true); });
     q.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
     $('#examples').innerHTML = EXAMPLES.map((x) => `<button type="button" class="chip">${esc(x)}</button>`).join('');
-    $('#examples').addEventListener('click', (e) => { if (e.target.matches('.chip')) start(e.target.textContent, mode() === 'agent', true); });
+    $('#examples').addEventListener('click', (e) => { if (e.target.matches('.chip')) start(e.target.textContent, mode(), true); });
 
     function fromUrl() {
       const p = new URLSearchParams(location.search);
-      if (p.get('q')) start(p.get('q'), p.get('agent') === '1', false);
+      if (p.get('q')) start(p.get('q'), p.get('agent') === '1' ? 'agent' : p.get('mode') === 'auto' ? 'auto' : 'quick', false);
     }
     window.addEventListener('popstate', fromUrl);
     showRecent();

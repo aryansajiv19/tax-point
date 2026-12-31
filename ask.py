@@ -6,6 +6,7 @@ import sys
 import anthropic
 
 from search import hybrid_search
+from tracing import claude, span
 
 MODEL = "claude-sonnet-5-5"
 NO_ANSWER = "insufficient evidence"
@@ -50,10 +51,13 @@ def check(answer, numbers):
 
 
 def ask(question, k=5):
-    chunks = hybrid_search(question, n=k)
+    with span("search"):
+        chunks = hybrid_search(question, n=k)
     if not chunks:
         return NO_ANSWER, []
-    msg = anthropic.Anthropic().messages.create(
+    msg = claude(
+        anthropic.Anthropic(),
+        "answer",
         model=MODEL,
         max_tokens=4096,
         system=SYSTEM,

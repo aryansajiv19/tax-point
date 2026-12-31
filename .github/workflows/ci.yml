@@ -32,6 +32,9 @@ jobs:
       - name: Edge-case tests (offline)
         run: .venv/bin/python test_edge.py
 
+      - name: Routing, tracing and API tests (offline)
+        run: .venv/bin/python test_route.py
+
       - name: MCP server round trip
         run: .venv/bin/python test_mcp.py
 
